@@ -1,0 +1,51 @@
+{
+  "title": "Dose-response meta-analysis in the browser: a tool validated against the R package dosresmeta",
+  "description": "Version 1.1.0 updates the archived app to allmeta v1.8.0, commit 1cb3f8409c7af75ed41f7e1811f9c502f900fc79, DOI 10.5281/zenodo.23515177. It includes the validation widget, frozen upstream corpus, PDF export dependency and local webR runtime. PR #161 changes usability and input refusals; this app has no numerical plus suite. The original corpus builder, R reference scripts, expected values and tolerances are unchanged. The v1.0.0 baseline is 724/724 combinations on 16 datasets (187 studies): 576 fitted combinations and 148 matched refusals, plus 49/49 paper numbers. The 2026-10-22 Windows release run completed with RUN_EXIT 0: full 724/724 combinations, 576/576 fitted, 148/148 matched refusals and 49/49 paper numbers; quick 137/137 combinations, 124/124 fitted, 13/13 matched refusals and 9/9 paper numbers. All counts match the unchanged expectations. A redacted release log is included in provenance/run_plan-2026-10-22-release.log. The run used --allow-version-mismatch: eight reported version mismatches, including Node 24.16.0, are documented in RECUT_NOTES.md. No fresh browser usability, live webR or cross-platform validation is claimed. Includes R/Node/Python reproduction, tables and figures, Docker, cross-platform CI, byte-level manifests and a portable Windows run plan. Reference environment: R 4.6.0, dosresmeta 2.2.0, rms 8.1-1, mvmeta 1.0.3, mixmeta 1.2.2, Node 24.15.0. The original paper and screenshots remain historical artifacts.",
+  "upload_type": "software",
+  "license": "MIT",
+  "access_right": "open",
+  "creators": [
+    {
+      "name": "Ahmad, Mahmood"
+    }
+  ],
+  "keywords": [
+    "dose-response meta-analysis",
+    "restricted cubic splines",
+    "Greenland-Longnecker",
+    "multivariate meta-analysis",
+    "dosresmeta",
+    "software validation",
+    "reproducibility",
+    "browser"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/mahmood726-cyber/dose-response-ma-reproducible",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/mahmood726-cyber/allmeta",
+      "relation": "isDerivedFrom",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.5281/zenodo.20516880",
+      "relation": "isDerivedFrom",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.23135712",
+      "relation": "isNewVersionOf",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.23515177",
+      "relation": "isDerivedFrom",
+      "scheme": "doi"
+    }
+  ],
+  "version": "1.1.0",
+  "publication_date": "2026-10-22"
+}

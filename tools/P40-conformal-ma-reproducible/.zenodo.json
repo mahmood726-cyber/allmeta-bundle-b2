@@ -1,0 +1,9 @@
+{
+  "title": "Conformal prediction intervals in meta-analysis, honest out-of-sample re-evaluation: validation archive (conformal-ma-reproducible)",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "license": "MIT",
+  "description": "Pre-registered validation of the conformal-ma engine (DerSimonian-Laird pooling; standard, HKSJ and leave-one-out conformal prediction intervals) against R metafor 5.2.1 and an independent R implementation, with reproduction of the earlier in-sample coverage result and of the leave-one-out result on the Pairwise70 corpus. The corpus is fetched by script and verified by sha256; it is not redistributed. Validated source: <CONFORMAL_MA_RELEASE> (<CONFORMAL_MA_RELEASE_DOI>).",
+  "creators": [{"name": "Ahmad, Mahmood"}],
+  "related_identifiers": [{"identifier": "<CONFORMAL_MA_RELEASE_DOI>", "relation": "isSupplementTo", "scheme": "doi"}]
+}

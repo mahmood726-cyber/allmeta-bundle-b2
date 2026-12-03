@@ -1,0 +1,202 @@
+[
+  {
+    "stored": "data/configurations.json.xz",
+    "original_name": "configurations.json",
+    "original_bytes": 109207974,
+    "original_sha256": "91b6f6fe0935e36650a0bcb13126937f7ed978ad2d9535b9ebdbded8db0f3b73",
+    "stored_sha256": "d225a4cd0637a1f6da572657ed6abd9600ee58f4bcd4c89050315356846df155",
+    "method": "Python lzma FORMAT_XZ, CHECK_CRC64, preset 6 (deterministic)"
+  },
+  {
+    "stored": "results/engine/engine-full-original.jsonl.xz",
+    "original_name": "engine-full-original.jsonl",
+    "original_bytes": 36138575,
+    "original_sha256": "574b5729e0a227b0056891224e619945375a5c235fb45ee50e19a4699a284b84",
+    "stored_sha256": "202825eec47890505fb63bc36cb12b2a920427ef223e7dcbb0232f710043ed72",
+    "method": "Python lzma FORMAT_XZ, CHECK_CRC64, preset 6 (deterministic)"
+  },
+  {
+    "stored": "results/engine/engine-full-patched.jsonl.xz",
+    "original_name": "engine-full-patched.jsonl",
+    "original_bytes": 35382045,
+    "original_sha256": "805639c7dfdc5c5b9e9e5d87f71b5bd8e21c8dd29c4c6f8ce29e10837606fc75",
+    "stored_sha256": "60685a8807dcf18f96b27ff2b7c7fbe391c254ac5b92749d1a75f02661b362a9",
+    "method": "Python lzma FORMAT_XZ, CHECK_CRC64, preset 6 (deterministic)"
+  },
+  {
+    "stored": "results/engine/engine-failures-full-original.json.xz",
+    "original_name": "engine-failures-full-original.json",
+    "original_bytes": 7129071,
+    "original_sha256": "142571e21506668d22e222e8e0c9c83ef397c0781d153ac500f12029e71f80b3",
+    "stored_sha256": "39df0c4ad0ec5aa177b5b2a5ea8340be252fae9c311b93c68356df4006f37d76",
+    "method": "Python lzma FORMAT_XZ, CHECK_CRC64, preset 6 (deterministic)"
+  },
+  {
+    "stored": "results/reference/r-reference.jsonl.xz",
+    "original_name": "r-reference.jsonl",
+    "original_bytes": 15138533,
+    "original_sha256": "1966d1b209b93696a30684cf978c656dbc5b036e83a9395dd81f2306a8e0c557",
+    "stored_sha256": "9f099bac3f2b32461599d0a1670a77a4bfee5ec28a766f370f1725a79bab4903",
+    "method": "Python lzma FORMAT_XZ, CHECK_CRC64, preset 6 (deterministic)"
+  },
+  {
+    "stored": "results/diagnosis/strict-diagnosis.json.xz",
+    "original_name": "strict-diagnosis.json",
+    "original_bytes": 15918496,
+    "original_sha256": "ffd991d2059d0aaa71ab17557394f08d02f8a616b2e5303307a1e94714a6fdba",
+    "stored_sha256": "254f18fffbcc981f078e552e33f04784c47584361b6cc865038bba0e16b1299f",
+    "method": "Python lzma FORMAT_XZ, CHECK_CRC64, preset 6 (deterministic)"
+  },
+  {
+    "stored": "results/browser/app-original.jsonl.xz",
+    "original_name": "app-original.jsonl",
+    "original_bytes": 1041643524,
+    "original_sha256": "1723116d75dc39de22403e76919dc158b4bc184ac04bb32d8346fd123047ede7",
+    "method": "Python lzma FORMAT_XZ, CHECK_CRC64, preset 6 (deterministic), streamed in 16 MiB chunks",
+    "stored_sha256": "56ad86ed3680eb60ec14e54d99b3547ab8703ea8f1d05ddc2a3578dcb21dc2cd"
+  },
+  {
+    "stored": "results/browser/compare-failures-original.json.xz",
+    "original_name": "compare-failures-original.json",
+    "original_bytes": 9571756,
+    "original_sha256": "75925df782eb4d567f27cd3d4308b79789c920fb97cfb8e0030c386e0eb4728a",
+    "stored_sha256": "450290569dfe2d0f2d692dd3c9e6abe59ed21e7c30d343a47e9d543b9bef4d1b",
+    "method": "Python lzma FORMAT_XZ, CHECK_CRC64, preset 6 (deterministic)"
+  },
+  {
+    "stored": "results/browser/app-patched.jsonl.xz",
+    "original_name": "app-patched.jsonl",
+    "original_bytes": 1000284041,
+    "original_sha256": "e631945a77f2a6faa1e27d2bc5e5f47170b4375e175b3995b02a9b209a58dc6b",
+    "method": "Python lzma FORMAT_XZ, CHECK_CRC64, preset 6 (deterministic), streamed in 16 MiB chunks",
+    "stored_sha256": "26126331a189cac5f82d5e85a0e028a1d23288547912ee614dc9a9a54ab59e10"
+  },
+  {
+    "stored": "results/browser/compare-failures-patched.json.xz",
+    "original_name": "compare-failures-patched.json",
+    "original_bytes": 640015,
+    "original_sha256": "e951ad151c95cc1cc130815fa3673591242f0f63a364c1b9d513bf11dae9e70f",
+    "stored_sha256": "7895302b098bd1f71c1db01d90debd5631dbc155a166105a7bd61acc83bb8279",
+    "method": "Python lzma FORMAT_XZ, CHECK_CRC64, preset 6 (deterministic)"
+  },
+  {
+    "stored": "results/v1.1/engine/engine-full-final-j.jsonl.xz",
+    "original_name": "engine-full-final-j.jsonl",
+    "original_bytes": 35294212,
+    "original_sha256": "5d9dae530490ec54ac56bf15872096b250de93491d73e7bb65cc6c93cb8aed41",
+    "stored_sha256": "2f126756de82650e5b97201e6437bb53749eb87679ef5c868336eb33e17a1be5",
+    "method": "Python lzma FORMAT_XZ, CHECK_CRC64, preset 6 (deterministic)"
+  },
+  {
+    "stored": "results/v1.1/rho/rho_sample.json.xz",
+    "original_name": "rho_sample.json",
+    "original_bytes": 3297335,
+    "original_sha256": "99fafaa9ee10ad528f286161cdd3696b88621cf413dc24e389e04dbb738035e7",
+    "stored_sha256": "1f7e34bef04d44ae0ddd97405e65f391c2452d490359185e8716b135a8bc1332",
+    "method": "Python lzma FORMAT_XZ, CHECK_CRC64, preset 6 (deterministic)"
+  },
+  {
+    "stored": "results/v1.1/rho/rho-reference-bundle.json.xz",
+    "original_name": "rho-reference-bundle.json",
+    "original_bytes": 1219903,
+    "original_sha256": "ad63fb4a71675115b62e080cf6af4a537463280d886e118fe157d8e5dd561a2d",
+    "stored_sha256": "8dfe1ef84b6c3ad853368a14c86ce511cbf9f310d2cc48eefd7d7715957fdee5",
+    "method": "Python lzma FORMAT_XZ, CHECK_CRC64, preset 6 (deterministic)"
+  },
+  {
+    "stored": "results/v1.1/exposure/exposure.tsv.xz",
+    "original_name": "exposure.tsv",
+    "original_bytes": 34879747,
+    "original_sha256": "caa525e39d9ab33adf8c2219324257a20defef17294720d56b6e3fcc40e828fb",
+    "stored_sha256": "ee74407719a5146927e0bc6f0bfb205f6e63990013b694f84cb808e4bc9a61c3",
+    "method": "Python lzma FORMAT_XZ, CHECK_CRC64, preset 6 (deterministic)"
+  },
+  {
+    "stored": "results/features/centring/centred_engine.jsonl.xz",
+    "original_name": "centred_engine.jsonl",
+    "original_bytes": 1145698,
+    "original_sha256": "612c847f8f37ba0ea9e5d6cacb7dc81e391b2eba4f27dff56b144008a3e7ff5b",
+    "stored_sha256": "6e176ae75dd511afc3f63f912d4c4f12d0b4079afae945ad5bf68f2aa18afef2",
+    "method": "Python lzma FORMAT_XZ, CHECK_CRC64, preset 6 (deterministic)"
+  },
+  {
+    "stored": "results/features/centring/centred_configs.json.xz",
+    "original_name": "centred_configs.json",
+    "original_bytes": 19174168,
+    "original_sha256": "126f487c0b422ce61f299e286652f3586914654fd9989f5e37473d3381cbfd02",
+    "stored_sha256": "9660e5d3a0db1cd8010ec79257531cff4ccb8330c33b6ae8a1c1831d0c85ca43",
+    "method": "Python lzma FORMAT_XZ, CHECK_CRC64, preset 6 (deterministic)"
+  },
+  {
+    "stored": "results/features/centring/centred_ref-bundle.json.xz",
+    "original_name": "centred_ref-bundle.json",
+    "original_bytes": 3876567,
+    "original_sha256": "422124e0956ae7d22be2196e346cc6de6174a8ce8e9b3a083820cab8dc01af62",
+    "stored_sha256": "bc96238eef6953c62d183a0b56cd29088fa7537a77733f443c8be5d8e24e2c42",
+    "method": "Python lzma FORMAT_XZ, CHECK_CRC64, preset 6 (deterministic)"
+  },
+  {
+    "stored": "results/features/centring/centring_kappa.json.xz",
+    "original_name": "centring_kappa.json",
+    "original_bytes": 392425,
+    "original_sha256": "eea2dca2dd83e440ccd5c4603d5539abc0c232810df9e77b497b4346f73be2e3",
+    "stored_sha256": "2c7c4ec6f4c45242ff8278072ade5bc0be55956c7fe8d4e3b4e1aa05344a5dc8",
+    "method": "Python lzma FORMAT_XZ, CHECK_CRC64, preset 6 (deterministic)"
+  },
+  {
+    "stored": "results/features/rscripts/rscripts_manifest.json.xz",
+    "original_name": "rscripts_manifest.json",
+    "original_bytes": 2110774,
+    "original_sha256": "e3ec941651341c2220f4edfb356c1fdca85b9cc5c9fdf35f1a89184347ed0c49",
+    "stored_sha256": "d78bfb7781185039bed85a03abb8008007f3a81abef730eb350cbdc12141d1c0",
+    "method": "Python lzma FORMAT_XZ, CHECK_CRC64, preset 6 (deterministic)"
+  },
+  {
+    "stored": "results/features/rscripts/rscripts-bundle.json.xz",
+    "original_name": "rscripts-bundle.json",
+    "original_bytes": 1767915,
+    "original_sha256": "e83bc76e57a137b6f0ba520efb5743522d159a845b10e2a12137cbe883b40bcc",
+    "stored_sha256": "1bbd416d9c6b6b5368bab25d14ffba5f99df4bd754aa8feb5af68584b7d6c20f",
+    "method": "Python lzma FORMAT_XZ, CHECK_CRC64, preset 6 (deterministic)"
+  },
+  {
+    "stored": "results/features/rscripts/rs_out-bundle.json.xz",
+    "original_name": "rs_out-bundle.json",
+    "original_bytes": 1891228,
+    "original_sha256": "44eca8e021fdc8bc5dfa029307af560e667a4c94c5ea98d1f0f45706cf98cef4",
+    "stored_sha256": "4c71071c751495aab64c4007130834b3aec10cda10862c7b1e4f171f1cfb898f",
+    "method": "Python lzma FORMAT_XZ, CHECK_CRC64, preset 6 (deterministic)"
+  },
+  {
+    "stored": "results/features/rho/compare_inputs/rho_sample.json.xz",
+    "original_name": "rho_sample.json",
+    "original_bytes": 2353290,
+    "original_sha256": "25eee1e450b4025042c9cece02188801b8f36bb6dabf81a578f29ac174da7342",
+    "stored_sha256": "41a8d708f5d4fcfe6c0f3b909aef85f0287d0f0dab71f59e04049434244ada1a",
+    "method": "Python lzma FORMAT_XZ, CHECK_CRC64, preset 6 (deterministic)"
+  },
+  {
+    "stored": "results/features/rho/compare_inputs/rho_engine.jsonl.xz",
+    "original_name": "rho_engine.jsonl",
+    "original_bytes": 1284507,
+    "original_sha256": "a537f0c14e0609e2955adb51f68bba3b19f9de1750e16998adabb9034c3fd0c7",
+    "stored_sha256": "d26d90e90fe0cc8903724b2b999a3a555b4c76771c3d823c92f2067923b391eb",
+    "method": "Python lzma FORMAT_XZ, CHECK_CRC64, preset 6 (deterministic)"
+  },
+  {
+    "stored": "results/features/rho/compare_inputs/rho_ref-bundle.json.xz",
+    "original_name": "rho_ref-bundle.json",
+    "original_bytes": 1230040,
+    "original_sha256": "f623b59c7df382500bf9fa00419d4e355046a6222aa7deea5bc9e97ba843133e",
+    "stored_sha256": "8cb90bd63a2b68d4c22fd960005af4f4fb40f7b07b723eb79cd49a69585d4f22",
+    "method": "Python lzma FORMAT_XZ, CHECK_CRC64, preset 6 (deterministic)"
+  },
+  {
+    "stored": "results/features/rho/rho_engine_full.jsonl.xz",
+    "original_name": "rho_engine_full.jsonl",
+    "original_bytes": 1202842,
+    "original_sha256": "70d4069616ee8f55c0d8c6dcab489d059523fa6774ba8fb46cbd76e5167270a6",
+    "stored_sha256": "8bfdda4d219f0c02cd770b4e176725e5f5ac138272f786f5f8af0c0bd1bf111f",
+    "method": "Python lzma FORMAT_XZ, CHECK_CRC64, preset 6 (deterministic)"
+  }
+]

@@ -1,0 +1,41 @@
+{
+ "source": "Canonical run (quick mode): values as printed in the paper.",
+ "values": {
+  "datasets": {
+   "value": 3,
+   "decimals": 0
+  },
+  "grid_fits": {
+   "value": 137,
+   "decimals": 0
+  },
+  "grid_all_within_tolerance": {
+   "value": 1,
+   "decimals": 0
+  },
+  "grid_refusals_matched": {
+   "value": 13,
+   "decimals": 0
+  },
+  "linear_agree": {
+   "value": 3,
+   "decimals": 0
+  },
+  "spline4_fitted_by_R": {
+   "value": 2,
+   "decimals": 0
+  },
+  "spline4_agree": {
+   "value": 2,
+   "decimals": 0
+  },
+  "ex_R_slope": {
+   "value": -0.0326,
+   "decimals": 4
+  },
+  "ex_app_slope": {
+   "value": -0.0326,
+   "decimals": 4
+  }
+ }
+}

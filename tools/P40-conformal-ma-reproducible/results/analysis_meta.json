@@ -1,0 +1,18 @@
+{
+  "n_reviews": 365,
+  "n_heldout": 6595,
+  "widths": {
+    "median_full_conformal_over_standard": 0.912061799878421,
+    "share_full_conformal_wider": 0.386301369863014,
+    "median_fold_conformal_over_standard": 1.02521146910524,
+    "median_fold_cochrane_over_standard": 0.998053392054708,
+    "median_fold_conformal_over_cochrane": 1.02878943578498,
+    "median_fold_hksj_over_standard": 0.999007970343908
+  },
+  "ties_in_LOO_H1": 0,
+  "bootstrap": {
+    "B": 2000,
+    "seed": 20261102,
+    "rng": "Mersenne-Twister/Inversion/Rejection"
+  }
+}

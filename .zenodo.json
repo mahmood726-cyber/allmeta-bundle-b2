@@ -1,0 +1,79 @@
+{
+  "upload_type": "software",
+  "title": "Heterogeneity, meta-regression and multivariate models in the browser: validation archive",
+  "description": "Validation archive for the bundle paper 'Heterogeneity, meta-regression and multivariate models in the browser' (allmeta series, bundle B2). It contains, unchanged, the validation archives of seven tools checked against R: dose-response meta-analysis (paper P02, against dosresmeta), three-level meta-analysis (P07, against metafor), random-effects meta-regression (P08, against metafor), robust variance estimation (P15, against robumeta and clubSandwich), bivariate random-effects meta-analysis (P18, against mvmeta and metafor), unrestricted weighted least squares and multiplicative heterogeneity (P29, against metafor and netmeta) and conformal prediction intervals (P40, against an independent R recomputation). Each archive is a byte copy of its own repository at a pinned commit (listed in SOURCES.json); MANIFEST.sha256 and verify_bundle.py check the copy. P05 is cited, not included; P67, P69 and P71 are not included because their archive licences are not yet set (EXCLUDED.md). Each folder keeps its own licence: MIT for the archive tooling and the allmeta page snapshots; bundled third-party files (such as the webR runtime) keep their own licences, as stated in README.md.",
+  "creators": [
+    {
+      "name": "Woo, Andrew"
+    },
+    {
+      "name": "Ali, Syed Muhammad"
+    },
+    {
+      "name": "Leviatin, Cole"
+    },
+    {
+      "name": "Hussain, Qudsia Fatimah"
+    },
+    {
+      "name": "Khan, Haris"
+    },
+    {
+      "name": "Muhumuza, Christine"
+    },
+    {
+      "name": "Hanbury, Nikolai"
+    },
+    {
+      "name": "Ahmad, Mahmood",
+      "orcid": "0000-0001-9107-3704"
+    }
+  ],
+  "license": "MIT",
+  "version": "1.0.0",
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.23550228",
+      "relation": "hasPart",
+      "resource_type": "software",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.23538016",
+      "relation": "hasPart",
+      "resource_type": "software",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.23539088",
+      "relation": "hasPart",
+      "resource_type": "software",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.23834697",
+      "relation": "hasPart",
+      "resource_type": "software",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.23574707",
+      "relation": "hasPart",
+      "resource_type": "software",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.23515177",
+      "relation": "references",
+      "resource_type": "software",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.23833871",
+      "relation": "references",
+      "resource_type": "software",
+      "scheme": "doi"
+    }
+  ]
+}

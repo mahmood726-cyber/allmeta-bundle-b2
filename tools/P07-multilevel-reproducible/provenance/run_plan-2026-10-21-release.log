@@ -1,0 +1,249 @@
+=== 00 Local environment
+=== 01 R executable path
+=== 02 R personal libraries
+=== 03 Shared R libraries
+=== 04 Ignore personal R environ
+=== 05 CR2 library
+=== 06 Playwright
+=== 07 Integrity before execution
+RECUT INTEGRITY PASS: 185 app hashes; 390 source hashes; 18 validation pins; 9 webR package pins; original validation inputs unchanged.
+=== 08 Runtime preflight
+PREFLIGHT PASS: command targets, inputs and Python native imports available.
+=== 09 R package versions
+[1] "<LOCAL>\allmeta-offload/Rlib_extra"     
+[2] "<LOCAL>\p2to5/Rlib_rms"                 
+[3] "<LOCAL>\allmeta-offload/Rlib_dta"       
+[4] "<LOCAL>\AppData/Local/R/win-library/4.6"
+[5] "<LOCAL>\lanes/rv/Rlib_rv"               
+[6] "<LOCAL>\R/R-4.6.0/library"            
+metafor 5.2.1 
+metadat 1.6.0 
+Registered S3 method overwritten by 'clubSandwich':
+  method    from    
+  bread.mlm sandwich
+clubSandwich 0.7.0 
+jsonlite 2.0.0 
+R ENVIRONMENT PASS
+=== 10 Original R refit
+Loading required package: Matrix
+Loading required package: metadat
+Loading required package: numDeriv
+
+Loading the 'metafor' package (version 5.2-1). For an
+introduction to the package please type: help(metafor)
+
+dat.assink2016 OK
+dat.konstantopoulos2011 OK
+dat.berkey1998 OK
+dat.berkey1998r OK
+dat.kalaian1996 OK
+dat.knapp2017 OK
+dat.tannersmith2016 OK
+dat.riley2003 OK
+dat.mccurdy2020 OK
+dat.lehmann2018 OK
+dat.begg1989 OK
+dat.bakdash2021 OK
+dat.cohen1981 OK
+dat.craft2003 OK
+dat.crede2010 OK
+dat.white2020 OK
+dat.demir2022 OK
+dat.bornmann2007 OK
+dat.bourassa1996 OK
+dat.curtis1998 OK
+dat.besson2016 OK
+dat.anand1999 OK
+dat.yusuf1985 OK
+dat.hartmannboyce2018 OK
+dat.landenberger2005 OK
+dat.lim2014/m_o_size OK
+dat.lim2014/m_o_fecundity OK
+dat.lim2014/o_o_unadj OK
+dat.lim2014/o_o_adj OK
+dat.moura2021/dat OK
+dat.maire2019 OK
+dat.anker2025 OK
+dat.ishak2007 OK
+dat.dagostino1998 OK
+dat.axfors2021 OK
+dat.hannum2020 OK
+dat.obrien2003 OK
+dat.cannon2006 OK
+dat.fine1993 OK
+dat.chiarito2020 OK
+dat.karner2014 OK
+dat.nissen2007 OK
+dat.collins1985a OK
+dat.collins1985b OK
+[1] TRUE
+44 reference configurations refitted
+=== 11 Enter original rerun
+=== 12 Updated whole-page original run
+dat.assink2016 UI rows PASS
+dat.konstantopoulos2011 UI rows PASS
+dat.berkey1998 UI rows PASS
+dat.berkey1998r UI rows PASS
+dat.kalaian1996 UI rows PASS
+dat.knapp2017 UI rows PASS
+dat.tannersmith2016 UI rows PASS
+dat.riley2003 UI rows PASS
+dat.mccurdy2020 UI rows PASS
+dat.lehmann2018 UI rows PASS
+dat.begg1989 UI rows PASS
+dat.bakdash2021 UI rows PASS
+dat.cohen1981 UI rows PASS
+dat.craft2003 UI rows PASS
+dat.crede2010 UI rows PASS
+dat.white2020 UI rows PASS
+dat.demir2022 UI rows PASS
+dat.bornmann2007 UI rows PASS
+dat.bourassa1996 UI rows PASS
+dat.curtis1998 UI rows PASS
+dat.besson2016 UI rows PASS
+dat.anand1999 UI rows PASS
+dat.yusuf1985 UI rows PASS
+dat.hartmannboyce2018 UI rows PASS
+dat.landenberger2005 UI rows PASS
+dat.lim2014/m_o_size UI rows PASS
+dat.lim2014/m_o_fecundity UI rows PASS
+dat.lim2014/o_o_unadj UI rows PASS
+dat.lim2014/o_o_adj UI rows PASS
+dat.moura2021/dat UI rows PASS
+dat.maire2019 UI rows PASS
+dat.anker2025 UI rows PASS
+dat.ishak2007 UI rows PASS
+dat.dagostino1998 UI rows PASS
+dat.axfors2021 UI rows PASS
+dat.hannum2020 UI rows PASS
+dat.obrien2003 UI rows PASS
+dat.cannon2006 UI rows PASS
+dat.fine1993 UI rows PASS
+dat.chiarito2020 UI rows PASS
+dat.karner2014 UI rows PASS
+dat.nissen2007 UI rows PASS
+dat.collins1985a UI rows PASS
+dat.collins1985b UI rows PASS
+44/44 browser configurations run; 0 page errors
+=== 13 Return to archive
+=== 14 Original comparison
+mu: 44/44 pass; max difference 2.3390059139538621e-07; tolerance 1e-06; worst dat.fine1993
+se: 44/44 pass; max difference 3.1423260604679371e-07; tolerance 1e-06; worst dat.fine1993
+ciLo: 44/44 pass; max difference 3.8198399923694559e-07; tolerance 1e-06; worst dat.fine1993
+ciHi: 44/44 pass; max difference 8.4978518211098475e-07; tolerance 1e-06; worst dat.fine1993
+sigma2Between: 44/44 pass; max difference 5.5463724172796769e-07; tolerance 1e-06; worst dat.fine1993
+sigma2Within: 44/44 pass; max difference 4.6890289739920377e-07; tolerance 1e-06; worst dat.besson2016
+logLik: 44/44 pass; max difference 1.3277410384479676e-10; tolerance 1e-06; worst dat.chiarito2020
+UI_row_count: 44/44 pass; max difference 0; tolerance 0; worst None
+UI_REML_render: 44/44 pass; max difference 0; tolerance 0; worst None
+I2_study_formula: 44/44 pass; max difference 7.2164496600635175e-16; tolerance 1e-09; worst dat.bakdash2021
+I2_within_formula: 44/44 pass; max difference 3.8857805861880479e-16; tolerance 1e-09; worst dat.bakdash2021
+I2_sampling_formula: 44/44 pass; max difference 1.1657341758564144e-15; tolerance 1e-09; worst dat.bakdash2021
+528/528 checks pass
+RERUN PASS: 528/528 checks; no page errors.
+=== 15 Preserve previous extras stage
+=== 15 Stage extras
+RECUT INTEGRITY PASS: 185 app hashes; 390 source hashes; 18 validation pins; 9 webR package pins; original validation inputs unchanged.
+STAGED: rerun/plus; upstream scripts unchanged and relative paths preserved.
+=== 16 Extras numerical
+dat.assink2016 PASS
+dat.konstantopoulos2011 PASS
+dat.berkey1998 PASS
+dat.berkey1998r PASS
+dat.kalaian1996 PASS
+dat.knapp2017 PASS
+dat.tannersmith2016 PASS
+dat.riley2003 PASS
+dat.mccurdy2020 PASS
+dat.lehmann2018 PASS
+dat.begg1989 PASS
+dat.bakdash2021 PASS
+dat.cohen1981 PASS
+dat.craft2003 PASS
+dat.crede2010 PASS
+dat.white2020 PASS
+dat.demir2022 PASS
+dat.bornmann2007 PASS
+dat.bourassa1996 PASS
+dat.curtis1998 PASS
+dat.besson2016 PASS
+dat.anand1999 PASS
+dat.yusuf1985 PASS
+dat.hartmannboyce2018 PASS
+dat.landenberger2005 PASS
+dat.lim2014/m_o_size PASS
+dat.lim2014/m_o_fecundity PASS
+dat.lim2014/o_o_unadj PASS
+dat.lim2014/o_o_adj PASS
+dat.moura2021/dat PASS
+dat.maire2019 PASS
+dat.anker2025 PASS
+dat.ishak2007 PASS
+dat.dagostino1998 PASS
+dat.axfors2021 PASS
+dat.hannum2020 PASS
+dat.obrien2003 PASS
+dat.cannon2006 PASS
+dat.fine1993 PASS
+dat.chiarito2020 PASS
+dat.karner2014 PASS
+dat.nissen2007 PASS
+dat.collins1985a PASS
+dat.collins1985b PASS
+rv031_Bfew PASS
+rv032_Bfew PASS
+rv033_Bfew PASS
+rv034_Bfew PASS
+rv035_Bfew PASS
+rv036_Bfew PASS
+rv037_Bfew PASS
+rv038_Bfew PASS
+rv039_Bfew PASS
+rv040_Bfew PASS
+rv041_Bfew PASS
+rv042_Bfew PASS
+rv043_Bfew PASS
+rv044_Bfew PASS
+rv045_Bfew PASS
+rv046_Bfew PASS
+rv047_Bfew PASS
+rv048_Bfew PASS
+rv049_Bfew PASS
+rv050_Bfew PASS
+rv112_Fzz PASS
+PINNED PROFILE LIMITS INTERIOR 130/130
+RESTRICTED LOG-LIKELIHOOD NOT BELOW R 65/65
+{
+  "complete": true,
+  "configurations": 65,
+  "checks": 3835,
+  "passed": 3835,
+  "failed": [],
+  "bounds": {
+    "limits": 130,
+    "interior": 130,
+    "atDefaultBound": []
+  },
+  "likelihood": {
+    "configurations": 65,
+    "engineLower": []
+  }
+}
+=== 17 Print extras numerical total
+EXTRAS NUMERICAL: 3835/3835 checks pass; 130/130 profile limits interior.
+=== 18 Browser contracts
+ORIGINAL REPLAY 528/528
+EXTRAS REPLAY 10749/10749
+REPLAY PASS: 528/528 original; 10749/10749 extras; no page errors or missing/external requests.
+=== 19 Historical output reproduction
+PASS: 52/52 paper-value assertions; 528/528 final checks; 506/528 before fixes.
+=== 20 Integrity after execution
+RECUT INTEGRITY PASS: 185 app hashes; 390 source hashes; 18 validation pins; 9 webR package pins; original validation inputs unchanged.
+=== 21 Regenerate integrity manifests
+MANIFESTS REGENERATED (integrity only, not a validation pass)
+=== 22 Full archive verifier
+RECUT INTEGRITY PASS: 185 app hashes; 390 source hashes; 18 validation pins; 9 webR package pins; original validation inputs unchanged.
+PASS: 52/52 paper-value assertions; 528/528 final checks; 506/528 before fixes.
+ARCHIVE INTEGRITY/HISTORICAL REPRODUCTION PASS: 185 app hashes; 390 source hashes; 44 table rows; 528/528 historical checks; reproducible outputs and paired image pixels verified; no missing app assets; historical UI smoke 20/20 recorded; recut execution is separate.
+=== 23 Finish
+RUN_PLAN_COMPLETE

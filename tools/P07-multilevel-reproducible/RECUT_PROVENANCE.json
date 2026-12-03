@@ -1,0 +1,1436 @@
+{
+  "archive_version": "1.1.0",
+  "release_date": "2026-10-21",
+  "allmeta_version": "1.8.0",
+  "allmeta_commit": "1cb3f8409c7af75ed41f7e1811f9c502f900fc79",
+  "allmeta_doi": "10.5281/zenodo.23515177",
+  "candidate_commit_supplied_by_task": "d04b0a9",
+  "validation_status": "release run passed; see provenance/run_plan-2026-10-21-release.log",
+  "original_validation_sha256": {
+    ".gitattributes": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da",
+    ".gitignore": "023d592fd97f57a73713d8c0afcd71ef884bdd537f01e6adf435f91ae8dd8821",
+    "LICENSE": "05ac89555dffdedd1360a1fd01a584c6f3d6a0df404a72dd2d66b1d388a65952",
+    "validate.R": "7a9877fceebf143c368abf463903e0e0deab182909a4be67857024da498ef21e",
+    "analysis/make_outputs.py": "e6f5ba708eb4bd3f6b4dc8ac7ca8193e053e80272828a748c7591e9495d2c988",
+    "bench/audit.R": "d10590fff3f4aa827783130774081b1125403bfd2b33669ce82f1da3231a4a5b",
+    "bench/compare.py": "ac8d375a97e0d6f08181b009058641127e5734b57aee5f32d787cbe588d959fc",
+    "bench/compare_rerun.py": "6acd8bc91a12f99e69064acfca515fd122c1b5c01ec30af27748eac306da1bb9",
+    "bench/diagnose.R": "5c21f4903064bae1d6279593ec12701da439524b297a03121f1bf61f13ad5a04",
+    "bench/inventory.R": "431edcaba6c1742cbd5473040a58003996e500f0a2bc369cfbce3b5de2ddd09e",
+    "bench/reference.R": "754d4363c83dfe876b605432e2797c74a44f99bea9fec710f4706201e6add749",
+    "bench/rerun_reference.R": "f9bbb5981e38fd525fd5eacec17cac1575cab08c2888bb9bb8f7b6bccb045975",
+    "bench/run-app.mjs": "33c64b78a81f0edbcf7dfdb65196a02703a1bbb6c4a343b0af817b1795f9eaeb",
+    "bench/supplement.R": "a564f2b21e93f5900eec68c9bfaca2150ffc915185ea99d9611966b423e1312b",
+    "bench/ui_smoke.mjs": "6b3ced96a018a22f32cbc920e78bbd09a7374de73c3bf04bed43ea067eabfbb5",
+    "bench/wide.R": "7098bf7acabbe2587b29223d611ed80d994f1c9ea856ab647bb0719ecf3fd842",
+    "bench/docs/dat.aloe2013.txt": "0697ea31e478d1dab5bf732373ef4f8607a0942abbbf16b1b942c3589b1c7c4c",
+    "bench/docs/dat.anand1999.txt": "52dd658c902a1dfadfde0ec02941c8540a29165de35a59a30ab5caac61b54a6e",
+    "bench/docs/dat.anker2025.txt": "405d34364e6f0a5716e824ed9a8db96a3a6c1c2b98d4586e0965b8ee8cbb45d0",
+    "bench/docs/dat.assink2016.txt": "8f22d1f78e9f0862b270c894292179e491755c0d91954f394d10499d58a45e1b",
+    "bench/docs/dat.axfors2021.txt": "7b3a276b5f723f44a0a8fc732161dde71205c68eb6902330fda3c39f97aa1a54",
+    "bench/docs/dat.bakdash2021.txt": "7cb92ed862a58a2b73e5dffeaa67bfea2fd7966bcf4e15719d5b49b0a65a97a1",
+    "bench/docs/dat.baker2009.txt": "393a876d912d282dfb3ac7ad1fa1ef94bf56ca75b126936c533503d1ba3cd8a4",
+    "bench/docs/dat.bangertdrowns2004.txt": "9621a7d19fb4dc2da78e66d6927a74f5a1fddf3981f0fd0843a0f37e2ffff7e8",
+    "bench/docs/dat.bartos2023.txt": "ac098915f304ee70b88b5202d6772bdf89f84aedd32c4ac5b214c5b773b071fe",
+    "bench/docs/dat.baskerville2012.txt": "14093115842d76d7aa023e5169c726fbbb6c3b6f00f49e0f0bcc778723fa947c",
+    "bench/docs/dat.bassler2004.txt": "f970f00e59f1a281ff180bcfd52c2ede6ba919239a49996395ed3ea55192346e",
+    "bench/docs/dat.bauer2002.txt": "133b8a9d22d3cddde0ad602779fc313b6fbe2e911bc1335ef40dbe92e49d2f6b",
+    "bench/docs/dat.bcg.txt": "66c290d57134858c21858e38a11925aba661302a814502e4fb21820cf290fd9d",
+    "bench/docs/dat.begg1989.txt": "f797e6d97f6b72ca38df1d93f849aaf7b5af294d1eb5c03dfe181c52aebd5386",
+    "bench/docs/dat.berkey1998.txt": "ec6703430a82d537eac46b22beba0a5cd6bd6a58764fb473604f16e4fd6eb57a",
+    "bench/docs/dat.berkey1998r.txt": "ec6703430a82d537eac46b22beba0a5cd6bd6a58764fb473604f16e4fd6eb57a",
+    "bench/docs/dat.besson2016.txt": "dba11dab665f7a0311945d7827c508a4e6578a7e6d1c56fba40386ff43784ada",
+    "bench/docs/dat.bonett2010.txt": "6a71af2a58d29b6d5df8817563b78fd7e8d15d9889928313441e04b6f7e990ea",
+    "bench/docs/dat.bornmann2007.txt": "308565ca43328083b48c88c41150e32e89ce9e88adb495e90d95812aa426354f",
+    "bench/docs/dat.bourassa1996.txt": "29e7fa2c387bbce0d0aca524a252938733bc0f995952b011ef6322a1110ec1fb",
+    "bench/docs/dat.cannon2006.txt": "28031719d03bb242aa9273cdfebed8841f6741106232c1437da7c9ca56257e4f",
+    "bench/docs/dat.chiarito2020.txt": "a8281cc6b2459306f6257aadbc03a001432bbf638cce90e230ae9f49ad5aa195",
+    "bench/docs/dat.cohen1981.txt": "566d68653418bf371e6d4461162da21dc213270a79a61011133efcd2be69ed77",
+    "bench/docs/dat.colditz1994.txt": "38c4c3abeb42399f49f654dae06e1bcf272b0acda88e48b0769a82839862fc54",
+    "bench/docs/dat.collins1985a.txt": "b0ede4859dd444fa952fc9b8af1e2a12f34f7967373c71a8b298ce7aeb0c79fd",
+    "bench/docs/dat.collins1985b.txt": "0b056163dafba5e29c724c4bd01a4d933fd8161a9209d68055ced7ef63f09ab2",
+    "bench/docs/dat.craft2003.txt": "8e69905b977523baea22a6b8e098c35ffdf523842e1309938aecf4b6f340836a",
+    "bench/docs/dat.crede2010.txt": "92808b21d8f153d2e6e7f2a5f4da5da3899e1e65531034fef7239529644d2f7d",
+    "bench/docs/dat.crisafulli2020.txt": "2c0205e659834077d85dfdb19b158f67a17299b5593029fdfa8716a56d24c2fa",
+    "bench/docs/dat.curtin2002.txt": "2c30fa9ca8a191c1f214ae85c36bf1af771e2acc90233747b5540df5e831e2c9",
+    "bench/docs/dat.curtis1998.txt": "c618f061317dd3097ec3bcd91aa2fc5e72e1966c0e0d90d556072189d2645add",
+    "bench/docs/dat.dagostino1998.txt": "87c3b999e141b2ae6e0bb54c5e28a33325c687fa57beb3d0e92c8925ff955e08",
+    "bench/docs/dat.damico2009.txt": "d38e65e2683846012be31dfcd8c20ad17fd16ecb534fe28b961d525fc7336777",
+    "bench/docs/dat.debruin2009.txt": "add3f42916b77e8c8340bfa7bf14dc3c799d5cde8298611fa8fbaaa2efb4edee",
+    "bench/docs/dat.demir2022.txt": "8256d398b6631deb4b28d0e13e2841f4562ba4e914a9818addc7a09b19de35c2",
+    "bench/docs/dat.dogliotti2014.txt": "85b0db04aec19bf1f5d0491f3dfb0bbde71620580532e8936194f6f4ce4e8bbf",
+    "bench/docs/dat.dong2013.txt": "6b84d8cf6c6935398ec1372c09787d5382baff1f072f2309234706e8935d6f51",
+    "bench/docs/dat.dorn2007.txt": "621211960adb10e59bb91c505bdc767dea89c01fb48451f3b002bfd6a742f608",
+    "bench/docs/dat.dumouchel1994.txt": "07c8f35ffbbee9c713d37bcfec3c8dc86e1bd96830fece7964cbabfc2c08a431",
+    "bench/docs/dat.egger2001.txt": "2b88d831b59075503d9a3a38687553b6f156a29c74f3c42892fcc4d896829a00",
+    "bench/docs/dat.feng2019.txt": "d66c436841f3ace6bb2ab8a3fd4244bc2d9346a15be0664b0e823c6f6825b195",
+    "bench/docs/dat.fine1993.txt": "d7d44f3f1cdf838b7883ed1ed38a854064699e09a58c62101beaa91b65317a1c",
+    "bench/docs/dat.franchini2012.txt": "22c15d3086980ff17e1eeaa5c6506beb7bf10a3dd4e79776c6cd542c8ba30b11",
+    "bench/docs/dat.frank2008.txt": "276ce4e44b608a37af07cdc214248d3b44a91f604ba29e08db169fb4c22cd2cf",
+    "bench/docs/dat.furukawa2003.txt": "4e70cfb64027f00f8cdaa2a572e3a2159f67dbb5fb29d2b0b15a744b53b27ca3",
+    "bench/docs/dat.gibson2002.txt": "a78786de29bdf49cbb97c9b1eab992f3f63b498d25c689fc9ddbf925f725e9b8",
+    "bench/docs/dat.graves2010.txt": "fc21db6ac914a5deaa848f056333d4a85e68ee10d16f111a18af9cb7a724044b",
+    "bench/docs/dat.greb2008.txt": "29195a540f8de86badbe99c6f9e982b92e89867cf9c21a10d4d7bbc3395fd69f",
+    "bench/docs/dat.greenland1992.txt": "5d32b211adb65bced9d11392c49f9538ad2901c9e0df3bd8387a81c3e27b674f",
+    "bench/docs/dat.gurusamy2011.txt": "7f1b9a0757b109957e1cecea70fb89d637cf6ea221349390756351f545c3223d",
+    "bench/docs/dat.hackshaw1998.txt": "2a3df303664e878ffb9901e894045b7892a2e12400ceb3139bc4db726e7aefdb",
+    "bench/docs/dat.hahn2001.txt": "e9ca02216dc071e9f99377f6eea6f11391f8301c58c7934132d73ed045512715",
+    "bench/docs/dat.hannum2020.txt": "27fdcac3151c9132bc4478d29578e13e2c66b7892c75416e5cceb33c31a513ae",
+    "bench/docs/dat.hart1999.txt": "79c5d9c4f0cc2de6a43258e59ea46924228f322deb89c9c59ca7c10942560465",
+    "bench/docs/dat.hartmannboyce2018.txt": "ddd0b87afade896693beea02f20759187d9bcdaffc99861eccfe4845f8414641",
+    "bench/docs/dat.hasselblad1998.txt": "c0dc6d0efc7250f402a4dc23391c6ea411704b3af68aae3f01eb1fe134905d5d",
+    "bench/docs/dat.higgins2008.txt": "e573c5629a9d74c45bc15206913639e7f7b860d2b12047b6f6e92fe636a19b8a",
+    "bench/docs/dat.hine1989.txt": "fa7480904d4360f57450518b32dce62e58a30827fa1c2972fb48fb85c19839c2",
+    "bench/docs/dat.huber2000.txt": "ebb453999c448883bfad1a9fcc597c5262066c64e33237c10491a6c8c29a507a",
+    "bench/docs/dat.ishak2007.txt": "06e5e661652c2705531ef00fa8a415eef41616fc344149f246cd3a87aa92acaf",
+    "bench/docs/dat.kalaian1996.txt": "baafb536705361f9fd73b47de6f6412eb34bfaa6b4d9854e36a0087b2f858b0c",
+    "bench/docs/dat.karner2014.txt": "2c818d16a0a37d72480a4848c96154beddbc16b5344751f06624470b75039801",
+    "bench/docs/dat.kearon1998.txt": "385475e60b9038e558fbf193a9732e37afd35294b44bc2700415626a4ee1f527",
+    "bench/docs/dat.knapp2017.txt": "1fe3efc9d2bc7427664afd6a8a0218838f01e643801680e5af5871a1fcb5aabd",
+    "bench/docs/dat.konstantopoulos2011.txt": "6de477ef460c69318aa16a67efa20a112622a5b860f603449bbd28c353257567",
+    "bench/docs/dat.landenberger2005.txt": "fdc4d99f66faabff0a3bcd0c7fb1db32b58f487581eae007c1f96eb648d6155f",
+    "bench/docs/dat.laopaiboon2015.txt": "29925f3a599e1b5bbc040aada61faedd5f1d81631f1a5647cca2d9bd8f7c3a68",
+    "bench/docs/dat.lau1992.txt": "ee58486cf2e2553284be6d02723921b2bc0e8de189d0819a46bbf2ccb186eb34",
+    "bench/docs/dat.lee2004.txt": "fb83860eada61456c7163d619235364671f58cdec1ce2f7a4b6fdc7d312baeda",
+    "bench/docs/dat.lehmann2018.txt": "7773805632afae4516e9858a544e1edacb55681c90e1884dff64d7f6f06df2cb",
+    "bench/docs/dat.li2007.txt": "8b6e97312114e56ceb9a9dbb0b6bcd78251125969c8701e7c952558515ba8b96",
+    "bench/docs/dat.lim2014.txt": "28295aa4da9d9417ccd2c55691d9d600966cc301552f452ae013f586b81d6b07",
+    "bench/docs/dat.linde2005.txt": "38a725e279f1db52a90f332146874b3f495c40de8af48a180c8acde7c45ad823",
+    "bench/docs/dat.linde2015.txt": "f754cfb8af7ae6076cedf018652a95c0687937819e455e19f118a54572aef385",
+    "bench/docs/dat.linde2016.txt": "f3f43bc3c6da35a9148e7fce5d25c9a0c438d2eb0eba12d14947103dea84092b",
+    "bench/docs/dat.lloyd2010.txt": "d97f3a2456af5e8960e13d56b8c4b042a8a28db5976c96b736163b36b111730b",
+    "bench/docs/dat.lopez2019.txt": "3bc7314afb924ddffaca8e3aede7116654c8dc535b5f8c6c15b4b1d6958e7cc2",
+    "bench/docs/dat.maire2019.txt": "7146c615a8d7317aaac61bac2e8e01b9e8e459d9c826fffc6757fbffdf547686",
+    "bench/docs/dat.mccurdy2020.txt": "7afef28daa245818fbf06b6b01aa3a6690a4632ddb058eb495578ec92ad55732",
+    "bench/docs/dat.mcdaniel1994.txt": "10bb06dfde8afea8c89349e8fe6cd3110873bdbd071a45b6da9e09f962f79374",
+    "bench/docs/dat.meeker2017.txt": "2bca771d57dca94061c9ff550a1489e7442ccb4f54d2aab9cffeb448e7d01862",
+    "bench/docs/dat.metap.txt": "7823e0464c316c252b147bccbccd0ecb90d02118618868499b75a13b1295a37d",
+    "bench/docs/dat.michael2013.txt": "35af9a090128f8338791d9330fd01637640b499222c43e1a2a5e1e6dbdf0d3ef",
+    "bench/docs/dat.molloy2014.txt": "faccd6bb0ae63652ba607ef05e3af438ab909dcbc6bfe0060e223f6f72c2eb4e",
+    "bench/docs/dat.moore1998.txt": "48f7187cf73f2c93b2547da596058e43099fa113588ea362228e6124e372e822",
+    "bench/docs/dat.moura2021.txt": "ac4b004827400e09cd8f955e3fa661453a57a6a4e2a666b5d8661b9681d7fc60",
+    "bench/docs/dat.nakagawa2007.txt": "585ad247dbcb247c04b29fbb9a3d0000a1aff790790ed88013ad8a2265cd6d10",
+    "bench/docs/dat.nielweise2007.txt": "b71b1a8e169bf364039ca99e50595ce2fa79a6fbdadea7383cdde252b1c2c8e3",
+    "bench/docs/dat.nielweise2008.txt": "ab8d46c786197cc85c9464030479e5c4d6bfcbbd186d0309378aedc6e708e454",
+    "bench/docs/dat.nissen2007.txt": "9b6cf30740f30b78dcb33d052b8c842e5d39b172b4f7016f17141ff419af5210",
+    "bench/docs/dat.normand1999.txt": "a2ebff4b944e9d3e8c4a6856e0c07bd803ec2eb1f2a69a6eb5ab29ace313e811",
+    "bench/docs/dat.obrien2003.txt": "e789fe364c86c43778417b7e6334c12f0afb8f256f098a841b4b9624138a7c92",
+    "bench/docs/dat.pagliaro1992.txt": "9f06ed4e4dbc517d1fe0eb6d444678abe868ad4160a34b37c3619c1ff19d9a57",
+    "bench/docs/dat.pignon2000.txt": "635ca905af7aba14720096da1664e5c369cb1bb013eddd7bce9047e11b746cd6",
+    "bench/docs/dat.poole2003.txt": "a6f695f750d65a8712ac2c7ed5e1e10d629e132c8cbc4c352eda5eaba639c073",
+    "bench/docs/dat.pritz1997.txt": "173e9d950efe7ae2888225faa36804a5d353ae4dadabe1ef921c000cb89d4514",
+    "bench/docs/dat.quan2000.txt": "64366387da13cc80a9bded5257fa9c2844072c7dd1948ea5a4b76fba39fb46de",
+    "bench/docs/dat.raudenbush1985.txt": "83931c6088581879345ea15ecf6bb5fa5447c816a3f8469a742f70ea7a45b65e",
+    "bench/docs/dat.riley2003.txt": "209ccde0f7ab88c275d76684ccd77cfe7f5aebcc4f918400e8bb6f19127a6660",
+    "bench/docs/dat.rivera2025.txt": "4a5cf8a86de4ea5d3bddb10d287b9ed3752cecb18a10088832329d1b710dafc6",
+    "bench/docs/dat.roever2022.txt": "cc91706d9dab7092b043a73917217b296f07ff7555b6a23bde621fa6fc10b724",
+    "bench/docs/dat.senn2013.txt": "f3b8c079a22dc016bba55f6a5c0072c2976e5e0eeef124fc5e6c426ffabb5441",
+    "bench/docs/dat.spooner2002.txt": "e7b0efda1d845430b1d47907a30126c708af8cd70cc79d994db439fc5ebf1577",
+    "bench/docs/dat.steurer2006.txt": "41333b2e4f16231838b3ded0187b04b3015fff84aeda41fb2aa99e4db105d555",
+    "bench/docs/dat.stowe2010.txt": "697ef2b5c95fdbf3d37047f15e9e182842a794c0db6898a07811aa6a191ee25d",
+    "bench/docs/dat.tannersmith2016.txt": "c4c377f76f1f885d85489ec272928b1584219a609ef211b49546df8b048cf08e",
+    "bench/docs/dat.thompson1999.txt": "197265c64cae943a67b56d948c3e948302e4197c223225aa6ca041da56bd520d",
+    "bench/docs/dat.tian2009.txt": "00109f0ee8f7c6a84b0a5bf8068d19c82c9df7a29206767815d1e0fa117c1158",
+    "bench/docs/dat.ursino2021.txt": "f51e2b4f1905389604abe1b3b515257072f3da6878680b3ae516e84ebbd555ea",
+    "bench/docs/dat.vanhowe1999.txt": "f0800f773f406d9ffc8c45bc565c3888380bf8045543dbab6182b629a70caa04",
+    "bench/docs/dat.viechtbauer2021.txt": "cd0ffcde1192aef121c845d3e4f1134236cc19c6b3f95c72a173f39dc8de275a",
+    "bench/docs/dat.white2020.txt": "88ef896105eb2e12b95a875aee797b478e1ebc17f1b2679fad8fbc8af4701e03",
+    "bench/docs/dat.woods2010.txt": "2e9f7289419edd798f3fbac0b732a3d490485d9c44c0f2cd6440f53572182d6b",
+    "bench/docs/dat.yusuf1985.txt": "68e14b3422ca518117d6d6bb68efec8e93e55cf85191f3a40ce98a835d997117",
+    "data/corpus.json": "cd030b528ec84628e1c5ec5a27a6d8b5db195d309e7d0552bd4896260d628927",
+    "data/dataset-disposition.csv": "49f4eed5f04c1f81aad16270951755dc1baca347f76293bb56ec468e006fd8e3",
+    "data/inventory.csv": "164d3e1cf382d7e900622abb55b2e0b186aabf3864257283c9eb15983287abdf",
+    "expected/paper_values.json": "928f00f246ae8850c62d50d4a2eb5d8c5ef2009fc2dabde4296d7a8e9d0f2e95",
+    "outputs/before_check_ledger.json": "48f1b8fe22fcf9396abf8bc9b6a4f0186f5e5d8b7cbf5835b63a06ff0236b6ce",
+    "outputs/check_ledger.json": "edcf162b071ccaaf76c82452cb163a73a99815bc776e96293f17b536a74c2c7d",
+    "outputs/figure2_agreement.png": "96e7b05c307dd3f7da6fd6cd0f1d05f742220ca68ed1f6666980ebea4c3f6b6e",
+    "outputs/figure2_agreement.tif": "a7a1ea35672a113ab2f8099cdc771c1e9afb683a81b3fb53ba4f651234de21cc",
+    "outputs/notes.md": "6d5a4a3c53cb8c35a8f45f00d49b78b2a8eb8c8fd63aea322b3e6bf3b5994fa9",
+    "outputs/numbers.json": "5df5cdac5f7526d96f9dcbe7f7fa9224bb56dd67a6cd55cdfcb8a90beeca2de7",
+    "outputs/reproduction_report.md": "8b9e27786303930a60865a07c18b6e654ca4dbc60e95dad1351b6077c743c960",
+    "outputs/sizes.json": "1eb11e66658c5231bea18b3e80b7ea3949d7b8255940ec80311c18be5ce17a02",
+    "outputs/table1_by_dataset.csv": "1ce7cc789a0d1df5aeeec4b13711bf3bef4ca1e104321dbcfbf6504010c03043",
+    "outputs/table2_by_quantity.csv": "c52170f684a80d707cf84f30f7f8e2acc48556e7fe913d9f9e2996fe134a50f2",
+    "outputs/validate_R_table.csv": "4da9b302e70966687859c452a68df612def0f9c3e5cdee6408416d818b5c5fbf",
+    "outputs/visual_abstract.png": "69b8bccced9f355b4b9c36df8f9c9c69080e4b4578b86a6355ba46333ec7ce57",
+    "outputs/visual_abstract.tif": "5356df848f77f4f86958c90251fcd97857b6a612a64186742d979af2a157d42d",
+    "results/app-merged-e735558.json": "633f1f198e440c423f8f03c729fee313263c555d4d9ad0e029904c1ff10a0aff",
+    "results/app.json": "43e3720454697c2d16602614362d3dcc5bb0b178a40ea5b385772dcb511a0a82",
+    "results/asset-availability.json": "f23e59a2b14afa0e14baf7a8970951111fe08363348c943d29f60370cbdfe51c",
+    "results/comparison-initial.json": "170d9cdd31a84599d6871acf64597c5cc97403a75d60ff3a93d03de89b6acaae",
+    "results/comparison-patched.json": "96668ec6c2130bde879ad3847c5839370c24694885adaa5a7fcaf193ac2fed9f",
+    "results/comparison.json": "6528930dd3b10789fd697dcf6ddfffe25c62c0328b5e76ad71f6a77b0b8316b3",
+    "results/corpus.json": "cd030b528ec84628e1c5ec5a27a6d8b5db195d309e7d0552bd4896260d628927",
+    "results/dataset-disposition.csv": "49f4eed5f04c1f81aad16270951755dc1baca347f76293bb56ec468e006fd8e3",
+    "results/environment.json": "b567a985c4693fc165aec20a9e86e2959fa8bdeab1eb1f86744db3f9ce294498",
+    "results/fix.patch": "03a8699ebe7bd02cc33df0a68a2ccda3b96e0678d7e70934893ec48bc3cc7c03",
+    "results/inventory.csv": "164d3e1cf382d7e900622abb55b2e0b186aabf3864257283c9eb15983287abdf",
+    "results/maire-bfgs-reference.json": "db41e6a44554172d3916a67c0a226464e0cf3f20648092ac37adcb8cff8b0d3b",
+    "results/protocol.json": "b5de9e6eab2249cf70a52352a511c36dc18c57c03ceb3470d10102b13c0376f6",
+    "results/reference-console.txt": "744a92b637e47979e5ce06563c9e1eacef3f765a114f30ec1ae9caee2c300edb",
+    "results/reference-nlminb.json": "af3872751ad346a3995b40431331d7bc28e3d21cd60ef24c14f43615469e3239",
+    "results/reference.json": "5c200d44d0f0004f3f06e30895d20aaf27b54107a76f2c38d8c79f3402dcaf1e",
+    "results/RESULTS.md": "81fb9aaef0b10d138b37e498e52665960207786638dd6f39605146eb8685d4db",
+    "results/ui-smoke-status.json": "e745daa30ae67e99497fffba7b79306013932d3c60a35ecf233a57e2db2b14bf",
+    "results/ui-smoke.json": "e922ed1178bb9f0969e01f95210259773fa41dcf146e28239093f4e605e167f3"
+  },
+  "candidate_app_files": {
+    "hub/app-style.css": {
+      "sha256": "905dba05ebb123f3c3baec8b5691830b48eb9c9092648f5cba71be0efc6a12a6",
+      "reasons": [
+        "HTML link",
+        "existing archived asset",
+        "recursive asset literal in multilevel-ma/index.html"
+      ]
+    },
+    "hub/shared/a11y-landmarks.js": {
+      "sha256": "f7a89f3c72dd80f666d16d52592a7e60f45fba62efc9dfeb4c2faf7fb0e8b5a2",
+      "reasons": [
+        "HTML script",
+        "existing archived asset",
+        "recursive asset literal in multilevel-ma/index.html"
+      ]
+    },
+    "hub/shared/analysis-lifecycle.js": {
+      "sha256": "e8a5ff3fd7908469013e17a881083def5451f30a075f34584db8b9c086652afa",
+      "reasons": [
+        "HTML script",
+        "recursive asset literal in multilevel-ma/index.html"
+      ]
+    },
+    "hub/shared/axis-controls.js": {
+      "sha256": "7a5dd1033ee1b348eaedbffd2e14fdf8b1bd1d24318ab9e680c442e693613291",
+      "reasons": [
+        "HTML script",
+        "existing archived asset",
+        "recursive asset literal in multilevel-ma/index.html"
+      ]
+    },
+    "hub/shared/chart-download.js": {
+      "sha256": "7c21d0236af0515f7d8b424853d1c06f83f9e06327c82fdcadf1018a5fd5d883",
+      "reasons": [
+        "existing archived asset"
+      ]
+    },
+    "hub/shared/csv-upload.js": {
+      "sha256": "392d1cfb6f8633978e978f37d90f795828ad0d03ac642edbedfca2bcc439de34",
+      "reasons": [
+        "HTML script",
+        "existing archived asset",
+        "recursive asset literal in multilevel-ma/index.html"
+      ]
+    },
+    "hub/shared/glossary.ar.json": {
+      "sha256": "918cfd779291fc1df829d58f6f92f30f520c70206c59a2df3176d7a26752f533",
+      "reasons": [
+        "tooltip language switch: dynamic glossary suffix"
+      ]
+    },
+    "hub/shared/glossary.es.json": {
+      "sha256": "33038d3067deea675d67ed5caaa1c6e9a760a6a60821e8386a6e7c41ad17988b",
+      "reasons": [
+        "tooltip language switch: dynamic glossary suffix"
+      ]
+    },
+    "hub/shared/glossary.json": {
+      "sha256": "ff96263d3e828de5f681a814418487257dfc5625417c1aed8e87a7e3339672d8",
+      "reasons": [
+        "existing archived asset",
+        "recursive asset literal in multilevel-ma/index.html",
+        "tooltip language switch: dynamic glossary suffix"
+      ]
+    },
+    "hub/shared/glossary.zh.json": {
+      "sha256": "d04e7d3e3acbeceb51b8c1d7c3dcc3a7f762266c7c003e7700a19095472504ea",
+      "reasons": [
+        "tooltip language switch: dynamic glossary suffix"
+      ]
+    },
+    "hub/shared/plot-export.js": {
+      "sha256": "c8423a5ead0fdf213a7798eee68245407e4e4a95f0b25c83b020b57ba4c1d0f1",
+      "reasons": [
+        "HTML script",
+        "recursive asset literal in multilevel-ma/index.html"
+      ]
+    },
+    "hub/shared/reset-undo.js": {
+      "sha256": "467e815bc5129c09125f736c61eb0a0e12b8375b7d63d868921ec6224e028ce5",
+      "reasons": [
+        "HTML script",
+        "existing archived asset",
+        "recursive asset literal in multilevel-ma/index.html"
+      ]
+    },
+    "hub/shared/results-export.js": {
+      "sha256": "aa484e6bd3cbe2098e677e171b07fdc82ab73027637d56e3b59635aa831b545d",
+      "reasons": [
+        "HTML script",
+        "existing archived asset",
+        "recursive asset literal in multilevel-ma/index.html"
+      ]
+    },
+    "hub/shared/tooltips.js": {
+      "sha256": "bbd9b0e117877c089549208d4d2b2d6dde0aa9c7ff8c02e3c035c22ee1e678e3",
+      "reasons": [
+        "HTML script",
+        "existing archived asset",
+        "recursive asset literal in multilevel-ma/index.html"
+      ]
+    },
+    "hub/shared/url-state.js": {
+      "sha256": "f15ee8a8c29faf1c3878f6be7de17559c83bf2e1621a711f146b1b4896772f4b",
+      "reasons": [
+        "HTML script",
+        "existing archived asset",
+        "recursive asset literal in multilevel-ma/index.html"
+      ]
+    },
+    "hub/shared/vendor/jspdf.min.js": {
+      "sha256": "98ccf17aa10c20bb1301762618fcc9b6ab3a4e7f26b6071d64d0b41154df3875",
+      "reasons": [
+        "plot-export lazy PDF loader",
+        "recursive asset literal in hub/shared/chart-download.js",
+        "recursive asset literal in hub/shared/plot-export.js",
+        "recursive import/fetch/URL in hub/shared/chart-download.js",
+        "recursive import/fetch/URL in hub/shared/plot-export.js"
+      ]
+    },
+    "multilevel-ma/index.html": {
+      "sha256": "69865669974dd0f6ec9ab6525b74e4ab2793e9005a65c4734a71249aba16e716",
+      "reasons": [
+        "existing archived asset"
+      ]
+    },
+    "multilevel-ma/plus-engine.js": {
+      "sha256": "dc98139c1c2a18765aa176c2820267d1e8c158a842cd22e007d246146de26d10",
+      "reasons": [
+        "HTML script",
+        "recursive asset literal in multilevel-ma/validate/compare-plus.mjs"
+      ]
+    },
+    "multilevel-ma/plus-ui.js": {
+      "sha256": "648e7d9e7b87d466760c5a4a6091a6072e7bfaf5e001223c912f106dc10a2ebe",
+      "reasons": [
+        "HTML script"
+      ]
+    },
+    "multilevel-ma/validate/MANIFEST-plus.json": {
+      "sha256": "a0cf41bf557c348fac34faedd547b5e09bfbed3c64b1cbcb290abdd50583bccc",
+      "reasons": [
+        "recursive asset literal in multilevel-ma/validate/pin-plus.mjs",
+        "validation scripts, pins and fetched corpus"
+      ]
+    },
+    "multilevel-ma/validate/MANIFEST.json": {
+      "sha256": "8fac1c16e321a91d8cf25c73bf56a7f469383cd391bfb4be710644df7f9ae808",
+      "reasons": [
+        "validation scripts, pins and fetched corpus"
+      ]
+    },
+    "multilevel-ma/validate/README-plus.md": {
+      "sha256": "005e3890708b63a4eb6fab83389ace7fbe98d3337a8b70503619e95e55cb31d3",
+      "reasons": [
+        "validation scripts, pins and fetched corpus"
+      ]
+    },
+    "multilevel-ma/validate/README.md": {
+      "sha256": "a83b831f39709ead4bf7b88dec2177a2ddc7b647bc9a38f06c58afda2ccaac83",
+      "reasons": [
+        "validation scripts, pins and fetched corpus"
+      ]
+    },
+    "multilevel-ma/validate/adapter.js": {
+      "sha256": "3666944a5b38542de22afa9c1da295efd91df9b3fe749111d63d8ce12c10fe84",
+      "reasons": [
+        "HTML script",
+        "recursive asset literal in multilevel-ma/index.html",
+        "validation scripts, pins and fetched corpus"
+      ]
+    },
+    "multilevel-ma/validate/compare-plus.mjs": {
+      "sha256": "058fea29a8c7dd8c4536bf4f8a26f35e1fb874ee60aaea302c63a78580abe1bd",
+      "reasons": [
+        "validation scripts, pins and fetched corpus"
+      ]
+    },
+    "multilevel-ma/validate/corpus/corpus.json": {
+      "sha256": "58d8fa87fdc1b83c57c3f278314a4313d047f6d332276ee3902df2f4655aabf3",
+      "reasons": [
+        "recursive asset literal in multilevel-ma/validate/adapter.js",
+        "recursive import/fetch/URL in multilevel-ma/validate/pin-plus.mjs",
+        "validation scripts, pins and fetched corpus"
+      ]
+    },
+    "multilevel-ma/validate/corpus/reference.json": {
+      "sha256": "993942279a48d9244b49e6629b4aa2c08f71bdc9b9a46dea836c8f0fe6c01845",
+      "reasons": [
+        "recursive asset literal in multilevel-ma/validate/adapter.js",
+        "validation scripts, pins and fetched corpus"
+      ]
+    },
+    "multilevel-ma/validate/dataset-disposition-plus.csv": {
+      "sha256": "24f96fa83ccb2906f8f5131568863caccd2a29191e8a5b61995bd8237b3fbe0f",
+      "reasons": [
+        "validation scripts, pins and fetched corpus"
+      ]
+    },
+    "multilevel-ma/validate/generate-plus.R": {
+      "sha256": "d4c34e391ff64a7e9c066bdb7fb167b3e311e28cd505e4d870d3c108353c5443",
+      "reasons": [
+        "validation scripts, pins and fetched corpus"
+      ]
+    },
+    "multilevel-ma/validate/generate-regimes-plus.R": {
+      "sha256": "d467af114d672ca93a4789779b097d926c2c4fa7d47ee43e46549163af683033",
+      "reasons": [
+        "validation scripts, pins and fetched corpus"
+      ]
+    },
+    "multilevel-ma/validate/numerical-plus.json": {
+      "sha256": "7eb20e04d798c038512b73c1633dd909d8cb01ae636859e2c49b67b6637db18e",
+      "reasons": [
+        "recursive import/fetch/URL in multilevel-ma/validate/compare-plus.mjs",
+        "validation scripts, pins and fetched corpus"
+      ]
+    },
+    "multilevel-ma/validate/pin-plus.mjs": {
+      "sha256": "556cc073d71bb7e5b1dff941df0ef509a69d07ce4419a09047fc2dd9c2368840",
+      "reasons": [
+        "validation scripts, pins and fetched corpus"
+      ]
+    },
+    "multilevel-ma/validate/plus-adapter.js": {
+      "sha256": "e297cca86efe55ceb4302d4a8313311520dcc7ee419026726cc367e5c9b28abc",
+      "reasons": [
+        "HTML script",
+        "recursive asset literal in multilevel-ma/index.html",
+        "validation scripts, pins and fetched corpus"
+      ]
+    },
+    "multilevel-ma/validate/plus-corpus/corpus-plus.json": {
+      "sha256": "58d8fa87fdc1b83c57c3f278314a4313d047f6d332276ee3902df2f4655aabf3",
+      "reasons": [
+        "recursive asset literal in multilevel-ma/validate/pin-plus.mjs",
+        "recursive asset literal in multilevel-ma/validate/plus-adapter.js",
+        "recursive asset literal in multilevel-ma/validate/plus-pins.js",
+        "validation scripts, pins and fetched corpus"
+      ]
+    },
+    "multilevel-ma/validate/plus-corpus/divergences-plus.json": {
+      "sha256": "21a19b4d5ed5eac8455f7b94330235d5b628904dccb91fd0c55fe308f2b9dc04",
+      "reasons": [
+        "recursive asset literal in multilevel-ma/validate/plus-pins.js",
+        "recursive import/fetch/URL in multilevel-ma/validate/pin-plus.mjs",
+        "validation scripts, pins and fetched corpus"
+      ]
+    },
+    "multilevel-ma/validate/plus-corpus/environment-plus.json": {
+      "sha256": "d0f43db52138026c73731985b2d08f1c271bd86b51003ac06495ba8eb8e216d0",
+      "reasons": [
+        "recursive asset literal in multilevel-ma/validate/plus-pins.js",
+        "validation scripts, pins and fetched corpus"
+      ]
+    },
+    "multilevel-ma/validate/plus-corpus/inventory-plus.json": {
+      "sha256": "492dc876a48bcdd2d972b8fe6ba897ba6a57be270df880acf9c48f150225ae62",
+      "reasons": [
+        "recursive asset literal in multilevel-ma/validate/plus-pins.js",
+        "validation scripts, pins and fetched corpus"
+      ]
+    },
+    "multilevel-ma/validate/plus-corpus/reference-plus.json": {
+      "sha256": "4162368c9845c80e5a6af71851aef73dfdebd13fb873d946d8b5891982094e49",
+      "reasons": [
+        "recursive asset literal in multilevel-ma/validate/plus-adapter.js",
+        "recursive asset literal in multilevel-ma/validate/plus-pins.js",
+        "recursive import/fetch/URL in multilevel-ma/validate/pin-plus.mjs",
+        "validation scripts, pins and fetched corpus"
+      ]
+    },
+    "multilevel-ma/validate/plus-corpus/regime-corpus-plus.json": {
+      "sha256": "114f334bf0d671fa36ee1e9fbcee8927c6ded262e95b8896ea91d3e1d6e09b78",
+      "reasons": [
+        "recursive asset literal in multilevel-ma/validate/plus-adapter.js",
+        "recursive asset literal in multilevel-ma/validate/plus-pins.js",
+        "validation scripts, pins and fetched corpus"
+      ]
+    },
+    "multilevel-ma/validate/plus-corpus/regime-reference-plus.json": {
+      "sha256": "ec48afada53ad6cb347aa39549c914fd05c8f94ec9dc3f5df7e5e7d4987ea7f6",
+      "reasons": [
+        "recursive asset literal in multilevel-ma/validate/plus-adapter.js",
+        "recursive asset literal in multilevel-ma/validate/plus-pins.js",
+        "recursive import/fetch/URL in multilevel-ma/validate/pin-plus.mjs",
+        "validation scripts, pins and fetched corpus"
+      ]
+    },
+    "multilevel-ma/validate/plus-evidence/live-plus.json": {
+      "sha256": "bef0cc7aa29b66eb083e8c026750d3c6cef755c7adf8f9e0d6feabf69a428a2f",
+      "reasons": [
+        "validation scripts, pins and fetched corpus"
+      ]
+    },
+    "multilevel-ma/validate/plus-evidence/replay-plus.json": {
+      "sha256": "31d691a29a08cf8d6031012dcc6b81a9345e76fa737ce320bf6331d8747a1db4",
+      "reasons": [
+        "validation scripts, pins and fetched corpus"
+      ]
+    },
+    "multilevel-ma/validate/plus-pins.js": {
+      "sha256": "015554e17a260ecf9e1518c442f461e22568d64d95d155f7162dbf14a266afe7",
+      "reasons": [
+        "HTML script",
+        "recursive asset literal in multilevel-ma/index.html",
+        "recursive asset literal in multilevel-ma/validate/pin-plus.mjs",
+        "validation scripts, pins and fetched corpus"
+      ]
+    },
+    "multilevel-ma/validate/profile-limit-plus.R": {
+      "sha256": "ce43466edf05762188781a3f0e57f3b0e0f33508649f06b08f0c2ac0e8ddfb03",
+      "reasons": [
+        "validation scripts, pins and fetched corpus"
+      ]
+    },
+    "multilevel-ma/validate/refine-plus.R": {
+      "sha256": "4f28efb67ac50f53d670ee8d2f431366fea9b47c9009f4b52867c4b2fd391182",
+      "reasons": [
+        "validation scripts, pins and fetched corpus"
+      ]
+    },
+    "multilevel-ma/validate/refine-reference-plus.R": {
+      "sha256": "0bf674cce9e5a4f15be6a5ed9ab829088e5933f58fe4b54b943572a331e8a933",
+      "reasons": [
+        "validation scripts, pins and fetched corpus"
+      ]
+    },
+    "multilevel-ma/validate/regime-corpus-plus.R": {
+      "sha256": "eb68edc9ba36cb92a0603c12df7d0056306a662e0678906cd6f1ebbcd77b82f3",
+      "reasons": [
+        "validation scripts, pins and fetched corpus"
+      ]
+    },
+    "r-shiny/shinylive/webr/R.js": {
+      "sha256": "76b046ea4e8ab0fd1268db9000bcaf65004f654d969231d339598cdc6d4c80cc",
+      "reasons": [
+        "webR lazy runtime"
+      ]
+    },
+    "r-shiny/shinylive/webr/R.wasm": {
+      "sha256": "b2e87bafe6245e72b50044dd5678303981491c275a393a30dcaec903dea8a500",
+      "reasons": [
+        "webR lazy runtime"
+      ]
+    },
+    "r-shiny/shinylive/webr/libRblas.so": {
+      "sha256": "d4e703f3ae2783d2f63464fe49a9db44e4db48adedd042b54a5a2c74b7f67825",
+      "reasons": [
+        "webR lazy runtime"
+      ]
+    },
+    "r-shiny/shinylive/webr/libRlapack.so": {
+      "sha256": "aedceeaf3bae382dc242afd9c84f9169c8ebaa8cc8130e0e7e4167be5a2a5244",
+      "reasons": [
+        "webR lazy runtime"
+      ]
+    },
+    "r-shiny/shinylive/webr/library.data.gz": {
+      "sha256": "e085881f95d3adc7aa9c987914f8fcc3134dfdaa11f54f1f8f866933df97dd57",
+      "reasons": [
+        "webR lazy runtime"
+      ]
+    },
+    "r-shiny/shinylive/webr/library.js.metadata": {
+      "sha256": "5f913740641af3c621bcc4ef2959d2ad67a121c21d437429ea61e2d68acd26c5",
+      "reasons": [
+        "webR lazy runtime"
+      ]
+    },
+    "r-shiny/shinylive/webr/packages/Matrix/Matrix_1.7-5.tgz": {
+      "sha256": "408f6f9226d1849eddefbd00c866c4836ccc1803e6ab5bdfc107d5170585685c",
+      "reasons": [
+        "webR metafor dependency: Matrix"
+      ]
+    },
+    "r-shiny/shinylive/webr/packages/lattice/lattice_0.22-9.tgz": {
+      "sha256": "ba5d01351d5a75dbf9193c03ba33ef7141dc27aea835c9dc9e0b1c41544b0822",
+      "reasons": [
+        "webR metafor dependency: lattice"
+      ]
+    },
+    "r-shiny/shinylive/webr/packages/mathjaxr/mathjaxr_2.0-0.tgz": {
+      "sha256": "0309e3ecbf1363c09f7434c3a02275f98436367d57f20f448090d73bc507945e",
+      "reasons": [
+        "webR metafor dependency: mathjaxr"
+      ]
+    },
+    "r-shiny/shinylive/webr/packages/metadat/metadat_1.4-0.tgz": {
+      "sha256": "581a0d76b2c0b4a22baa017fee61750740f7a13a22c5a546971d5a64f410a7b2",
+      "reasons": [
+        "webR metafor dependency: metadat"
+      ]
+    },
+    "r-shiny/shinylive/webr/packages/metafor/metafor_4.8-0.tgz": {
+      "sha256": "746f8ab2d0d85b03a3f07ead0340193a04defd1f871dd6511dd758a9f2ff28b0",
+      "reasons": [
+        "webR metafor dependency: metafor"
+      ]
+    },
+    "r-shiny/shinylive/webr/packages/nlme/nlme_3.1-169.tgz": {
+      "sha256": "cb1b992c11ec78fe4529441ab6e684c3a9929661b86890cec3beff7f45ebdb61",
+      "reasons": [
+        "webR metafor dependency: nlme"
+      ]
+    },
+    "r-shiny/shinylive/webr/packages/numDeriv/numDeriv_2016.8-1.1.tgz": {
+      "sha256": "d4a872a6f04de8b74fbc24e479152916f87618295b092930f00ec3ce83b7f866",
+      "reasons": [
+        "webR metafor dependency: numDeriv"
+      ]
+    },
+    "r-shiny/shinylive/webr/packages/pbapply/pbapply_1.7-4.tgz": {
+      "sha256": "a256290bd68d1e73b129c9483c7746d71c32e62a0cc25bfe595ce7b6a8b495ff",
+      "reasons": [
+        "webR metafor dependency: pbapply"
+      ]
+    },
+    "r-shiny/shinylive/webr/repo/bin/emscripten/contrib/4.5/digest_0.6.39.tgz": {
+      "sha256": "3aaa3c2acf4af9fd93c78db33878aaff91568da71c7de14e30a6baafcac0c6b9",
+      "reasons": [
+        "webR metafor dependency: digest"
+      ]
+    },
+    "r-shiny/shinylive/webr/repo/manifest.json": {
+      "sha256": "4d356533f751abeea8d2e32ceb5948ef100aff865ce09a233b1f6c578ae53313",
+      "reasons": [
+        "webR package manifest"
+      ]
+    },
+    "r-shiny/shinylive/webr/vfs/etc/fonts/fonts.conf": {
+      "sha256": "a93efbf9eec83d72a463f1d52f54043a8afa6ae7cc05609deda73232525e7bc0",
+      "reasons": [
+        "webR virtual filesystem"
+      ]
+    },
+    "r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem": {
+      "sha256": "64dfd5b1026700e0a0a324964749da9adc69ae5e51e899bf16ff47d6fd0e9a5e",
+      "reasons": [
+        "webR virtual filesystem"
+      ]
+    },
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/doc.data.gz": {
+      "sha256": "887c1c88e741e0735974c43bd75cfe7d623f3b3e0f85990bde05334986362b7e",
+      "reasons": [
+        "webR virtual filesystem"
+      ]
+    },
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/doc.js.metadata": {
+      "sha256": "85321ed71f8776da09c409982d3cfd212245c61c8bc228cb59c5d4676f3d4d10",
+      "reasons": [
+        "webR virtual filesystem"
+      ]
+    },
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/base/demo.data.gz": {
+      "sha256": "772f6b5678ba0221f6fb59f142ebe5fe619988b5e1f0fcb1114a9e9f505feacf",
+      "reasons": [
+        "webR virtual filesystem"
+      ]
+    },
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/base/demo.js.metadata": {
+      "sha256": "817a60920b30a5cb29e39c4e3fd3778de49c84555c4bd7f5ad6b79da69671653",
+      "reasons": [
+        "webR virtual filesystem"
+      ]
+    },
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/base/help.data.gz": {
+      "sha256": "8cbb1c69cc48b0b5b27aa8dc5b5a84418b2b6f602809d55debb57e779e6e36d4",
+      "reasons": [
+        "webR virtual filesystem"
+      ]
+    },
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/base/help.js.metadata": {
+      "sha256": "b038c165e4b969e1192ecd0ae6cae604fa606af558a7086a397a17bccb452d8d",
+      "reasons": [
+        "webR virtual filesystem"
+      ]
+    },
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/base/html.data.gz": {
+      "sha256": "3a931d021aa201ef85f4abc0160f4441947deea8269c2d9e0eee18453f4a5a20",
+      "reasons": [
+        "webR virtual filesystem"
+      ]
+    },
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/base/html.js.metadata": {
+      "sha256": "7ec8375886b13129e2aaa7db73c9e12901c07f15d258534e94b21266d4b9ad9e",
+      "reasons": [
+        "webR virtual filesystem"
+      ]
+    },
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/compiler/help.data.gz": {
+      "sha256": "e475924a020c0522c2a7b8d94616b43de6938e91550a58456c6d1fa46fbc95dc",
+      "reasons": [
+        "webR virtual filesystem"
+      ]
+    },
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/compiler/help.js.metadata": {
+      "sha256": "f939e01a70887408ce8164bddcb0d9198ae50a2d8b8a0808524b51ddba22f3a6",
+      "reasons": [
+        "webR virtual filesystem"
+      ]
+    },
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/compiler/html.data.gz": {
+      "sha256": "8fdf27e1bd58c64af2846d573ac602cddbe01c855d801b0350ecb200965abd4a",
+      "reasons": [
+        "webR virtual filesystem"
+      ]
+    },
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/compiler/html.js.metadata": {
+      "sha256": "6f42fbae51421886685ebe850df8790524f0f96d0c0c07a86a145b9779c7bf2e",
+      "reasons": [
+        "webR virtual filesystem"
+      ]
+    },
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/datasets/help.data.gz": {
+      "sha256": "325d74237ed06403e6ce21bb0bb205f36c790c44afe6b9dc66f33250e37a72b7",
+      "reasons": [
+        "webR virtual filesystem"
+      ]
+    },
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/datasets/help.js.metadata": {
+      "sha256": "e6639c6814fcd62010cb9b5e58455d85df50b683b9fd5d93cc31b8dd11a85505",
+      "reasons": [
+        "webR virtual filesystem"
+      ]
+    },
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/datasets/html.data.gz": {
+      "sha256": "88fa5c54f90b2f808535e691bc57b4b1ee40f3adbd54982ce90ed63c0295d54c",
+      "reasons": [
+        "webR virtual filesystem"
+      ]
+    },
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/datasets/html.js.metadata": {
+      "sha256": "d4b5aacd8b2a21ea37d3dd08e3a150017017a51c3f9704396f4e1b6c1cc1b525",
+      "reasons": [
+        "webR virtual filesystem"
+      ]
+    },
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/grDevices/afm.data.gz": {
+      "sha256": "d95b7d0680165834cec92ba66c0210dd561ada90c4fdb991b2a59f987b29ad55",
+      "reasons": [
+        "webR virtual filesystem"
+      ]
+    },
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/grDevices/afm.js.metadata": {
+      "sha256": "3e88061dfecc14c6cd1386be85d4fef59fe1f964312db41903e471ed74e7cf02",
+      "reasons": [
+        "webR virtual filesystem"
+      ]
+    },
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/grDevices/demo.data.gz": {
+      "sha256": "ed6fdbda792afd05cadf1ca3b568873c71e62783c22784f0c5f0899a1fdf0563",
+      "reasons": [
+        "webR virtual filesystem"
+      ]
+    },
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/grDevices/demo.js.metadata": {
+      "sha256": "2a51924eaee18cbe41bfe8f11ae70f083748d97ef5cbbb77bd3c3a133eaad471",
+      "reasons": [
+        "webR virtual filesystem"
+      ]
+    },
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/grDevices/enc.data.gz": {
+      "sha256": "4ffa00c91977c5feed5cbdfec4ed8ae3fb023dc6e9fa3a305551d963305eb6e5",
+      "reasons": [
+        "webR virtual filesystem"
+      ]
+    },
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/grDevices/enc.js.metadata": {
+      "sha256": "fd6fb479b499da19fe442318ac147bdda2557a087ff19acda5a220fbe6686617",
+      "reasons": [
+        "webR virtual filesystem"
+      ]
+    },
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/grDevices/fonts.data.gz": {
+      "sha256": "1826792690ca81c105bedd79f0399033ae3fa434213d764039927b72f981edb7",
+      "reasons": [
+        "webR virtual filesystem"
+      ]
+    },
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/grDevices/fonts.js.metadata": {
+      "sha256": "a59f1e81fa5a21f6b6fb91b6a51ad9944cff3283d5891c9427a3702573b6d65c",
+      "reasons": [
+        "webR virtual filesystem"
+      ]
+    },
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/grDevices/help.data.gz": {
+      "sha256": "0f9051c914c9930a582f490d9e4adc573027c9c1259f81976e55914e488e9dd6",
+      "reasons": [
+        "webR virtual filesystem"
+      ]
+    },
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/grDevices/help.js.metadata": {
+      "sha256": "a99e271e1a105458622e9a7e8272fa59c3469d85e29f66c4d20c0049e6fb28fd",
+      "reasons": [
+        "webR virtual filesystem"
+      ]
+    },
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/grDevices/html.data.gz": {
+      "sha256": "c1d09b0e77ea023bfc05e878e1c5f96378b52c91c4fc631b82cf120ac5a238ae",
+      "reasons": [
+        "webR virtual filesystem"
+      ]
+    },
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/grDevices/html.js.metadata": {
+      "sha256": "c2ee0a61b09077dfdd2298c7ddbde6c70dd9a1a35770d6dba0040bb227f25a6e",
+      "reasons": [
+        "webR virtual filesystem"
+      ]
+    },
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/grDevices/libs.data.gz": {
+      "sha256": "99f073ec90fa44ed05a386e055a67d4055583e43f876cc0061c75bd9f81cd8f1",
+      "reasons": [
+        "webR virtual filesystem"
+      ]
+    },
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/grDevices/libs.js.metadata": {
+      "sha256": "3483a14261dd380a6d1e643312773c340356c064451525ecfd2db9324aa7a259",
+      "reasons": [
+        "webR virtual filesystem"
+      ]
+    },
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/graphics/demo.data.gz": {
+      "sha256": "6c4b104739383f64d792e27a7aabfaebbfab648ac70848d01dfbf4b59da8804b",
+      "reasons": [
+        "webR virtual filesystem"
+      ]
+    },
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/graphics/demo.js.metadata": {
+      "sha256": "0aa484bd6c0eb0f9055a7bdd206c6162016cc84147ea1bf3229671cd56f09898",
+      "reasons": [
+        "webR virtual filesystem"
+      ]
+    },
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/graphics/help.data.gz": {
+      "sha256": "53dad1bed33cc28640906f21328a77ff115a24c0796216bc97299aff1e41865d",
+      "reasons": [
+        "webR virtual filesystem"
+      ]
+    },
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/graphics/help.js.metadata": {
+      "sha256": "57c883a8537ec63d79ae4b84f2b9ac5add8c43b151e3f66972c670610e174fb2",
+      "reasons": [
+        "webR virtual filesystem"
+      ]
+    },
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/graphics/html.data.gz": {
+      "sha256": "41fc071f1c195d8dcd919862437e6504426a98448594c32b4eabf060de335457",
+      "reasons": [
+        "webR virtual filesystem"
+      ]
+    },
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/graphics/html.js.metadata": {
+      "sha256": "8d19a817255db58f27a72799be256af0ca593575f0290e1d631cf677491a10de",
+      "reasons": [
+        "webR virtual filesystem"
+      ]
+    },
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/grid/doc.data.gz": {
+      "sha256": "9342b5982ba2b0298026763d29cc3ef4f8aec5a66e8edd34672e4f6ee3305ad1",
+      "reasons": [
+        "webR virtual filesystem"
+      ]
+    },
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/grid/doc.js.metadata": {
+      "sha256": "1492f7f6298a84226691eaec51ba29879aec29b23b23c1c9e86b04fd34a98eb9",
+      "reasons": [
+        "webR virtual filesystem"
+      ]
+    },
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/grid/help.data.gz": {
+      "sha256": "4a48a2c967d342b5390e95337a80963daa8265a49389d5efff2d5663ce5b20a4",
+      "reasons": [
+        "webR virtual filesystem"
+      ]
+    },
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/grid/help.js.metadata": {
+      "sha256": "674da892fe4074453bdf6285abb98568f9ce2edf60db56c6445f1334a58b1f97",
+      "reasons": [
+        "webR virtual filesystem"
+      ]
+    },
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/grid/html.data.gz": {
+      "sha256": "f14463fe8b85ff8fac3f41b0af9cbcf34a85d739582c2bbd1c2219fc5e51cc22",
+      "reasons": [
+        "webR virtual filesystem"
+      ]
+    },
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/grid/html.js.metadata": {
+      "sha256": "3dbebe2fffc3f9259aa2cf993df381ae3343d02de63b07404f010ec7114a9868",
+      "reasons": [
+        "webR virtual filesystem"
+      ]
+    },
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/methods/help.data.gz": {
+      "sha256": "1e56466ed776939e30ce0d5e85b1043c67c759d0d365743f3083d002cedf8475",
+      "reasons": [
+        "webR virtual filesystem"
+      ]
+    },
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/methods/help.js.metadata": {
+      "sha256": "a284ff3a4afce49cbaa34d97ff4f1f1553c5ce220c2be76e06ad39434920c7a1",
+      "reasons": [
+        "webR virtual filesystem"
+      ]
+    },
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/methods/html.data.gz": {
+      "sha256": "19daad56196824107a9620a150260c8e7fd88cedd35365ef81a5a98d9718fc1b",
+      "reasons": [
+        "webR virtual filesystem"
+      ]
+    },
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/methods/html.js.metadata": {
+      "sha256": "4d671864220e6ddf865f5fff0a516884de4c388a2bc1bace13ffef35b281f3f8",
+      "reasons": [
+        "webR virtual filesystem"
+      ]
+    },
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/parallel.data.gz": {
+      "sha256": "90751479399d096105e6242c4af49bfa1c022d3a5ebb11601a232485f110715d",
+      "reasons": [
+        "webR virtual filesystem"
+      ]
+    },
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/parallel.js.metadata": {
+      "sha256": "cf8702f3ee1cb7632513c70fd22a3d369dfe1d5838f2661a8829af51cfe3704d",
+      "reasons": [
+        "webR virtual filesystem"
+      ]
+    },
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/splines/help.data.gz": {
+      "sha256": "2d79395f95b494f303802e568ccc6720257a7392bedca2b6179ab1b8630787a8",
+      "reasons": [
+        "webR virtual filesystem"
+      ]
+    },
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/splines/help.js.metadata": {
+      "sha256": "d0be90bd0416b5f0b524ee5865a5e0053b117ce12965604af1244b5a408bc1c8",
+      "reasons": [
+        "webR virtual filesystem"
+      ]
+    },
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/splines/html.data.gz": {
+      "sha256": "28cef69dd383abec3438cf6bd22dc36c7eb9ce27a7351d0e993936c0ba26b15a",
+      "reasons": [
+        "webR virtual filesystem"
+      ]
+    },
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/splines/html.js.metadata": {
+      "sha256": "6b151ef53f53d0d6e0e290fa5c86291aa75d9e68de0c5d8502e19e49b42702c3",
+      "reasons": [
+        "webR virtual filesystem"
+      ]
+    },
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/stats/demo.data.gz": {
+      "sha256": "4192d25333397023c1d6490703afe1828d38645dbe80ed9ec21fe4e3dc6e01fd",
+      "reasons": [
+        "webR virtual filesystem"
+      ]
+    },
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/stats/demo.js.metadata": {
+      "sha256": "7e537450a6855a02f5491cf22f48abed526bb1d4d2fd15d3e34725ab3667db5f",
+      "reasons": [
+        "webR virtual filesystem"
+      ]
+    },
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/stats/doc.data.gz": {
+      "sha256": "b1e8474e1cf898d26d12ca49a3b3f9fca88e1ff5abdc096c85c2b6660486ee59",
+      "reasons": [
+        "webR virtual filesystem"
+      ]
+    },
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/stats/doc.js.metadata": {
+      "sha256": "86cfafaa90cb278f8999e400680ae8e3c358fa756dc4289b6addc9b9a7ea6044",
+      "reasons": [
+        "webR virtual filesystem"
+      ]
+    },
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/stats/help.data.gz": {
+      "sha256": "247580c268b6cfe396c599916fb3974f4730529c4dd083f5e2efe1b9533149e9",
+      "reasons": [
+        "webR virtual filesystem"
+      ]
+    },
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/stats/help.js.metadata": {
+      "sha256": "b0f54f6550f90724ef4040fb491b9ed694a5d510a7b97bf5a8cc9999717e1a0c",
+      "reasons": [
+        "webR virtual filesystem"
+      ]
+    },
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/stats/html.data.gz": {
+      "sha256": "65328c84b61dec567e259a5612897ada42d3490a8d2e1f8605cdbd253ab56aed",
+      "reasons": [
+        "webR virtual filesystem"
+      ]
+    },
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/stats/html.js.metadata": {
+      "sha256": "54cbad09aa27ec62bd4aa1ba92718a250042fd3b4d1d73726c780c0dbb49ddcc",
+      "reasons": [
+        "webR virtual filesystem"
+      ]
+    },
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/stats4/help.data.gz": {
+      "sha256": "230f3316fc6d7d8e6e5cdd5f70323417a5868a8e1e5abede7bb7708861170085",
+      "reasons": [
+        "webR virtual filesystem"
+      ]
+    },
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/stats4/help.js.metadata": {
+      "sha256": "6b89d9b7fbd29ab49e2475250aa299ef49a524ce67e5fe5362e03cde8c4b6624",
+      "reasons": [
+        "webR virtual filesystem"
+      ]
+    },
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/stats4/html.data.gz": {
+      "sha256": "3f0f747d2803168fc1ce869f523bb1a7bdabc84be1d7fae717adcb436dd9ea77",
+      "reasons": [
+        "webR virtual filesystem"
+      ]
+    },
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/stats4/html.js.metadata": {
+      "sha256": "cf6e0893f5b2189e07809065b918e5741709e3aabe093b614148db8a65e20491",
+      "reasons": [
+        "webR virtual filesystem"
+      ]
+    },
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/tcltk.data.gz": {
+      "sha256": "5d5614066f11e3f0dfdf3063e62945fa6224ae6946377ac4aa81070a0fc10ade",
+      "reasons": [
+        "webR virtual filesystem"
+      ]
+    },
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/tcltk.js.metadata": {
+      "sha256": "8e280be8d73ed0a5f91aad9bce625e83aa92497878ba0a7e757c9bd333254939",
+      "reasons": [
+        "webR virtual filesystem"
+      ]
+    },
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/tools/help.data.gz": {
+      "sha256": "9c9842b625f82875f6827c15381063c8974480a8428817d3d98bd4a272f10b33",
+      "reasons": [
+        "webR virtual filesystem"
+      ]
+    },
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/tools/help.js.metadata": {
+      "sha256": "a539c931a67085f4fc92e10f05e1cf5346003fd4a5cd825936620f890d2c88ea",
+      "reasons": [
+        "webR virtual filesystem"
+      ]
+    },
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/tools/html.data.gz": {
+      "sha256": "9fe3623e45effd769f41881bb58457ff3058d3be12b89b946e712784c150ef8c",
+      "reasons": [
+        "webR virtual filesystem"
+      ]
+    },
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/tools/html.js.metadata": {
+      "sha256": "8850b7d10a8d246cc6fdaeb7b2457804792ed59318f5f4aa7544601cd7f547fe",
+      "reasons": [
+        "webR virtual filesystem"
+      ]
+    },
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/translations.data.gz": {
+      "sha256": "5de5454ab449955e417537890300339b6b9157c3c0da7244736f43bbceac27fa",
+      "reasons": [
+        "webR virtual filesystem"
+      ]
+    },
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/translations.js.metadata": {
+      "sha256": "869d3dcee3b1847b2696d8ac034c54ba07bccf1834569b32a3c2cd45e9db5187",
+      "reasons": [
+        "webR virtual filesystem"
+      ]
+    },
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/translations/DESCRIPTION": {
+      "sha256": "60572e3af9d3e193ae059f13ff71dfbf2d5df92662d77a9225fe73c6e14e1a5a",
+      "reasons": [
+        "webR virtual filesystem"
+      ]
+    },
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/utils/doc.data.gz": {
+      "sha256": "37fd2e497f368cccb7230646a4f4283713780fab70f02eb9feacca723adcd713",
+      "reasons": [
+        "webR virtual filesystem"
+      ]
+    },
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/utils/doc.js.metadata": {
+      "sha256": "14cf4d60dc5883215a640367a659d6f5edd2c33f5f144eff43c34511a19909c4",
+      "reasons": [
+        "webR virtual filesystem"
+      ]
+    },
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/utils/help.data.gz": {
+      "sha256": "9dc4534458e11fa5445d055ad08e9f1b1834f6cdcf35f1e4e4aeeef9657e3b39",
+      "reasons": [
+        "webR virtual filesystem"
+      ]
+    },
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/utils/help.js.metadata": {
+      "sha256": "90648b188ecabf03e7165be6248e8eb44a4ee7e078ec3fdd5e14b7c97cffb863",
+      "reasons": [
+        "webR virtual filesystem"
+      ]
+    },
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/utils/html.data.gz": {
+      "sha256": "40bcc32abface1e76dba300b3bd763cceb5a9bd31a9b0a9dd323d3ff49a0ed4f",
+      "reasons": [
+        "webR virtual filesystem"
+      ]
+    },
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/utils/html.js.metadata": {
+      "sha256": "e0db425a6b58930ad312c46d04ea70849d85660d1409188bcef67064d522d26b",
+      "reasons": [
+        "webR virtual filesystem"
+      ]
+    },
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/utils/misc.data.gz": {
+      "sha256": "bd524472fa716f37abf3830258281489b3ac3fca9421e45e89b79db4fbbb6ce7",
+      "reasons": [
+        "webR virtual filesystem"
+      ]
+    },
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/utils/misc.js.metadata": {
+      "sha256": "7e248a6c0ce276772fe22eb83d49128393be9e674e322ab0ce57905e83e6709b",
+      "reasons": [
+        "webR virtual filesystem"
+      ]
+    },
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/webr/help.data.gz": {
+      "sha256": "b04fcb9a8b51a8676c84f157343033804b37c29be6b7936372dcf584e3f060b4",
+      "reasons": [
+        "webR virtual filesystem"
+      ]
+    },
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/webr/help.js.metadata": {
+      "sha256": "5531acaa2b4c41ef9230f2b7fa3dc968b2ee7f083253b6fa93aabffc3c20a465",
+      "reasons": [
+        "webR virtual filesystem"
+      ]
+    },
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/webr/html.data.gz": {
+      "sha256": "06b2081b8ae8a4578897e686fd15f0a99b1f4ae2a9e2e9c6dcc298775a3e594d",
+      "reasons": [
+        "webR virtual filesystem"
+      ]
+    },
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/webr/html.js.metadata": {
+      "sha256": "ac453f4c063bc86d1ca8b2dae973a1965954105511064adc59354e322456fe6d",
+      "reasons": [
+        "webR virtual filesystem"
+      ]
+    },
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/share.data.gz": {
+      "sha256": "0d3350121013e15fc1543607f3af82d1b34057fb3bf4c7f8912580a9cc87e300",
+      "reasons": [
+        "webR virtual filesystem"
+      ]
+    },
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/share.js.metadata": {
+      "sha256": "0aeec810fca7698d8813518a30e02b3b3ee9694c09361ea20132dbecbc14b93f",
+      "reasons": [
+        "webR virtual filesystem"
+      ]
+    },
+    "r-shiny/shinylive/webr/vfs/usr/share/fonts/NotoSans-Bold.ttf": {
+      "sha256": "87cb2d84472a7d66da659ee47b6cdb9552326e8c128245231f191b6ac72529d9",
+      "reasons": [
+        "webR virtual filesystem"
+      ]
+    },
+    "r-shiny/shinylive/webr/vfs/usr/share/fonts/NotoSans-BoldItalic.ttf": {
+      "sha256": "3d367743f371f28671d2764e911a53d7c20ec9b6aa8791d059e7090389fc52a5",
+      "reasons": [
+        "webR virtual filesystem"
+      ]
+    },
+    "r-shiny/shinylive/webr/vfs/usr/share/fonts/NotoSans-Italic.ttf": {
+      "sha256": "678288f868807d4d64a6f3b51466871d117d915780381ce9d0ed4b3bcbd06d37",
+      "reasons": [
+        "webR virtual filesystem"
+      ]
+    },
+    "r-shiny/shinylive/webr/vfs/usr/share/fonts/NotoSans-Regular.ttf": {
+      "sha256": "f3961a9cde016d41a4879aecda1474d3a36d6bf54fa0e4643de029cc2248b0e8",
+      "reasons": [
+        "webR virtual filesystem"
+      ]
+    },
+    "r-shiny/shinylive/webr/vfs/usr/share/fonts/NotoSansMono-Bold.ttf": {
+      "sha256": "1100772b2f79c102402a1011df5e2226517d0f40ac553a25fb12fdbad8c11b85",
+      "reasons": [
+        "webR virtual filesystem"
+      ]
+    },
+    "r-shiny/shinylive/webr/vfs/usr/share/fonts/NotoSansMono-Regular.ttf": {
+      "sha256": "87f8ce0522a6c99b743ee5fc75b4073cfdd575639119672828b7b9944b65b4f4",
+      "reasons": [
+        "webR virtual filesystem"
+      ]
+    },
+    "r-shiny/shinylive/webr/vfs/usr/share/fonts/NotoSerif-Bold.ttf": {
+      "sha256": "24ad531e6b05ddad8c3d89572d2c93eb86a6b74e652ce7ee3c3e171de68e84c3",
+      "reasons": [
+        "webR virtual filesystem"
+      ]
+    },
+    "r-shiny/shinylive/webr/vfs/usr/share/fonts/NotoSerif-BoldItalic.ttf": {
+      "sha256": "1bc4f86502eaa368718f6192bee022ea9a703d5af1c18b7d291212657b63074a",
+      "reasons": [
+        "webR virtual filesystem"
+      ]
+    },
+    "r-shiny/shinylive/webr/vfs/usr/share/fonts/NotoSerif-Italic.ttf": {
+      "sha256": "c4b3c971741ecdb40f5a443bce754e8fe91efe761b6ea10c92be7c3597cdadc4",
+      "reasons": [
+        "webR virtual filesystem"
+      ]
+    },
+    "r-shiny/shinylive/webr/vfs/usr/share/fonts/NotoSerif-Regular.ttf": {
+      "sha256": "a15cfbbc1539d707115111d672d590a3d70d4f74b4c0a315956da20ae19a14e1",
+      "reasons": [
+        "webR virtual filesystem"
+      ]
+    },
+    "r-shiny/shinylive/webr/vfs/usr/share/gdal.data.gz": {
+      "sha256": "edbe02e9726b9df97c074d21c8833400a24cf39c25f4875126ad958ba978e4fa",
+      "reasons": [
+        "webR virtual filesystem"
+      ]
+    },
+    "r-shiny/shinylive/webr/vfs/usr/share/gdal.js.metadata": {
+      "sha256": "de403ded38013ab57931a862d14bcdc33b09997c70de1587ec6719f94360ab25",
+      "reasons": [
+        "webR virtual filesystem"
+      ]
+    },
+    "r-shiny/shinylive/webr/vfs/usr/share/proj.data.gz": {
+      "sha256": "95a64391f05c0254b5b4d70e200d863fc0ba5e819bfff8eae89cc446b790a8e4",
+      "reasons": [
+        "webR virtual filesystem"
+      ]
+    },
+    "r-shiny/shinylive/webr/vfs/usr/share/proj.js.metadata": {
+      "sha256": "adc4c33a8c963b5059402a2132c59811016cc9c48286b6bd43e68b347a5f4c0c",
+      "reasons": [
+        "webR virtual filesystem"
+      ]
+    },
+    "r-shiny/shinylive/webr/vfs/usr/share/udunits.data.gz": {
+      "sha256": "2e3de6659d9ec9192fcb669fc39dfb6e37871e705054b21a404571d4301290bb",
+      "reasons": [
+        "webR virtual filesystem"
+      ]
+    },
+    "r-shiny/shinylive/webr/vfs/usr/share/udunits.js.metadata": {
+      "sha256": "9f8ac349f1d68c23e4d2a4790e328ab3ecc38cd84ef993592170b7d19ef1b6a6",
+      "reasons": [
+        "webR virtual filesystem"
+      ]
+    },
+    "r-shiny/shinylive/webr/vfs/var/cache/fontconfig/3830d5c3ddfd5cd38a049b759396e72e-le32d8.cache-9": {
+      "sha256": "68881241850600c0def90ccf0e69fd0430122889450e7be0aa9cd872a7ac70c2",
+      "reasons": [
+        "webR virtual filesystem"
+      ]
+    },
+    "r-shiny/shinylive/webr/vfs/var/cache/fontconfig/CACHEDIR.TAG": {
+      "sha256": "05e7633fb31bf1f6f8d89020c16b9f24587fdf7638e951c9745b192f5fc3b682",
+      "reasons": [
+        "webR virtual filesystem"
+      ]
+    },
+    "r-shiny/shinylive/webr/webr-worker.js": {
+      "sha256": "02b331738a4948307e6ffa017dec510acf588472e9cddfb44a5e29a814a87435",
+      "reasons": [
+        "webR lazy runtime"
+      ]
+    },
+    "r-shiny/shinylive/webr/webr.mjs": {
+      "sha256": "6a13290796384d4f16d6e5be359dd3c3e4b494f02411a8440cba0360bed42bb9",
+      "reasons": [
+        "webR lazy runtime"
+      ]
+    },
+    "shared/alm-validate.js": {
+      "sha256": "3edd60412195ed34a0890ffc68fa32401d2f375f8a1055cba68ed069afd61e85",
+      "reasons": [
+        "HTML script",
+        "recursive asset literal in multilevel-ma/index.html"
+      ]
+    },
+    "shared/autosave.js": {
+      "sha256": "919165910d2b46a674b5ec1c81c01bce4d3c0779a86232ec032c994274980f1c",
+      "reasons": [
+        "HTML script",
+        "existing archived asset",
+        "recursive asset literal in multilevel-ma/index.html"
+      ]
+    },
+    "shared/build-info.js": {
+      "sha256": "232a5a903b1fcc451fede886d11688a80c0dce736d60a3613cc8ef5d41c94668",
+      "reasons": [
+        "HTML script",
+        "existing archived asset",
+        "recursive asset literal in multilevel-ma/index.html"
+      ]
+    },
+    "shared/forced-colors.css": {
+      "sha256": "a26b396b0b5b683ea06fca129855e3aba34805348e2d8d4e811ef74b44f5e96e",
+      "reasons": [
+        "HTML link",
+        "existing archived asset",
+        "recursive asset literal in multilevel-ma/index.html"
+      ]
+    },
+    "shared/grade-push.js": {
+      "sha256": "87b31e286a397636d529fbc254878ebd2ac052d99ad0b2cf94c89de120f210d0",
+      "reasons": [
+        "HTML script",
+        "existing archived asset",
+        "recursive asset literal in multilevel-ma/index.html"
+      ]
+    },
+    "shared/ma-core.js": {
+      "sha256": "ec80f783258b3d49eaa6cabdd19bb794ddeead3db891602f694861188a303058",
+      "reasons": [
+        "HTML script",
+        "existing archived asset",
+        "recursive asset literal in multilevel-ma/index.html"
+      ]
+    },
+    "shared/ma-pooled-v1.js": {
+      "sha256": "888bfd2d9a75502c00bf9bdc9c31c8b05dbead68dfa2b561f2e2920e1ae57116",
+      "reasons": [
+        "HTML script",
+        "existing archived asset",
+        "recursive asset literal in multilevel-ma/index.html",
+        "recursive asset literal in shared/ma-pooled-v1.js"
+      ]
+    },
+    "shared/ma-studies-v1.js": {
+      "sha256": "416fce0f8ec6432e432c050f9bfc9005d74ac5ad389744198d8530ea6096cb11",
+      "reasons": [
+        "HTML script",
+        "existing archived asset",
+        "recursive asset literal in multilevel-ma/index.html",
+        "recursive asset literal in shared/ma-studies-v1.js"
+      ]
+    },
+    "shared/multilevel-reml.js": {
+      "sha256": "bf247bf6801a4f3629993c8fce78d8bbb7d11d94a66057d50487630dc4fc2a3e",
+      "reasons": [
+        "HTML script",
+        "existing archived asset",
+        "recursive asset literal in multilevel-ma/index.html"
+      ]
+    },
+    "shared/stats-qt.js": {
+      "sha256": "67a1094959b4a2227f947c228068753be7d6cc825b1191047226bd2e6d1a2c65",
+      "reasons": [
+        "HTML script",
+        "existing archived asset",
+        "recursive asset literal in multilevel-ma/index.html"
+      ]
+    },
+    "shared/truthcert-export.js": {
+      "sha256": "334cd22183ca60f18d8ab17ec335480bd352ea7f581ca89cdfabf5ee14fbf694",
+      "reasons": [
+        "HTML script",
+        "existing archived asset",
+        "recursive asset literal in hub/shared/chart-download.js",
+        "recursive asset literal in hub/shared/plot-export.js",
+        "recursive asset literal in multilevel-ma/index.html"
+      ]
+    },
+    "shared/webr-runner.js": {
+      "sha256": "ff7fb19de7d5c7678c809cb0bb6366763e861276b8b9fd848373aa028f978f32",
+      "reasons": [
+        "alm-validate lazy script loader",
+        "recursive import/fetch/URL in shared/alm-validate.js"
+      ]
+    },
+    "favicon.ico": {
+      "sha256": "0819e1a719839929514c4922af536995d0327f5f1a636e2c91106e7f728641d7",
+      "reasons": [
+        "default browser favicon request"
+      ]
+    }
+  },
+  "extras_source_sha256": {
+    "validate/adapter.js": "3666944a5b38542de22afa9c1da295efd91df9b3fe749111d63d8ce12c10fe84",
+    "validate/compare-plus.mjs": "058fea29a8c7dd8c4536bf4f8a26f35e1fb874ee60aaea302c63a78580abe1bd",
+    "validate/corpus/corpus.json": "58d8fa87fdc1b83c57c3f278314a4313d047f6d332276ee3902df2f4655aabf3",
+    "validate/corpus/reference.json": "993942279a48d9244b49e6629b4aa2c08f71bdc9b9a46dea836c8f0fe6c01845",
+    "validate/dataset-disposition-plus.csv": "49f4eed5f04c1f81aad16270951755dc1baca347f76293bb56ec468e006fd8e3",
+    "validate/generate-plus.R": "d4c34e391ff64a7e9c066bdb7fb167b3e311e28cd505e4d870d3c108353c5443",
+    "validate/generate-regimes-plus.R": "d467af114d672ca93a4789779b097d926c2c4fa7d47ee43e46549163af683033",
+    "validate/MANIFEST-plus.json": "a0cf41bf557c348fac34faedd547b5e09bfbed3c64b1cbcb290abdd50583bccc",
+    "validate/MANIFEST.json": "8fac1c16e321a91d8cf25c73bf56a7f469383cd391bfb4be710644df7f9ae808",
+    "validate/numerical-plus.json": "7eb20e04d798c038512b73c1633dd909d8cb01ae636859e2c49b67b6637db18e",
+    "validate/pin-plus.mjs": "556cc073d71bb7e5b1dff941df0ef509a69d07ce4419a09047fc2dd9c2368840",
+    "validate/plus-adapter.js": "e297cca86efe55ceb4302d4a8313311520dcc7ee419026726cc367e5c9b28abc",
+    "validate/plus-corpus/corpus-plus.json": "58d8fa87fdc1b83c57c3f278314a4313d047f6d332276ee3902df2f4655aabf3",
+    "validate/plus-corpus/divergences-plus.json": "21a19b4d5ed5eac8455f7b94330235d5b628904dccb91fd0c55fe308f2b9dc04",
+    "validate/plus-corpus/environment-plus.json": "d0f43db52138026c73731985b2d08f1c271bd86b51003ac06495ba8eb8e216d0",
+    "validate/plus-corpus/inventory-plus.json": "492dc876a48bcdd2d972b8fe6ba897ba6a57be270df880acf9c48f150225ae62",
+    "validate/plus-corpus/reference-plus.json": "4162368c9845c80e5a6af71851aef73dfdebd13fb873d946d8b5891982094e49",
+    "validate/plus-corpus/regime-corpus-plus.json": "114f334bf0d671fa36ee1e9fbcee8927c6ded262e95b8896ea91d3e1d6e09b78",
+    "validate/plus-corpus/regime-reference-plus.json": "ec48afada53ad6cb347aa39549c914fd05c8f94ec9dc3f5df7e5e7d4987ea7f6",
+    "validate/plus-evidence/live-plus.json": "bef0cc7aa29b66eb083e8c026750d3c6cef755c7adf8f9e0d6feabf69a428a2f",
+    "validate/plus-evidence/replay-plus.json": "31d691a29a08cf8d6031012dcc6b81a9345e76fa737ce320bf6331d8747a1db4",
+    "validate/plus-pins.js": "015554e17a260ecf9e1518c442f461e22568d64d95d155f7162dbf14a266afe7",
+    "validate/profile-limit-plus.R": "ce43466edf05762188781a3f0e57f3b0e0f33508649f06b08f0c2ac0e8ddfb03",
+    "validate/README-plus.md": "005e3890708b63a4eb6fab83389ace7fbe98d3337a8b70503619e95e55cb31d3",
+    "validate/README.md": "a83b831f39709ead4bf7b88dec2177a2ddc7b647bc9a38f06c58afda2ccaac83",
+    "validate/refine-plus.R": "4f28efb67ac50f53d670ee8d2f431366fea9b47c9009f4b52867c4b2fd391182",
+    "validate/refine-reference-plus.R": "0bf674cce9e5a4f15be6a5ed9ab829088e5933f58fe4b54b943572a331e8a933",
+    "validate/regime-corpus-plus.R": "eb68edc9ba36cb92a0603c12df7d0056306a662e0678906cd6f1ebbcd77b82f3",
+    "plus-engine.js": "dc98139c1c2a18765aa176c2820267d1e8c158a842cd22e007d246146de26d10",
+    "upstream-tests/multilevel-ma-plus.spec.mjs": "3d19171ea08849259395aa08e52479301c917e396da1d99ee6d45a633e0a4bf0",
+    "upstream-tests/validation-fixture.mjs": "efecc838eda9aab417978256d5757d33e4b068fbb3c17ae0061aa91e81a35a9b"
+  },
+  "resync_source_commit_supplied_by_task": "1cb3f8409c7af75ed41f7e1811f9c502f900fc79",
+  "allmeta_concept_doi": "10.5281/zenodo.20516880",
+  "release_run": {
+    "date": "2026-10-21",
+    "date_source": "TASK_provfix.md coordinator correction; final run after blob recopy; log has no timestamp",
+    "allmeta_commit": "1cb3f8409c7af75ed41f7e1811f9c502f900fc79",
+    "log": "provenance/run_plan-2026-10-21-release.log",
+    "original_checks": 528,
+    "original_passed": 528,
+    "extras_numerical_checks": 3835,
+    "extras_numerical_passed": 3835,
+    "extras_replay_checks": 10749,
+    "extras_replay_passed": 10749,
+    "original_replay_checks": 528,
+    "original_replay_passed": 528,
+    "complete": true,
+    "source_log": "../run_plan.log",
+    "source_log_sha256": "01dbf0b24a748f76595461f7e5a56143d6e8d3f8d0b3634eae1f0bdfa5091c57",
+    "redacted_log_sha256": "e76b0e74580f1478ad3d7b150ee98b0543949db42fa12392a6335a55c14e33e1",
+    "exit_code": 0,
+    "exit_code_source": "../run_plan.exit and TASK_provfix.md"
+  },
+  "blob_identity": {
+    "status": "pass",
+    "map": "COPY_MAP.json",
+    "commit": "1cb3f8409c7af75ed41f7e1811f9c502f900fc79",
+    "files": 216,
+    "method": "git cat-file blob; binary readback"
+  },
+  "line_ending_exceptions": {
+    "validate/dataset-disposition-plus.csv": {
+      "kept_sha256": "49f4eed5f04c1f81aad16270951755dc1baca347f76293bb56ec468e006fd8e3",
+      "git_blob_sha256": "24f96fa83ccb2906f8f5131568863caccd2a29191e8a5b61995bd8237b3fbe0f",
+      "reason": "kept byte-identical to the protected original data/dataset-disposition.csv (CRLF, v1.0.0); equal to the allmeta 1cb3f84 blob after CRLF->LF normalisation; see RECUT_NOTES.md"
+    }
+  }
+}

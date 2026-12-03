@@ -1,0 +1,138 @@
+{
+  "bundle": "b2",
+  "title": "Heterogeneity, meta-regression and multivariate models in the browser",
+  "prepared": "2026-12-03",
+  "note": "Each tools/<folder> is the committed file tree of the named archive at the pinned commit, written blob by blob (git cat-file) so the bytes equal the committed blobs; every file was re-hashed as a git blob against the tree after extraction. Nothing inside tools/ was added or changed. Verifier results were obtained on 3 Dec 2026 (Windows 11, Python 3.13, Node, R 4.6.0) on the extracted folder; after the verifiers ran, every folder was re-checked against its git tree (same file set, same blob for every file), so no verifier wrote into the bundle. Long validation runs (validate.R and similar) were NOT re-run; their logs are inside each folder.",
+  "tools": [
+    {
+      "paper": "P02",
+      "title": "Dose-response meta-analysis in the browser (allmeta dose-response app validated against dosresmeta)",
+      "archive_repo": "dose-response-ma-reproducible",
+      "folder": "tools/P02-dose-response-ma-reproducible",
+      "source": "https://github.com/mahmood726-cyber/dose-response-ma-reproducible (tag v1.1.0 = default-branch HEAD)",
+      "commit": "f6b929138dba5450d3400860b810ef090a7db908",
+      "tree": "8002e9dc4940a323c942d14878040ae1f4544c69",
+      "file_count": 194,
+      "tool_archive_doi": "10.5281/zenodo.23550228",
+      "doi_check": "https://doi.org/10.5281/zenodo.23550228 -> HTTP 200 (3 Dec 2026); Zenodo record 23550228 version 1.1.0, zip mahmood726-cyber/dose-response-ma-reproducible-v1.1.0.zip whose zip comment is f6b929138dba5450d3400860b810ef090a7db908 = the pinned commit. Latest version of its concept; the staged P02 manuscript (STAGED_2026-11-29_P02_tracefix) cites version 1.1.0 and this DOI.",
+      "allmeta_release_cited": "v1.8.0, 10.5281/zenodo.23515177",
+      "verifier_command": "python -X utf8 scripts/recut_integrity.py --verify",
+      "verifier_result": "rc 0: 'Adapter corpus manifest: 2/2 verified', 'Historical source files: 4/4 verified', 'webR package manifest (adapter dependency closure): 2/2 verified', 'SOURCE_SHA256: 193/193 files verified'. validate.R not re-run.",
+      "status": "released v1.1.0; archive verifier PASS"
+    },
+    {
+      "paper": "P07",
+      "title": "Three-level meta-analysis in the browser: a tool validated against the R package metafor",
+      "archive_repo": "multilevel-reproducible",
+      "folder": "tools/P07-multilevel-reproducible",
+      "source": "https://github.com/mahmood726-cyber/multilevel-reproducible (tag v1.1.0 = default-branch HEAD)",
+      "commit": "542e49862d4ee27e7f6f4baebeabe808a9a3f8fe",
+      "tree": "0c698c92cb58edb263aebde327745cb7caca2262",
+      "file_count": 404,
+      "tool_archive_doi": "10.5281/zenodo.23538016",
+      "doi_check": "https://doi.org/10.5281/zenodo.23538016 -> HTTP 200 (3 Dec 2026); Zenodo record 23538016 version 1.1.0, zip mahmood726-cyber/multilevel-reproducible-v1.1.0.zip whose zip comment is 542e49862d4ee27e7f6f4baebeabe808a9a3f8fe = the pinned commit. Latest version of its concept; the staged P07 manuscript (STAGED_2026-12-02_P07_applied) cites version 1.1.0 and this DOI.",
+      "allmeta_release_cited": "v1.8.0, 10.5281/zenodo.23515177 (the archive also names v1.2.1, 10.5281/zenodo.23288388)",
+      "verifier_command": "python -B analysis/verify_archive.py",
+      "verifier_result": "rc 0: 'RECUT INTEGRITY PASS: 185 app hashes; 390 source hashes; ...', 'PASS: 52/52 paper-value assertions; 528/528 final checks; 506/528 before fixes.', 'ARCHIVE INTEGRITY/HISTORICAL REPRODUCTION PASS ...'. validate.R not re-run.",
+      "status": "released v1.1.0; archive verifier PASS"
+    },
+    {
+      "paper": "P08",
+      "title": "Random-effects meta-regression in the browser: a tool validated against the R package metafor",
+      "archive_repo": "metaregression-reproducible",
+      "folder": "tools/P08-metaregression-reproducible",
+      "source": "https://github.com/mahmood726-cyber/metaregression-reproducible (tag v1.1.0)",
+      "commit": "939668d80fd5942dfd324b9b3f44efd54f63f877",
+      "tree": "3d95fd2976ad88df86976eda5d62fcace556dedd",
+      "file_count": 763,
+      "tool_archive_doi": "10.5281/zenodo.23539088",
+      "doi_check": "https://doi.org/10.5281/zenodo.23539088 -> HTTP 200 (3 Dec 2026); Zenodo record 23539088 version 1.1.0, zip mahmood726-cyber/metaregression-reproducible-v1.1.0.zip whose zip comment is 939668d80fd5942dfd324b9b3f44efd54f63f877 = the pinned commit. The staged P08 manuscript (STAGED_2026-12-02_P08_applied) cites version 1.1.0 and this DOI, so it is used although a later version exists: v1.2.0 (tag commit 9f722d2b9b01a1416af0d80edc5aae12b01de210 = default-branch HEAD, Zenodo 10.5281/zenodo.23924843, 3 Nov 2026).",
+      "allmeta_release_cited": "v1.8.0, 10.5281/zenodo.23515177 (the archive also names v1.2.1, 10.5281/zenodo.23288388)",
+      "verifier_command": "python -B analysis/recut_integrity.py verify; python -B analysis/verify_archive.py",
+      "verifier_result": "rc 0 and rc 0: 'RECUT INTEGRITY PASS: 167 app files; 519 original files unchanged; extras pins and coverage verified'; 'PASS: 40/40 paper-value assertions; 129867/129903 non-LS checks; 36 documented differences; LS 82680/91515 (experimental).', 'ARCHIVE HISTORICAL-EVIDENCE PASS (candidate replay is a separate gate) ...'. validate.R not re-run.",
+      "status": "released v1.1.0; archive verifier PASS"
+    },
+    {
+      "paper": "P15",
+      "title": "Robust variance estimation meta-regression in the browser: a tool validated against robumeta and clubSandwich",
+      "archive_repo": "rve-reproducible",
+      "folder": "tools/P15-rve-reproducible",
+      "source": "https://github.com/mahmood726-cyber/rve-reproducible (tag v1.1.0 = default-branch HEAD)",
+      "commit": "440738025ef2d02556b22a67bde8009594903717",
+      "tree": "797093f6e4e401c634b0cce663af75df2673967a",
+      "file_count": 696,
+      "tool_archive_doi": "10.5281/zenodo.23834697",
+      "doi_check": "https://doi.org/10.5281/zenodo.23834697 -> HTTP 200 (3 Dec 2026); Zenodo record 23834697 version 1.1.0, zip mahmood726-cyber/rve-reproducible-v1.1.0.zip whose zip comment is 440738025ef2d02556b22a67bde8009594903717 = the pinned commit. Latest version of its concept; the P15 dictation pack names rve-reproducible version 1.1.0 (DOI then pending).",
+      "allmeta_release_cited": "v1.9.0, 10.5281/zenodo.23833871",
+      "verifier_command": "python -B analysis/verify_archive.py",
+      "verifier_result": "rc 0: '96/96 archive checks pass' (including 10/10 planted feature safeguard checks). validate.R not re-run.",
+      "status": "released v1.1.0; archive verifier PASS"
+    },
+    {
+      "paper": "P18",
+      "title": "Bivariate random-effects meta-analysis inside a browser (a tool checked against the R packages mvmeta and metafor)",
+      "archive_repo": "multivariate-ma-reproducible",
+      "folder": "tools/P18-multivariate-ma-reproducible",
+      "source": "https://github.com/mahmood726-cyber/multivariate-ma-reproducible (tag v1.0.0 = default-branch HEAD)",
+      "commit": "a3ef448d47f6221b415c074413269fb7c99293a9",
+      "tree": "6efb92413139cf6565abed384c56f65bb625b87b",
+      "file_count": 686,
+      "tool_archive_doi": "10.5281/zenodo.23574707",
+      "doi_check": "https://doi.org/10.5281/zenodo.23574707 -> HTTP 200 (3 Dec 2026); Zenodo record 23574707 version 1.0.0, zip mahmood726-cyber/multivariate-ma-reproducible-v1.0.0.zip whose zip comment is a3ef448d47f6221b415c074413269fb7c99293a9 = the pinned commit. Latest version of its concept; the P18 pack (P18_dictation.md) cites this DOI.",
+      "allmeta_release_cited": "v1.8.0, 10.5281/zenodo.23515177",
+      "verifier_command": "python -B analysis/verify_archive.py",
+      "verifier_result": "rc 0: 'ARCHIVE PASS: 685 pinned files; 271 identical to the validation-bundle manifest ...; 92 configurations with exact keyed coverage; allmeta v1.8.0 ... filled ...'. validate.R not re-run.",
+      "status": "released v1.0.0; archive verifier PASS"
+    },
+    {
+      "paper": "P29",
+      "title": "Unrestricted weighted least squares and multiplicative-heterogeneity pairwise and network meta-analysis in the browser: tools checked against metafor and netmeta",
+      "archive_repo": "multiplicative-ma-reproducible",
+      "folder": "tools/P29-multiplicative-ma-reproducible",
+      "source": "https://github.com/mahmood726-cyber/multiplicative-ma-reproducible (default branch main, HEAD; the branch option-allmeta-v1.10.0 was not used)",
+      "commit": "f81df681578964cfdf5d81da3718b0de8efcfa1a",
+      "tree": "0b09c0607c709d84ebedeb63180d19fb12bcdc54",
+      "file_count": 56,
+      "tool_archive_doi": null,
+      "doi_check": "no per-tool DOI exists (no release or tag). The P29 pack (P29_REFROZEN_2026-11-12.md) is frozen against this commit (f81df68).",
+      "allmeta_release_cited": "unfilled: <ALLMETA_RELEASE> / <ALLMETA_RELEASE_DOI> remain in this folder (the option branch would cite v1.10.0, 10.5281/zenodo.24515927)",
+      "verifier_command": "python -B analysis/verify_archive.py",
+      "verifier_result": "rc 0: 'PASS coverage (54 pairwise + 93 network configurations, 2 page variants)', 'PASS expected counts', 'PASS metadata and text hygiene', 'ARCHIVE PASS'. validate.R not re-run.",
+      "status": "public archive, not yet released (no DOI); archive verifier PASS"
+    },
+    {
+      "paper": "P40",
+      "title": "Conformal prediction intervals in meta-analysis: an honest out-of-sample re-evaluation",
+      "archive_repo": "conformal-ma-reproducible",
+      "folder": "tools/P40-conformal-ma-reproducible",
+      "source": "https://github.com/mahmood726-cyber/conformal-ma-reproducible (default branch master, HEAD)",
+      "commit": "0f4dada4ccd2992efddfd464712c8648ecfcd4d9",
+      "tree": "a65bb3bcaa545ff095162be6473f4f27752557a0",
+      "file_count": 53,
+      "tool_archive_doi": null,
+      "doi_check": "no per-tool DOI exists (no release or tag). The P40 pack (P40_REFROZEN_2026-11-17.md) is frozen against this commit (0f4dada).",
+      "allmeta_release_cited": "not applicable: the tool is the conformal-ma engine, not an allmeta page; its own release placeholders <CONFORMAL_MA_RELEASE> / <CONFORMAL_MA_RELEASE_DOI> are unfilled in this folder",
+      "verifier_command": "python -B verify_archive.py",
+      "verifier_result": "rc 0: 'verify_archive: 52 files listed, 0 problems'. R/validate.R (about 25 min; fetches the Pairwise70 corpus) not re-run.",
+      "status": "public archive, not yet released (no DOI); archive verifier PASS"
+    }
+  ],
+  "excluded": [
+    {
+      "paper": "P05",
+      "reason": "Cited only: published in F1000Research (article 194965); its own archive (heterogeneity-reproducible) stays with that paper. The bundle cites P05 and does not re-report it."
+    },
+    {
+      "paper": "P67",
+      "reason": "Not ready for release: the archive (local repository P67_lane/arch, head 8c22634) has no licence for its own code (README: 'Licence of the lane code: [to confirm]'), and the redistribution of the Cochrane-derived priors file is an open decision (P67 fact sheet call 5, still open after decision 51). No public repository or DOI."
+    },
+    {
+      "paper": "P69",
+      "reason": "Not ready for release: the archive (local repository P69_lane/arch, head e7180b3) has no licence set (README: 'Archive licence and DOI: [PLACEHOLDER, to be set before release]'). No public repository or DOI. Its own gate passed on 1 Dec (P69_REFROZEN_2026-12-01.md)."
+    },
+    {
+      "paper": "P71",
+      "reason": "Not ready for release: the archive (local repository P71_lane/arch, head 4b817ef) states no licence for its own code, and the upstream package it copies has conflicting licences (LICENSE MIT, DESCRIPTION GPL (>= 3); P71 call 7 open). No public repository or DOI."
+    }
+  ]
+}

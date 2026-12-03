@@ -1,0 +1,2822 @@
+{
+  "scope": "All non-ignored archive file bytes, including binary files; no Git metadata or ignored runtime outputs.",
+  "policy": "Retain public upstream contacts, runtime virtual directories and false positives to preserve exact source copies; local host details removed. This is a reviewed-match inventory, not a zero-email claim.",
+  "retained_hits": [
+    {
+      "file": "analysis/audit_publication.py",
+      "line": 31,
+      "kind": "path",
+      "match_sha256": "4a1140d2ceafd3353ea955106a2c5afc03930dc5595b6fa2b576ce6a4e8a58d3",
+      "disposition": "Detector syntax, not a literal directory.",
+      "line_sha256": "c4efcb85ac07bc00d507fb4359233d3595df8fabe15ec381dd3be6c8fdc2abbc"
+    },
+    {
+      "file": "app/hub/shared/vendor/jspdf.min.js",
+      "line": 7,
+      "kind": "email",
+      "match_sha256": "2ddff0cb99125ddc8e2a9da517019352a3dda53a2a3f44f4f5de7a0e34a16495",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "e3cebe00f7a51d5880dabe9b0431a097c93c6f414c665e9dd6aaa0cfc9320eed"
+    },
+    {
+      "file": "app/hub/shared/vendor/jspdf.min.js",
+      "line": 9,
+      "kind": "email",
+      "match_sha256": "b96671da6741eff5e43b462ee59d8439db3b77dd7f2407d278aa6e6b4af2428d",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "fa39c8aa2b19c784bc8e93a54a3fca49c413e437045bf5ae27cebbd3be5952b1"
+    },
+    {
+      "file": "app/hub/shared/vendor/jspdf.min.js",
+      "line": 10,
+      "kind": "email",
+      "match_sha256": "45d664987002b310af040fdbccd6f1400b0d5ba3c6ffdd8fca5c1bc4080fb7eb",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "2f289622993209dc63abfc32160a525c53995777e28df6cf985360036ca2dba8"
+    },
+    {
+      "file": "app/hub/shared/vendor/jspdf.min.js",
+      "line": 54,
+      "kind": "email",
+      "match_sha256": "e93e99ef45fb6f7c440c20801df7a3ea5cd3c5c113bcb9f11e795c1a8c4c9b38",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "489dfe640ed257a87b50c3e12d1b2e7ef2eee626058c5d2988ffaa084bf5105a"
+    },
+    {
+      "file": "app/hub/shared/vendor/jspdf.min.js",
+      "line": 89,
+      "kind": "email",
+      "match_sha256": "c018a4a94b0a9da29f6d029128ea82c98ec0268b0a5cb98bdc90741386fd1ef4",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "0ce0e9e1670d1ac7e07c982d899c4e99ba568a12a83d72ae6ce79afc722aaf4f"
+    },
+    {
+      "file": "app/hub/shared/vendor/jspdf.min.js",
+      "line": 112,
+      "kind": "email",
+      "match_sha256": "c018a4a94b0a9da29f6d029128ea82c98ec0268b0a5cb98bdc90741386fd1ef4",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "0ce0e9e1670d1ac7e07c982d899c4e99ba568a12a83d72ae6ce79afc722aaf4f"
+    },
+    {
+      "file": "app/hub/shared/vendor/jspdf.min.js",
+      "line": 129,
+      "kind": "email",
+      "match_sha256": "45d664987002b310af040fdbccd6f1400b0d5ba3c6ffdd8fca5c1bc4080fb7eb",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "492b00621105538d966a03a87c87b190e03d60832fec93147214a58b67e32569"
+    },
+    {
+      "file": "app/hub/shared/vendor/jspdf.min.js",
+      "line": 138,
+      "kind": "email",
+      "match_sha256": "f84f112528f14dd16ea9f7d971244c0fc3d6201ff29563ca3aa61c5dabbda2f4",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "bc3fa7a8b28179e312af4c33bb3f1080da12181c94859dd4ba886349a327dc8f"
+    },
+    {
+      "file": "app/hub/shared/vendor/jspdf.min.js",
+      "line": 163,
+      "kind": "email",
+      "match_sha256": "c018a4a94b0a9da29f6d029128ea82c98ec0268b0a5cb98bdc90741386fd1ef4",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "0ce0e9e1670d1ac7e07c982d899c4e99ba568a12a83d72ae6ce79afc722aaf4f"
+    },
+    {
+      "file": "app/hub/shared/vendor/jspdf.min.js",
+      "line": 203,
+      "kind": "email",
+      "match_sha256": "0b902d7e473fe9e657557640ea2209a39bc317abbb3c8f079a8a38b512a42c9f",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "a07a0aa9331f37235a1366c5ddf95043a58d8094123cb40ab15ab6a0c8683042"
+    },
+    {
+      "file": "app/hub/shared/vendor/jspdf.min.js",
+      "line": 275,
+      "kind": "email",
+      "match_sha256": "bcc8ae6ebe5a6ffb09f0e0eda8188d70102000f4382394adce24605d3704360f",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "30f0b124dee763b31984d57de61c33c04e43ca320943fe352b3c0e7dd59054dd"
+    },
+    {
+      "file": "app/hub/shared/vendor/jspdf.min.js",
+      "line": 335,
+      "kind": "email",
+      "match_sha256": "c764e7c26703e31929e05459f0a37c781a4ff22f01c94843625e1d9aeb3c5b0b",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "6282eb8ac7d2fa30c78d16be4f2e10da6880095a6f2b81778a3a6cc4319cf3e2"
+    },
+    {
+      "file": "app/hub/shared/vendor/jspdf.min.js",
+      "line": 361,
+      "kind": "email",
+      "match_sha256": "211b3a1bba701b617ab067b7a70407daa37922e3b67882ef7efc8fa0c5fa635f",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "af7437fd550fb7183d2ded48dc61115c9798bc09005adb3f28dc175997599bfb"
+    },
+    {
+      "file": "app/multilevel-ma/validate/README.md",
+      "line": 3,
+      "kind": "username",
+      "match_sha256": "b512d97e7cbf97c273e4db073bbb547aa65a84589227f8f3d9e4a72b9372a24d",
+      "disposition": "Generic software term, symbol or original log heading; not a local account.",
+      "line_sha256": "b08b1a23343d074748eb7a767e754c19e6f51ab70425c2e0e7176c42f50e9045"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/R.js",
+      "line": 1823,
+      "kind": "path",
+      "match_sha256": "4899316c3df8d4e171501719674377e217e901124b9c57cc56818f0a14418708",
+      "disposition": "Fixed webR virtual home directory; not a host path.",
+      "line_sha256": "f2d740ff6f564f6371fadfa036f3f610c808f0f966d9b6e1b9d4d1347263906a"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/R.js",
+      "line": 1823,
+      "kind": "path",
+      "match_sha256": "4899316c3df8d4e171501719674377e217e901124b9c57cc56818f0a14418708",
+      "disposition": "Fixed webR virtual home directory; not a host path.",
+      "line_sha256": "f2d740ff6f564f6371fadfa036f3f610c808f0f966d9b6e1b9d4d1347263906a"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/R.wasm",
+      "line": 219,
+      "kind": "username",
+      "match_sha256": "b512d97e7cbf97c273e4db073bbb547aa65a84589227f8f3d9e4a72b9372a24d",
+      "disposition": "Generic software term, symbol or original log heading; not a local account.",
+      "line_sha256": "b96e1e1a52a4aae609da4d2a47e9ba2eceb61d585c124db645135717b04e3701"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/R.wasm",
+      "line": 219,
+      "kind": "username",
+      "match_sha256": "b512d97e7cbf97c273e4db073bbb547aa65a84589227f8f3d9e4a72b9372a24d",
+      "disposition": "Generic software term, symbol or original log heading; not a local account.",
+      "line_sha256": "b96e1e1a52a4aae609da4d2a47e9ba2eceb61d585c124db645135717b04e3701"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/R.wasm",
+      "line": 29467,
+      "kind": "username",
+      "match_sha256": "b512d97e7cbf97c273e4db073bbb547aa65a84589227f8f3d9e4a72b9372a24d",
+      "disposition": "Generic software term, symbol or original log heading; not a local account.",
+      "line_sha256": "034ac82f77ee56955e24bde25c8e350da7cd50890d97c479e74a48d96488385a"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/R.wasm",
+      "line": 29885,
+      "kind": "email",
+      "match_sha256": "b0353afbdc5754815674e148b9be711fff9d3ca2433926248ce8e5704e2af13f",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "3941bc7f5701c4bd47947d8ce28052a77fcb8d1f20966d43a786d92624c4c31a"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/R.wasm",
+      "line": 30769,
+      "kind": "email",
+      "match_sha256": "908c708743634bde9c32b975980b60e8340a4aa1c7f7b9ce771b709b467f4313",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "18a86619032ea7d689270d4a5f878af83c3362bc2c37f7d7c89a2101f25c589f"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/R.wasm",
+      "line": 30770,
+      "kind": "email",
+      "match_sha256": "a133bbcb8e65e156f0a857e73658d2108d96a48a7e57db897c16ea9656aa1135",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "256cff69e56a1900e94df1844463e1fbe2ba2279b4ec23ecb2e1733df9415f3d"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/R.wasm",
+      "line": 30829,
+      "kind": "username",
+      "match_sha256": "b512d97e7cbf97c273e4db073bbb547aa65a84589227f8f3d9e4a72b9372a24d",
+      "disposition": "Generic software term, symbol or original log heading; not a local account.",
+      "line_sha256": "c448dffc28e5451b19be70f31bd8182d5b823f685db17d14c1d849b400f0e07b"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/R.wasm",
+      "line": 30841,
+      "kind": "username",
+      "match_sha256": "b512d97e7cbf97c273e4db073bbb547aa65a84589227f8f3d9e4a72b9372a24d",
+      "disposition": "Generic software term, symbol or original log heading; not a local account.",
+      "line_sha256": "966984b931837ab3996e40fbf0f815ca56facfc2c9cdcd2ec6b2847ff76d592a"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/R.wasm",
+      "line": 36544,
+      "kind": "email",
+      "match_sha256": "d575900eb7f57461a1d810a60cf067e66293c2aad34715f83534639aea46faf7",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "699890c5f1e82fba46e6e5a73a97f1500dffc6924c460b25267514cedc934a04"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/R.wasm",
+      "line": 36545,
+      "kind": "email",
+      "match_sha256": "908c708743634bde9c32b975980b60e8340a4aa1c7f7b9ce771b709b467f4313",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "18a86619032ea7d689270d4a5f878af83c3362bc2c37f7d7c89a2101f25c589f"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/R.wasm",
+      "line": 36546,
+      "kind": "email",
+      "match_sha256": "a133bbcb8e65e156f0a857e73658d2108d96a48a7e57db897c16ea9656aa1135",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "256cff69e56a1900e94df1844463e1fbe2ba2279b4ec23ecb2e1733df9415f3d"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/R.wasm",
+      "line": 37320,
+      "kind": "email",
+      "match_sha256": "908c708743634bde9c32b975980b60e8340a4aa1c7f7b9ce771b709b467f4313",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "18a86619032ea7d689270d4a5f878af83c3362bc2c37f7d7c89a2101f25c589f"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/R.wasm",
+      "line": 37321,
+      "kind": "email",
+      "match_sha256": "a133bbcb8e65e156f0a857e73658d2108d96a48a7e57db897c16ea9656aa1135",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "256cff69e56a1900e94df1844463e1fbe2ba2279b4ec23ecb2e1733df9415f3d"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/R.wasm",
+      "line": 38082,
+      "kind": "email",
+      "match_sha256": "908c708743634bde9c32b975980b60e8340a4aa1c7f7b9ce771b709b467f4313",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "18a86619032ea7d689270d4a5f878af83c3362bc2c37f7d7c89a2101f25c589f"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/R.wasm",
+      "line": 38083,
+      "kind": "email",
+      "match_sha256": "a133bbcb8e65e156f0a857e73658d2108d96a48a7e57db897c16ea9656aa1135",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "256cff69e56a1900e94df1844463e1fbe2ba2279b4ec23ecb2e1733df9415f3d"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/R.wasm",
+      "line": 40425,
+      "kind": "username",
+      "match_sha256": "b512d97e7cbf97c273e4db073bbb547aa65a84589227f8f3d9e4a72b9372a24d",
+      "disposition": "Generic software term, symbol or original log heading; not a local account.",
+      "line_sha256": "4361f6968c266defc03999bb11b33c45c28f12e6cb5679fd7d160d3585c15e82"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/R.wasm",
+      "line": 41054,
+      "kind": "email",
+      "match_sha256": "908c708743634bde9c32b975980b60e8340a4aa1c7f7b9ce771b709b467f4313",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "18a86619032ea7d689270d4a5f878af83c3362bc2c37f7d7c89a2101f25c589f"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/R.wasm",
+      "line": 41055,
+      "kind": "email",
+      "match_sha256": "a133bbcb8e65e156f0a857e73658d2108d96a48a7e57db897c16ea9656aa1135",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "256cff69e56a1900e94df1844463e1fbe2ba2279b4ec23ecb2e1733df9415f3d"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/R.wasm",
+      "line": 42977,
+      "kind": "email",
+      "match_sha256": "fd8c38917d4e145de9f8f88991baf2b577ec9f95755c17b91b4888a52f23fb52",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "698f458ec844cc2429e036145565951a78df7d1498d4452ec45f031072b3b7b6"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/R.wasm",
+      "line": 42978,
+      "kind": "email",
+      "match_sha256": "908c708743634bde9c32b975980b60e8340a4aa1c7f7b9ce771b709b467f4313",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "18a86619032ea7d689270d4a5f878af83c3362bc2c37f7d7c89a2101f25c589f"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/R.wasm",
+      "line": 42979,
+      "kind": "email",
+      "match_sha256": "a133bbcb8e65e156f0a857e73658d2108d96a48a7e57db897c16ea9656aa1135",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "256cff69e56a1900e94df1844463e1fbe2ba2279b4ec23ecb2e1733df9415f3d"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/R.wasm",
+      "line": 46793,
+      "kind": "email",
+      "match_sha256": "908c708743634bde9c32b975980b60e8340a4aa1c7f7b9ce771b709b467f4313",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "18a86619032ea7d689270d4a5f878af83c3362bc2c37f7d7c89a2101f25c589f"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/R.wasm",
+      "line": 46794,
+      "kind": "email",
+      "match_sha256": "a133bbcb8e65e156f0a857e73658d2108d96a48a7e57db897c16ea9656aa1135",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "256cff69e56a1900e94df1844463e1fbe2ba2279b4ec23ecb2e1733df9415f3d"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/R.wasm",
+      "line": 52327,
+      "kind": "email",
+      "match_sha256": "eafb799445732379f93380a9fc5a798476cd0dce794128a4614ac58355a0b842",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "5370ecd574f85e5ed2328bfffdef1a978c3f9a019f4fd1472dd57bab454a4f99"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/R.wasm",
+      "line": 52328,
+      "kind": "email",
+      "match_sha256": "da618505b857c0f90276e063a5ec65f72b20a7394390cf00b4121aac0ec953a4",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "7d3aed3e5ceeafffdbaf65d8cf4bde1d1648f6a0269fb7485a71fdef951b12f2"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/R.wasm",
+      "line": 52329,
+      "kind": "email",
+      "match_sha256": "908c708743634bde9c32b975980b60e8340a4aa1c7f7b9ce771b709b467f4313",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "18a86619032ea7d689270d4a5f878af83c3362bc2c37f7d7c89a2101f25c589f"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/R.wasm",
+      "line": 52330,
+      "kind": "email",
+      "match_sha256": "a133bbcb8e65e156f0a857e73658d2108d96a48a7e57db897c16ea9656aa1135",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "256cff69e56a1900e94df1844463e1fbe2ba2279b4ec23ecb2e1733df9415f3d"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/R.wasm",
+      "line": 52696,
+      "kind": "email",
+      "match_sha256": "908c708743634bde9c32b975980b60e8340a4aa1c7f7b9ce771b709b467f4313",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "18a86619032ea7d689270d4a5f878af83c3362bc2c37f7d7c89a2101f25c589f"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/R.wasm",
+      "line": 52697,
+      "kind": "email",
+      "match_sha256": "a133bbcb8e65e156f0a857e73658d2108d96a48a7e57db897c16ea9656aa1135",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "256cff69e56a1900e94df1844463e1fbe2ba2279b4ec23ecb2e1733df9415f3d"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/R.wasm",
+      "line": 60136,
+      "kind": "email",
+      "match_sha256": "0c6b60e42ec85b9a5447e51fb212047674afc522c0008c5411433f7a7d34514c",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "1c24da7f08bd504dc103cdb8b887b32a402ecfa4ad325446ffcbc388cf7040c4"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/R.wasm",
+      "line": 60137,
+      "kind": "email",
+      "match_sha256": "45d780148d4aea3f5eb05cb770e18d2a41ef0e9d84d6e4c2302a000bc4d21ab0",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "505c3d92acf2ea0f9b1855fa48f6f0dc90733f620303d5ca1dbf9aaa16502e47"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/R.wasm",
+      "line": 60140,
+      "kind": "email",
+      "match_sha256": "26739a116ed45af53a25658ed465e930c17a63b7bd6067cef8a79269d5d0e617",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "64b462b14bba0265cfe328946b06470ad04dc317da63fe6999960ec0c7d16f83"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/R.wasm",
+      "line": 63801,
+      "kind": "email",
+      "match_sha256": "908c708743634bde9c32b975980b60e8340a4aa1c7f7b9ce771b709b467f4313",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "18a86619032ea7d689270d4a5f878af83c3362bc2c37f7d7c89a2101f25c589f"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/R.wasm",
+      "line": 63802,
+      "kind": "email",
+      "match_sha256": "a133bbcb8e65e156f0a857e73658d2108d96a48a7e57db897c16ea9656aa1135",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "256cff69e56a1900e94df1844463e1fbe2ba2279b4ec23ecb2e1733df9415f3d"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/R.wasm",
+      "line": 64419,
+      "kind": "email",
+      "match_sha256": "908c708743634bde9c32b975980b60e8340a4aa1c7f7b9ce771b709b467f4313",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "18a86619032ea7d689270d4a5f878af83c3362bc2c37f7d7c89a2101f25c589f"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/R.wasm",
+      "line": 64420,
+      "kind": "email",
+      "match_sha256": "a133bbcb8e65e156f0a857e73658d2108d96a48a7e57db897c16ea9656aa1135",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "256cff69e56a1900e94df1844463e1fbe2ba2279b4ec23ecb2e1733df9415f3d"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/R.wasm",
+      "line": 64433,
+      "kind": "username",
+      "match_sha256": "b512d97e7cbf97c273e4db073bbb547aa65a84589227f8f3d9e4a72b9372a24d",
+      "disposition": "Generic software term, symbol or original log heading; not a local account.",
+      "line_sha256": "7a6874c8aa0804889a552a388050fd89b9f5f9f5d704f9ac331ebfb70167e6d3"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/R.wasm",
+      "line": 64471,
+      "kind": "username",
+      "match_sha256": "b512d97e7cbf97c273e4db073bbb547aa65a84589227f8f3d9e4a72b9372a24d",
+      "disposition": "Generic software term, symbol or original log heading; not a local account.",
+      "line_sha256": "228fad1d071f58813c6efe5ac93040fd0f73c4db183f6c81d3533bae10156b35"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/R.wasm",
+      "line": 64474,
+      "kind": "username",
+      "match_sha256": "b512d97e7cbf97c273e4db073bbb547aa65a84589227f8f3d9e4a72b9372a24d",
+      "disposition": "Generic software term, symbol or original log heading; not a local account.",
+      "line_sha256": "7625348e1849a20462a3cf4f00851c96e782daba8332151b89ac61c4ab8e8cc6"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/R.wasm",
+      "line": 73975,
+      "kind": "email",
+      "match_sha256": "908c708743634bde9c32b975980b60e8340a4aa1c7f7b9ce771b709b467f4313",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "18a86619032ea7d689270d4a5f878af83c3362bc2c37f7d7c89a2101f25c589f"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/R.wasm",
+      "line": 73976,
+      "kind": "email",
+      "match_sha256": "a133bbcb8e65e156f0a857e73658d2108d96a48a7e57db897c16ea9656aa1135",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "256cff69e56a1900e94df1844463e1fbe2ba2279b4ec23ecb2e1733df9415f3d"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/R.wasm",
+      "line": 74005,
+      "kind": "username",
+      "match_sha256": "b512d97e7cbf97c273e4db073bbb547aa65a84589227f8f3d9e4a72b9372a24d",
+      "disposition": "Generic software term, symbol or original log heading; not a local account.",
+      "line_sha256": "15875601e8f53fcbc29e7d909983ecec27cdcfcd1eceeb4e96b3aa16a7c64650"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/R.wasm",
+      "line": 74153,
+      "kind": "username",
+      "match_sha256": "b512d97e7cbf97c273e4db073bbb547aa65a84589227f8f3d9e4a72b9372a24d",
+      "disposition": "Generic software term, symbol or original log heading; not a local account.",
+      "line_sha256": "1ff9fdbf22ac28c794751a99ce7f0380bd512486d2dc1659b4f50cfe9272540b"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/R.wasm",
+      "line": 79838,
+      "kind": "email",
+      "match_sha256": "9e1e18b747c8eb0fc677c50f748cf3e62951f248052d160edd0167f86f51a2c5",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "8f88c40f67496229dfe99c01ce0f1a9b5371c27bf66a572eb269ba81955ee605"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/R.wasm",
+      "line": 79839,
+      "kind": "email",
+      "match_sha256": "16509adfafff6b5d32907c02a4fc6a5676b58791afcf757ed899121f9e660da7",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "cb104881f255c219f405fd97714e919ab39ab2e37a20ad57d193c6bdf8417a8c"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/R.wasm",
+      "line": 79857,
+      "kind": "email",
+      "match_sha256": "9e1e18b747c8eb0fc677c50f748cf3e62951f248052d160edd0167f86f51a2c5",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "36eceb916a99d9830ba3b9ace8130307b2fe33037da8ec142c5d9c4d110b53ff"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/R.wasm",
+      "line": 81345,
+      "kind": "username",
+      "match_sha256": "b512d97e7cbf97c273e4db073bbb547aa65a84589227f8f3d9e4a72b9372a24d",
+      "disposition": "Generic software term, symbol or original log heading; not a local account.",
+      "line_sha256": "03ac26f2df98e9ffa44d3f86edb86ab2605b3e8e436d9ae1e537e6549f47ff5e"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/R.wasm",
+      "line": 81345,
+      "kind": "username",
+      "match_sha256": "b512d97e7cbf97c273e4db073bbb547aa65a84589227f8f3d9e4a72b9372a24d",
+      "disposition": "Generic software term, symbol or original log heading; not a local account.",
+      "line_sha256": "03ac26f2df98e9ffa44d3f86edb86ab2605b3e8e436d9ae1e537e6549f47ff5e"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/library.data.gz",
+      "line": 44924,
+      "kind": "token",
+      "match_sha256": "449b11820b0f65268bca74c8c9153fa9bebd2a9ee8b3e6ec479d768b46242c2a",
+      "disposition": "Ordinary prose substring or compressed-byte coincidence; not a credential.",
+      "line_sha256": "14a7415ae81276886fdeb8d28ca0e0b9d09f98bd3092409d07ace9db5b583e66"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/packages/numDeriv/numDeriv_2016.8-1.1.tgz",
+      "line": 179,
+      "kind": "email",
+      "match_sha256": "5ae174ca5cf7b7148f7ee6c887f694af2cad735725f18d9030f2eef205d2ebc1",
+      "disposition": "Binary pattern coincidence; not an address.",
+      "line_sha256": "d92e4a8a21ab4442d4029e0db962ae11a1fc8c23d66086c17ebfeb80dab24ef2"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/fonts/fonts.conf",
+      "line": 5,
+      "kind": "path",
+      "match_sha256": "757bf13d90718cc2ed4109fc888db6c296df44d46dfec6b25002d86f33713553",
+      "disposition": "Fixed webR virtual home directory; not a host path.",
+      "line_sha256": "5dafcdad001a988e2e80d08c1d5305475aa082d9b64eae18fb8e2b3e33fc49e9"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 25,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 51,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 82,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 117,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 139,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 161,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 183,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 214,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 236,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 258,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 282,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 299,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 321,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 352,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 372,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 396,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 420,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 441,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 473,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 495,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 518,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 541,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 561,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 581,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 610,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 625,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 647,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 668,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 689,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 720,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 750,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 780,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 802,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 826,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 851,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 881,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 922,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 951,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 980,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 1002,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 1023,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 1053,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 1083,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 1113,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 1135,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 1151,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 1173,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 1189,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 1220,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 1252,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 1284,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 1301,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 1316,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 1346,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 1376,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 1401,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 1420,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 1450,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 1472,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 1493,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 1525,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 1558,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 1576,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 1606,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 1636,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 1656,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 1685,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 1698,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 1712,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 1737,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 1767,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 1799,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 1816,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 1848,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 1865,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 1895,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 1911,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 1940,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 1970,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 2004,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 2026,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 2042,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 2063,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 2078,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 2110,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 2126,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 2157,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 2173,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 2202,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 2234,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 2250,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 2267,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 2298,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 2314,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 2344,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 2359,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 2389,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 2421,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 2437,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 2468,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 2499,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 2530,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 2546,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 2579,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 2594,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 2624,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 2639,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 2669,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 2683,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 2713,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 2743,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 2758,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 2773,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 2803,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 2821,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 2839,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 2854,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 2884,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 2913,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 2927,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 2943,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 2973,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 2988,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 3004,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 3034,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 3064,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 3080,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 3095,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 3125,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 3156,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 3172,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 3187,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 3202,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 3232,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 3262,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 3278,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 3309,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 3326,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 3356,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 3377,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 3407,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 3422,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 3453,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 3468,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 3498,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem",
+      "line": 3529,
+      "kind": "token",
+      "match_sha256": "4d925b8ea5a582ea875159aac386cf31b2519022dc07bb26e1d341865d1d297b",
+      "disposition": "Public CA certificate; not private key material.",
+      "line_sha256": "ddddb6cbd348658f02fa6c8a46b6f51cf6b6bbe22d54fc6a4f0e3b3f59c5d012"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/usr/lib/R/library/parallel.data.gz",
+      "line": 622,
+      "kind": "token",
+      "match_sha256": "449b11820b0f65268bca74c8c9153fa9bebd2a9ee8b3e6ec479d768b46242c2a",
+      "disposition": "Ordinary prose substring or compressed-byte coincidence; not a credential.",
+      "line_sha256": "d05cfc6fca98bce5c62a2d9e48a069c5cf3f13be0545ec4b5fa058f35550c608"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/usr/lib/R/library/translations/DESCRIPTION",
+      "line": 5,
+      "kind": "email",
+      "match_sha256": "dea24658ff249a400a6a75ec29f6484590ab666ee364c1aa2517377ff1f1ca5f",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "7c4624cdc47f264ceef5d57b0d9f97ea49e8eb3d5f7bbb249b05ead07a126dfc"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/usr/share/fonts/NotoSans-Italic.ttf",
+      "line": 424,
+      "kind": "email",
+      "match_sha256": "fd4b2ec5f09794e9efcd65e846a5fede86092e2c686143fb0b6c47a0d3dbdd00",
+      "disposition": "Binary pattern coincidence; not an address.",
+      "line_sha256": "3ba88e8805db08a89779e4778b004395884b33ea40aa121855d2228614972405"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/usr/share/fonts/NotoSans-Italic.ttf",
+      "line": 427,
+      "kind": "email",
+      "match_sha256": "fd4b2ec5f09794e9efcd65e846a5fede86092e2c686143fb0b6c47a0d3dbdd00",
+      "disposition": "Binary pattern coincidence; not an address.",
+      "line_sha256": "a7591c6693c8da7ee36e59fee521729d0752af6d4c0b51b415908724d766dbd1"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/usr/share/fonts/NotoSans-Italic.ttf",
+      "line": 1134,
+      "kind": "email",
+      "match_sha256": "fd4b2ec5f09794e9efcd65e846a5fede86092e2c686143fb0b6c47a0d3dbdd00",
+      "disposition": "Binary pattern coincidence; not an address.",
+      "line_sha256": "9662d599bb37be8fddac321362fd6edd6006e47423781d540cf8cede229f91fb"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/usr/share/fonts/NotoSans-Regular.ttf",
+      "line": 360,
+      "kind": "email",
+      "match_sha256": "fd4b2ec5f09794e9efcd65e846a5fede86092e2c686143fb0b6c47a0d3dbdd00",
+      "disposition": "Binary pattern coincidence; not an address.",
+      "line_sha256": "5f6efa1ba7fcfeb15a6fd2509609fd2adb4f1ee365b33d77db687747e786db25"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/usr/share/fonts/NotoSans-Regular.ttf",
+      "line": 363,
+      "kind": "email",
+      "match_sha256": "fd4b2ec5f09794e9efcd65e846a5fede86092e2c686143fb0b6c47a0d3dbdd00",
+      "disposition": "Binary pattern coincidence; not an address.",
+      "line_sha256": "164c3cbd6d9c86f6e79127a399639ebade7701284696d15a46cffdf0a0fb6b22"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/usr/share/fonts/NotoSans-Regular.ttf",
+      "line": 904,
+      "kind": "email",
+      "match_sha256": "fd4b2ec5f09794e9efcd65e846a5fede86092e2c686143fb0b6c47a0d3dbdd00",
+      "disposition": "Binary pattern coincidence; not an address.",
+      "line_sha256": "a64f6bda8d0ae74ea28a98cbe15a1cf476ecf375f2583994d4e3cb9428950f6b"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/usr/share/fonts/NotoSansMono-Regular.ttf",
+      "line": 1584,
+      "kind": "email",
+      "match_sha256": "a8d1c8c04372132386e1f344b0ab5b8b1c548f80fcf11aa22210d57cc0bcd779",
+      "disposition": "Binary pattern coincidence; not an address.",
+      "line_sha256": "ac403892bc1966fdfc5180edc817f38157ca4fa2ef19671b1204a903f85d9ff5"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/vfs/usr/share/fonts/NotoSerif-Regular.ttf",
+      "line": 2896,
+      "kind": "email",
+      "match_sha256": "4830f68182e05542ba282c2cd40bf60abb7f38c2d0ba0d5493988ec1b6f811ca",
+      "disposition": "Binary pattern coincidence; not an address.",
+      "line_sha256": "bd88817d7f196310830dfd4f658a93246a75fe3a44481715962ff5eca70c1a6e"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/webr-worker.js",
+      "line": 2,
+      "kind": "username",
+      "match_sha256": "b512d97e7cbf97c273e4db073bbb547aa65a84589227f8f3d9e4a72b9372a24d",
+      "disposition": "Generic software term, symbol or original log heading; not a local account.",
+      "line_sha256": "eff145a6b08cc898f01f59cf39ea744f922ee041731bb9e516eb0af29dfafebe"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/webr-worker.js",
+      "line": 35,
+      "kind": "email",
+      "match_sha256": "b441fcbc505d64482dd6e0f895391564cf82e28f87d3f4e1f7585379bbd356f0",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "3ff5472d311d52de6dc551ef1d32ec672018b48a414138ea9cd3c94dd5f4ff73"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/webr-worker.js",
+      "line": 36,
+      "kind": "email",
+      "match_sha256": "e58d157682c613fbaffd6f771a8b8cc329971bcaf31170d112d2a6237026dc98",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "7b0d5df7c296d8a953dbb5d98fb1c0de74c1967ea65687ecd2435ee479674988"
+    },
+    {
+      "file": "app/r-shiny/shinylive/webr/webr.mjs",
+      "line": 2,
+      "kind": "path",
+      "match_sha256": "4899316c3df8d4e171501719674377e217e901124b9c57cc56818f0a14418708",
+      "disposition": "Fixed webR virtual home directory; not a host path.",
+      "line_sha256": "342e77433b65e7b1feef60005a3293d4b30beb91707777d0cfe64358efaa1334"
+    },
+    {
+      "file": "bench/docs/dat.aloe2013.txt",
+      "line": 54,
+      "kind": "email",
+      "match_sha256": "a3ab142336ecfe99ec8cd0a3129c0c0fe25261755dfd1d01a46d1682cd34b2f0",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "9539f7f50e5d34ace5ce0214d07425f3f1d6e2fe5d56578ea66973f36843e832"
+    },
+    {
+      "file": "bench/docs/dat.anand1999.txt",
+      "line": 51,
+      "kind": "email",
+      "match_sha256": "a3ab142336ecfe99ec8cd0a3129c0c0fe25261755dfd1d01a46d1682cd34b2f0",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "9539f7f50e5d34ace5ce0214d07425f3f1d6e2fe5d56578ea66973f36843e832"
+    },
+    {
+      "file": "bench/docs/dat.anker2025.txt",
+      "line": 68,
+      "kind": "email",
+      "match_sha256": "48ec1b1e98e861b9545ab5cbc43734a5699f688a601372c29cbb43dcc78aee57",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "ee27cf2db24340a725a1cd6562bcda6a0f87e4d85d6e7bffec833704218d13d4"
+    },
+    {
+      "file": "bench/docs/dat.assink2016.txt",
+      "line": 56,
+      "kind": "email",
+      "match_sha256": "a3ab142336ecfe99ec8cd0a3129c0c0fe25261755dfd1d01a46d1682cd34b2f0",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "9539f7f50e5d34ace5ce0214d07425f3f1d6e2fe5d56578ea66973f36843e832"
+    },
+    {
+      "file": "bench/docs/dat.axfors2021.txt",
+      "line": 44,
+      "kind": "email",
+      "match_sha256": "68141ce3e04aec8b92689f2455b8014cc905418a1c7c183a15f61ae42c56bb24",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "4ad9a64aefb8895c101eed9b592c3a5c3bd44f3dc1ba06ad6b02c6ddf83ffa45"
+    },
+    {
+      "file": "bench/docs/dat.bakdash2021.txt",
+      "line": 90,
+      "kind": "email",
+      "match_sha256": "2ccdd6f98740ba6b1bcf5d38e75a127ad42e5c30d2711893bc7935f6e7fd08c5",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "be3339f055ab7f98de648d24ccdc89e4d6205d099d2ec9be11788f6a34c1f422"
+    },
+    {
+      "file": "bench/docs/dat.bakdash2021.txt",
+      "line": 91,
+      "kind": "email",
+      "match_sha256": "526d76e8cde41ccdd9fd36629b4a9c004271190a5713c67a63e9807fe70833f0",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "8c66669a21f47bf15cc93ef1a5d663a96870527c9733749f07f4aa86b2b79533"
+    },
+    {
+      "file": "bench/docs/dat.bakdash2021.txt",
+      "line": 92,
+      "kind": "email",
+      "match_sha256": "e9e61fd7dc3d628827d5dc4753e3454bdcc36438ce242124f4d5bcbb64709e47",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "89088d0585471e9f266a89ede6f8d2a0c488a2e272c79498974050ccdf6050d2"
+    },
+    {
+      "file": "bench/docs/dat.bakdash2021.txt",
+      "line": 93,
+      "kind": "email",
+      "match_sha256": "908c1831a401e349fe25b7cbcfb077ec18a70efc8cfbc83b9eba9c2169b5b7b6",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "05ce04704adfaa40c2e1dbb2fc2a84627841862ee624a8dda4dc36ee77fe229f"
+    },
+    {
+      "file": "bench/docs/dat.baker2009.txt",
+      "line": 45,
+      "kind": "email",
+      "match_sha256": "016dfb713ffa1704302d62975118f8461cf88acb4cc7f0f8e3c52ffa579c2c9c",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "dde46bc79bd67fae0ba7a0852868590db074eebe9df165507fa9f57a84695b1d"
+    },
+    {
+      "file": "bench/docs/dat.bangertdrowns2004.txt",
+      "line": 58,
+      "kind": "email",
+      "match_sha256": "a3ab142336ecfe99ec8cd0a3129c0c0fe25261755dfd1d01a46d1682cd34b2f0",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "9539f7f50e5d34ace5ce0214d07425f3f1d6e2fe5d56578ea66973f36843e832"
+    },
+    {
+      "file": "bench/docs/dat.bartos2023.txt",
+      "line": 42,
+      "kind": "email",
+      "match_sha256": "a3ab142336ecfe99ec8cd0a3129c0c0fe25261755dfd1d01a46d1682cd34b2f0",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "9539f7f50e5d34ace5ce0214d07425f3f1d6e2fe5d56578ea66973f36843e832"
+    },
+    {
+      "file": "bench/docs/dat.baskerville2012.txt",
+      "line": 64,
+      "kind": "email",
+      "match_sha256": "a3ab142336ecfe99ec8cd0a3129c0c0fe25261755dfd1d01a46d1682cd34b2f0",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "9539f7f50e5d34ace5ce0214d07425f3f1d6e2fe5d56578ea66973f36843e832"
+    },
+    {
+      "file": "bench/docs/dat.bassler2004.txt",
+      "line": 42,
+      "kind": "email",
+      "match_sha256": "016dfb713ffa1704302d62975118f8461cf88acb4cc7f0f8e3c52ffa579c2c9c",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "dde46bc79bd67fae0ba7a0852868590db074eebe9df165507fa9f57a84695b1d"
+    },
+    {
+      "file": "bench/docs/dat.bauer2002.txt",
+      "line": 50,
+      "kind": "email",
+      "match_sha256": "48ec1b1e98e861b9545ab5cbc43734a5699f688a601372c29cbb43dcc78aee57",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "ee27cf2db24340a725a1cd6562bcda6a0f87e4d85d6e7bffec833704218d13d4"
+    },
+    {
+      "file": "bench/docs/dat.bcg.txt",
+      "line": 48,
+      "kind": "email",
+      "match_sha256": "a3ab142336ecfe99ec8cd0a3129c0c0fe25261755dfd1d01a46d1682cd34b2f0",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "9539f7f50e5d34ace5ce0214d07425f3f1d6e2fe5d56578ea66973f36843e832"
+    },
+    {
+      "file": "bench/docs/dat.begg1989.txt",
+      "line": 49,
+      "kind": "email",
+      "match_sha256": "a3ab142336ecfe99ec8cd0a3129c0c0fe25261755dfd1d01a46d1682cd34b2f0",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "9539f7f50e5d34ace5ce0214d07425f3f1d6e2fe5d56578ea66973f36843e832"
+    },
+    {
+      "file": "bench/docs/dat.berkey1998.txt",
+      "line": 66,
+      "kind": "email",
+      "match_sha256": "a3ab142336ecfe99ec8cd0a3129c0c0fe25261755dfd1d01a46d1682cd34b2f0",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "9539f7f50e5d34ace5ce0214d07425f3f1d6e2fe5d56578ea66973f36843e832"
+    },
+    {
+      "file": "bench/docs/dat.berkey1998r.txt",
+      "line": 66,
+      "kind": "email",
+      "match_sha256": "a3ab142336ecfe99ec8cd0a3129c0c0fe25261755dfd1d01a46d1682cd34b2f0",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "9539f7f50e5d34ace5ce0214d07425f3f1d6e2fe5d56578ea66973f36843e832"
+    },
+    {
+      "file": "bench/docs/dat.besson2016.txt",
+      "line": 99,
+      "kind": "email",
+      "match_sha256": "6a36e0f2b85a2bec3ae5463a74ee3d212b1eeafeaf041b3d4b12c993aeadf7cf",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "c637c8b71ca59c9472d2eb40ef8dad27a0c0b186032245e687d0a54d656acfc0"
+    },
+    {
+      "file": "bench/docs/dat.bonett2010.txt",
+      "line": 42,
+      "kind": "email",
+      "match_sha256": "a3ab142336ecfe99ec8cd0a3129c0c0fe25261755dfd1d01a46d1682cd34b2f0",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "9539f7f50e5d34ace5ce0214d07425f3f1d6e2fe5d56578ea66973f36843e832"
+    },
+    {
+      "file": "bench/docs/dat.bornmann2007.txt",
+      "line": 45,
+      "kind": "email",
+      "match_sha256": "a3ab142336ecfe99ec8cd0a3129c0c0fe25261755dfd1d01a46d1682cd34b2f0",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "9539f7f50e5d34ace5ce0214d07425f3f1d6e2fe5d56578ea66973f36843e832"
+    },
+    {
+      "file": "bench/docs/dat.bourassa1996.txt",
+      "line": 67,
+      "kind": "email",
+      "match_sha256": "a3ab142336ecfe99ec8cd0a3129c0c0fe25261755dfd1d01a46d1682cd34b2f0",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "9539f7f50e5d34ace5ce0214d07425f3f1d6e2fe5d56578ea66973f36843e832"
+    },
+    {
+      "file": "bench/docs/dat.cannon2006.txt",
+      "line": 48,
+      "kind": "email",
+      "match_sha256": "a3ab142336ecfe99ec8cd0a3129c0c0fe25261755dfd1d01a46d1682cd34b2f0",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "9539f7f50e5d34ace5ce0214d07425f3f1d6e2fe5d56578ea66973f36843e832"
+    },
+    {
+      "file": "bench/docs/dat.chiarito2020.txt",
+      "line": 6,
+      "kind": "token",
+      "match_sha256": "449b11820b0f65268bca74c8c9153fa9bebd2a9ee8b3e6ec479d768b46242c2a",
+      "disposition": "Ordinary prose substring or compressed-byte coincidence; not a credential.",
+      "line_sha256": "0510ae495f69c5b30a7930711bdac445dc6f7fd5c2641fdfb8f6bb6d3be7a3dc"
+    },
+    {
+      "file": "bench/docs/dat.chiarito2020.txt",
+      "line": 64,
+      "kind": "token",
+      "match_sha256": "449b11820b0f65268bca74c8c9153fa9bebd2a9ee8b3e6ec479d768b46242c2a",
+      "disposition": "Ordinary prose substring or compressed-byte coincidence; not a credential.",
+      "line_sha256": "cef858ceee901d3e686336cb8daa70c2325edd12f358df6c08fa2a5144a6981c"
+    },
+    {
+      "file": "bench/docs/dat.chiarito2020.txt",
+      "line": 70,
+      "kind": "token",
+      "match_sha256": "449b11820b0f65268bca74c8c9153fa9bebd2a9ee8b3e6ec479d768b46242c2a",
+      "disposition": "Ordinary prose substring or compressed-byte coincidence; not a credential.",
+      "line_sha256": "eb0be0779f182024b0307c8c8f5ea971f062572b066fc1ee454edbe45a8061ab"
+    },
+    {
+      "file": "bench/docs/dat.chiarito2020.txt",
+      "line": 74,
+      "kind": "email",
+      "match_sha256": "48ec1b1e98e861b9545ab5cbc43734a5699f688a601372c29cbb43dcc78aee57",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "ee27cf2db24340a725a1cd6562bcda6a0f87e4d85d6e7bffec833704218d13d4"
+    },
+    {
+      "file": "bench/docs/dat.cohen1981.txt",
+      "line": 45,
+      "kind": "email",
+      "match_sha256": "a3ab142336ecfe99ec8cd0a3129c0c0fe25261755dfd1d01a46d1682cd34b2f0",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "9539f7f50e5d34ace5ce0214d07425f3f1d6e2fe5d56578ea66973f36843e832"
+    },
+    {
+      "file": "bench/docs/dat.colditz1994.txt",
+      "line": 48,
+      "kind": "email",
+      "match_sha256": "a3ab142336ecfe99ec8cd0a3129c0c0fe25261755dfd1d01a46d1682cd34b2f0",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "9539f7f50e5d34ace5ce0214d07425f3f1d6e2fe5d56578ea66973f36843e832"
+    },
+    {
+      "file": "bench/docs/dat.collins1985a.txt",
+      "line": 50,
+      "kind": "email",
+      "match_sha256": "a3ab142336ecfe99ec8cd0a3129c0c0fe25261755dfd1d01a46d1682cd34b2f0",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "9539f7f50e5d34ace5ce0214d07425f3f1d6e2fe5d56578ea66973f36843e832"
+    },
+    {
+      "file": "bench/docs/dat.collins1985b.txt",
+      "line": 45,
+      "kind": "email",
+      "match_sha256": "a3ab142336ecfe99ec8cd0a3129c0c0fe25261755dfd1d01a46d1682cd34b2f0",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "9539f7f50e5d34ace5ce0214d07425f3f1d6e2fe5d56578ea66973f36843e832"
+    },
+    {
+      "file": "bench/docs/dat.craft2003.txt",
+      "line": 47,
+      "kind": "email",
+      "match_sha256": "a3ab142336ecfe99ec8cd0a3129c0c0fe25261755dfd1d01a46d1682cd34b2f0",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "9539f7f50e5d34ace5ce0214d07425f3f1d6e2fe5d56578ea66973f36843e832"
+    },
+    {
+      "file": "bench/docs/dat.crede2010.txt",
+      "line": 45,
+      "kind": "email",
+      "match_sha256": "a3ab142336ecfe99ec8cd0a3129c0c0fe25261755dfd1d01a46d1682cd34b2f0",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "9539f7f50e5d34ace5ce0214d07425f3f1d6e2fe5d56578ea66973f36843e832"
+    },
+    {
+      "file": "bench/docs/dat.crisafulli2020.txt",
+      "line": 46,
+      "kind": "email",
+      "match_sha256": "48ec1b1e98e861b9545ab5cbc43734a5699f688a601372c29cbb43dcc78aee57",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "ee27cf2db24340a725a1cd6562bcda6a0f87e4d85d6e7bffec833704218d13d4"
+    },
+    {
+      "file": "bench/docs/dat.curtin2002.txt",
+      "line": 38,
+      "kind": "email",
+      "match_sha256": "016dfb713ffa1704302d62975118f8461cf88acb4cc7f0f8e3c52ffa579c2c9c",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "dde46bc79bd67fae0ba7a0852868590db074eebe9df165507fa9f57a84695b1d"
+    },
+    {
+      "file": "bench/docs/dat.curtis1998.txt",
+      "line": 86,
+      "kind": "email",
+      "match_sha256": "a3ab142336ecfe99ec8cd0a3129c0c0fe25261755dfd1d01a46d1682cd34b2f0",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "9539f7f50e5d34ace5ce0214d07425f3f1d6e2fe5d56578ea66973f36843e832"
+    },
+    {
+      "file": "bench/docs/dat.dagostino1998.txt",
+      "line": 70,
+      "kind": "email",
+      "match_sha256": "a3ab142336ecfe99ec8cd0a3129c0c0fe25261755dfd1d01a46d1682cd34b2f0",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "9539f7f50e5d34ace5ce0214d07425f3f1d6e2fe5d56578ea66973f36843e832"
+    },
+    {
+      "file": "bench/docs/dat.damico2009.txt",
+      "line": 39,
+      "kind": "email",
+      "match_sha256": "a3ab142336ecfe99ec8cd0a3129c0c0fe25261755dfd1d01a46d1682cd34b2f0",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "9539f7f50e5d34ace5ce0214d07425f3f1d6e2fe5d56578ea66973f36843e832"
+    },
+    {
+      "file": "bench/docs/dat.debruin2009.txt",
+      "line": 53,
+      "kind": "email",
+      "match_sha256": "a3ab142336ecfe99ec8cd0a3129c0c0fe25261755dfd1d01a46d1682cd34b2f0",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "9539f7f50e5d34ace5ce0214d07425f3f1d6e2fe5d56578ea66973f36843e832"
+    },
+    {
+      "file": "bench/docs/dat.demir2022.txt",
+      "line": 40,
+      "kind": "email",
+      "match_sha256": "a3ab142336ecfe99ec8cd0a3129c0c0fe25261755dfd1d01a46d1682cd34b2f0",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "9539f7f50e5d34ace5ce0214d07425f3f1d6e2fe5d56578ea66973f36843e832"
+    },
+    {
+      "file": "bench/docs/dat.dogliotti2014.txt",
+      "line": 41,
+      "kind": "email",
+      "match_sha256": "016dfb713ffa1704302d62975118f8461cf88acb4cc7f0f8e3c52ffa579c2c9c",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "dde46bc79bd67fae0ba7a0852868590db074eebe9df165507fa9f57a84695b1d"
+    },
+    {
+      "file": "bench/docs/dat.dong2013.txt",
+      "line": 44,
+      "kind": "email",
+      "match_sha256": "016dfb713ffa1704302d62975118f8461cf88acb4cc7f0f8e3c52ffa579c2c9c",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "dde46bc79bd67fae0ba7a0852868590db074eebe9df165507fa9f57a84695b1d"
+    },
+    {
+      "file": "bench/docs/dat.dorn2007.txt",
+      "line": 49,
+      "kind": "email",
+      "match_sha256": "a3ab142336ecfe99ec8cd0a3129c0c0fe25261755dfd1d01a46d1682cd34b2f0",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "9539f7f50e5d34ace5ce0214d07425f3f1d6e2fe5d56578ea66973f36843e832"
+    },
+    {
+      "file": "bench/docs/dat.dumouchel1994.txt",
+      "line": 50,
+      "kind": "email",
+      "match_sha256": "48ec1b1e98e861b9545ab5cbc43734a5699f688a601372c29cbb43dcc78aee57",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "ee27cf2db24340a725a1cd6562bcda6a0f87e4d85d6e7bffec833704218d13d4"
+    },
+    {
+      "file": "bench/docs/dat.egger2001.txt",
+      "line": 50,
+      "kind": "email",
+      "match_sha256": "a3ab142336ecfe99ec8cd0a3129c0c0fe25261755dfd1d01a46d1682cd34b2f0",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "9539f7f50e5d34ace5ce0214d07425f3f1d6e2fe5d56578ea66973f36843e832"
+    },
+    {
+      "file": "bench/docs/dat.feng2019.txt",
+      "line": 43,
+      "kind": "email",
+      "match_sha256": "016dfb713ffa1704302d62975118f8461cf88acb4cc7f0f8e3c52ffa579c2c9c",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "dde46bc79bd67fae0ba7a0852868590db074eebe9df165507fa9f57a84695b1d"
+    },
+    {
+      "file": "bench/docs/dat.fine1993.txt",
+      "line": 50,
+      "kind": "email",
+      "match_sha256": "a3ab142336ecfe99ec8cd0a3129c0c0fe25261755dfd1d01a46d1682cd34b2f0",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "9539f7f50e5d34ace5ce0214d07425f3f1d6e2fe5d56578ea66973f36843e832"
+    },
+    {
+      "file": "bench/docs/dat.franchini2012.txt",
+      "line": 51,
+      "kind": "email",
+      "match_sha256": "016dfb713ffa1704302d62975118f8461cf88acb4cc7f0f8e3c52ffa579c2c9c",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "dde46bc79bd67fae0ba7a0852868590db074eebe9df165507fa9f57a84695b1d"
+    },
+    {
+      "file": "bench/docs/dat.frank2008.txt",
+      "line": 47,
+      "kind": "email",
+      "match_sha256": "a3ab142336ecfe99ec8cd0a3129c0c0fe25261755dfd1d01a46d1682cd34b2f0",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "9539f7f50e5d34ace5ce0214d07425f3f1d6e2fe5d56578ea66973f36843e832"
+    },
+    {
+      "file": "bench/docs/dat.furukawa2003.txt",
+      "line": 47,
+      "kind": "email",
+      "match_sha256": "016dfb713ffa1704302d62975118f8461cf88acb4cc7f0f8e3c52ffa579c2c9c",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "dde46bc79bd67fae0ba7a0852868590db074eebe9df165507fa9f57a84695b1d"
+    },
+    {
+      "file": "bench/docs/dat.gibson2002.txt",
+      "line": 78,
+      "kind": "email",
+      "match_sha256": "a3ab142336ecfe99ec8cd0a3129c0c0fe25261755dfd1d01a46d1682cd34b2f0",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "9539f7f50e5d34ace5ce0214d07425f3f1d6e2fe5d56578ea66973f36843e832"
+    },
+    {
+      "file": "bench/docs/dat.graves2010.txt",
+      "line": 41,
+      "kind": "email",
+      "match_sha256": "a3ab142336ecfe99ec8cd0a3129c0c0fe25261755dfd1d01a46d1682cd34b2f0",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "9539f7f50e5d34ace5ce0214d07425f3f1d6e2fe5d56578ea66973f36843e832"
+    },
+    {
+      "file": "bench/docs/dat.greb2008.txt",
+      "line": 42,
+      "kind": "email",
+      "match_sha256": "016dfb713ffa1704302d62975118f8461cf88acb4cc7f0f8e3c52ffa579c2c9c",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "dde46bc79bd67fae0ba7a0852868590db074eebe9df165507fa9f57a84695b1d"
+    },
+    {
+      "file": "bench/docs/dat.greenland1992.txt",
+      "line": 40,
+      "kind": "email",
+      "match_sha256": "016dfb713ffa1704302d62975118f8461cf88acb4cc7f0f8e3c52ffa579c2c9c",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "dde46bc79bd67fae0ba7a0852868590db074eebe9df165507fa9f57a84695b1d"
+    },
+    {
+      "file": "bench/docs/dat.gurusamy2011.txt",
+      "line": 51,
+      "kind": "email",
+      "match_sha256": "016dfb713ffa1704302d62975118f8461cf88acb4cc7f0f8e3c52ffa579c2c9c",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "dde46bc79bd67fae0ba7a0852868590db074eebe9df165507fa9f57a84695b1d"
+    },
+    {
+      "file": "bench/docs/dat.hackshaw1998.txt",
+      "line": 54,
+      "kind": "email",
+      "match_sha256": "a3ab142336ecfe99ec8cd0a3129c0c0fe25261755dfd1d01a46d1682cd34b2f0",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "9539f7f50e5d34ace5ce0214d07425f3f1d6e2fe5d56578ea66973f36843e832"
+    },
+    {
+      "file": "bench/docs/dat.hahn2001.txt",
+      "line": 41,
+      "kind": "email",
+      "match_sha256": "a3ab142336ecfe99ec8cd0a3129c0c0fe25261755dfd1d01a46d1682cd34b2f0",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "9539f7f50e5d34ace5ce0214d07425f3f1d6e2fe5d56578ea66973f36843e832"
+    },
+    {
+      "file": "bench/docs/dat.hannum2020.txt",
+      "line": 46,
+      "kind": "email",
+      "match_sha256": "68141ce3e04aec8b92689f2455b8014cc905418a1c7c183a15f61ae42c56bb24",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "4ad9a64aefb8895c101eed9b592c3a5c3bd44f3dc1ba06ad6b02c6ddf83ffa45"
+    },
+    {
+      "file": "bench/docs/dat.hart1999.txt",
+      "line": 46,
+      "kind": "email",
+      "match_sha256": "a3ab142336ecfe99ec8cd0a3129c0c0fe25261755dfd1d01a46d1682cd34b2f0",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "9539f7f50e5d34ace5ce0214d07425f3f1d6e2fe5d56578ea66973f36843e832"
+    },
+    {
+      "file": "bench/docs/dat.hartmannboyce2018.txt",
+      "line": 42,
+      "kind": "email",
+      "match_sha256": "a3ab142336ecfe99ec8cd0a3129c0c0fe25261755dfd1d01a46d1682cd34b2f0",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "9539f7f50e5d34ace5ce0214d07425f3f1d6e2fe5d56578ea66973f36843e832"
+    },
+    {
+      "file": "bench/docs/dat.hasselblad1998.txt",
+      "line": 46,
+      "kind": "email",
+      "match_sha256": "a3ab142336ecfe99ec8cd0a3129c0c0fe25261755dfd1d01a46d1682cd34b2f0",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "9539f7f50e5d34ace5ce0214d07425f3f1d6e2fe5d56578ea66973f36843e832"
+    },
+    {
+      "file": "bench/docs/dat.higgins2008.txt",
+      "line": 46,
+      "kind": "email",
+      "match_sha256": "016dfb713ffa1704302d62975118f8461cf88acb4cc7f0f8e3c52ffa579c2c9c",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "dde46bc79bd67fae0ba7a0852868590db074eebe9df165507fa9f57a84695b1d"
+    },
+    {
+      "file": "bench/docs/dat.hine1989.txt",
+      "line": 45,
+      "kind": "email",
+      "match_sha256": "a3ab142336ecfe99ec8cd0a3129c0c0fe25261755dfd1d01a46d1682cd34b2f0",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "9539f7f50e5d34ace5ce0214d07425f3f1d6e2fe5d56578ea66973f36843e832"
+    },
+    {
+      "file": "bench/docs/dat.huber2000.txt",
+      "line": 45,
+      "kind": "email",
+      "match_sha256": "48ec1b1e98e861b9545ab5cbc43734a5699f688a601372c29cbb43dcc78aee57",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "ee27cf2db24340a725a1cd6562bcda6a0f87e4d85d6e7bffec833704218d13d4"
+    },
+    {
+      "file": "bench/docs/dat.ishak2007.txt",
+      "line": 64,
+      "kind": "email",
+      "match_sha256": "a3ab142336ecfe99ec8cd0a3129c0c0fe25261755dfd1d01a46d1682cd34b2f0",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "9539f7f50e5d34ace5ce0214d07425f3f1d6e2fe5d56578ea66973f36843e832"
+    },
+    {
+      "file": "bench/docs/dat.kalaian1996.txt",
+      "line": 59,
+      "kind": "email",
+      "match_sha256": "a3ab142336ecfe99ec8cd0a3129c0c0fe25261755dfd1d01a46d1682cd34b2f0",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "9539f7f50e5d34ace5ce0214d07425f3f1d6e2fe5d56578ea66973f36843e832"
+    },
+    {
+      "file": "bench/docs/dat.karner2014.txt",
+      "line": 5,
+      "kind": "token",
+      "match_sha256": "449b11820b0f65268bca74c8c9153fa9bebd2a9ee8b3e6ec479d768b46242c2a",
+      "disposition": "Ordinary prose substring or compressed-byte coincidence; not a credential.",
+      "line_sha256": "03c36b653f98d1bd6295ca59516fde19038450f9f6fbbdfe8141b0fb0e1a3e07"
+    },
+    {
+      "file": "bench/docs/dat.karner2014.txt",
+      "line": 64,
+      "kind": "token",
+      "match_sha256": "449b11820b0f65268bca74c8c9153fa9bebd2a9ee8b3e6ec479d768b46242c2a",
+      "disposition": "Ordinary prose substring or compressed-byte coincidence; not a credential.",
+      "line_sha256": "ccea54ac19258df42e91bc917976a040fa92311191ed8a7554b0285028f77344"
+    },
+    {
+      "file": "bench/docs/dat.karner2014.txt",
+      "line": 71,
+      "kind": "token",
+      "match_sha256": "449b11820b0f65268bca74c8c9153fa9bebd2a9ee8b3e6ec479d768b46242c2a",
+      "disposition": "Ordinary prose substring or compressed-byte coincidence; not a credential.",
+      "line_sha256": "959c1dd103b6373f7e3cf82880d612c94ee2475c6992f981fef930627e2bb971"
+    },
+    {
+      "file": "bench/docs/dat.karner2014.txt",
+      "line": 75,
+      "kind": "email",
+      "match_sha256": "807a97323b6c0baebd88faf4ae1ff80d203bc79a9b2ba218d404b2ff3fcafba0",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "61fd01b8cd5b501a2376a77e0223130bc02014a9382da08cf104e92c9267e347"
+    },
+    {
+      "file": "bench/docs/dat.kearon1998.txt",
+      "line": 48,
+      "kind": "email",
+      "match_sha256": "a3ab142336ecfe99ec8cd0a3129c0c0fe25261755dfd1d01a46d1682cd34b2f0",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "9539f7f50e5d34ace5ce0214d07425f3f1d6e2fe5d56578ea66973f36843e832"
+    },
+    {
+      "file": "bench/docs/dat.knapp2017.txt",
+      "line": 74,
+      "kind": "email",
+      "match_sha256": "a3ab142336ecfe99ec8cd0a3129c0c0fe25261755dfd1d01a46d1682cd34b2f0",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "9539f7f50e5d34ace5ce0214d07425f3f1d6e2fe5d56578ea66973f36843e832"
+    },
+    {
+      "file": "bench/docs/dat.konstantopoulos2011.txt",
+      "line": 58,
+      "kind": "email",
+      "match_sha256": "a3ab142336ecfe99ec8cd0a3129c0c0fe25261755dfd1d01a46d1682cd34b2f0",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "9539f7f50e5d34ace5ce0214d07425f3f1d6e2fe5d56578ea66973f36843e832"
+    },
+    {
+      "file": "bench/docs/dat.landenberger2005.txt",
+      "line": 66,
+      "kind": "email",
+      "match_sha256": "a3ab142336ecfe99ec8cd0a3129c0c0fe25261755dfd1d01a46d1682cd34b2f0",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "9539f7f50e5d34ace5ce0214d07425f3f1d6e2fe5d56578ea66973f36843e832"
+    },
+    {
+      "file": "bench/docs/dat.laopaiboon2015.txt",
+      "line": 47,
+      "kind": "email",
+      "match_sha256": "a3ab142336ecfe99ec8cd0a3129c0c0fe25261755dfd1d01a46d1682cd34b2f0",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "9539f7f50e5d34ace5ce0214d07425f3f1d6e2fe5d56578ea66973f36843e832"
+    },
+    {
+      "file": "bench/docs/dat.lau1992.txt",
+      "line": 38,
+      "kind": "email",
+      "match_sha256": "a3ab142336ecfe99ec8cd0a3129c0c0fe25261755dfd1d01a46d1682cd34b2f0",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "9539f7f50e5d34ace5ce0214d07425f3f1d6e2fe5d56578ea66973f36843e832"
+    },
+    {
+      "file": "bench/docs/dat.lee2004.txt",
+      "line": 40,
+      "kind": "email",
+      "match_sha256": "a3ab142336ecfe99ec8cd0a3129c0c0fe25261755dfd1d01a46d1682cd34b2f0",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "9539f7f50e5d34ace5ce0214d07425f3f1d6e2fe5d56578ea66973f36843e832"
+    },
+    {
+      "file": "bench/docs/dat.lehmann2018.txt",
+      "line": 89,
+      "kind": "email",
+      "match_sha256": "08bfd6c7502fc5bad9b9dd65acde25622dd287187492b489c6db8ebe7545bae1",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "a3449f09508ce3a7e70f4934de983e91896dd88bc91fa21d836ecb1fa673fb66"
+    },
+    {
+      "file": "bench/docs/dat.li2007.txt",
+      "line": 40,
+      "kind": "email",
+      "match_sha256": "a3ab142336ecfe99ec8cd0a3129c0c0fe25261755dfd1d01a46d1682cd34b2f0",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "9539f7f50e5d34ace5ce0214d07425f3f1d6e2fe5d56578ea66973f36843e832"
+    },
+    {
+      "file": "bench/docs/dat.lim2014.txt",
+      "line": 51,
+      "kind": "email",
+      "match_sha256": "a3ab142336ecfe99ec8cd0a3129c0c0fe25261755dfd1d01a46d1682cd34b2f0",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "9539f7f50e5d34ace5ce0214d07425f3f1d6e2fe5d56578ea66973f36843e832"
+    },
+    {
+      "file": "bench/docs/dat.linde2005.txt",
+      "line": 80,
+      "kind": "email",
+      "match_sha256": "a3ab142336ecfe99ec8cd0a3129c0c0fe25261755dfd1d01a46d1682cd34b2f0",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "9539f7f50e5d34ace5ce0214d07425f3f1d6e2fe5d56578ea66973f36843e832"
+    },
+    {
+      "file": "bench/docs/dat.linde2015.txt",
+      "line": 65,
+      "kind": "email",
+      "match_sha256": "016dfb713ffa1704302d62975118f8461cf88acb4cc7f0f8e3c52ffa579c2c9c",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "dde46bc79bd67fae0ba7a0852868590db074eebe9df165507fa9f57a84695b1d"
+    },
+    {
+      "file": "bench/docs/dat.linde2016.txt",
+      "line": 63,
+      "kind": "email",
+      "match_sha256": "016dfb713ffa1704302d62975118f8461cf88acb4cc7f0f8e3c52ffa579c2c9c",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "dde46bc79bd67fae0ba7a0852868590db074eebe9df165507fa9f57a84695b1d"
+    },
+    {
+      "file": "bench/docs/dat.lloyd2010.txt",
+      "line": 39,
+      "kind": "email",
+      "match_sha256": "016dfb713ffa1704302d62975118f8461cf88acb4cc7f0f8e3c52ffa579c2c9c",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "dde46bc79bd67fae0ba7a0852868590db074eebe9df165507fa9f57a84695b1d"
+    },
+    {
+      "file": "bench/docs/dat.lopez2019.txt",
+      "line": 75,
+      "kind": "email",
+      "match_sha256": "a3ab142336ecfe99ec8cd0a3129c0c0fe25261755dfd1d01a46d1682cd34b2f0",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "9539f7f50e5d34ace5ce0214d07425f3f1d6e2fe5d56578ea66973f36843e832"
+    },
+    {
+      "file": "bench/docs/dat.maire2019.txt",
+      "line": 55,
+      "kind": "email",
+      "match_sha256": "a3ab142336ecfe99ec8cd0a3129c0c0fe25261755dfd1d01a46d1682cd34b2f0",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "9539f7f50e5d34ace5ce0214d07425f3f1d6e2fe5d56578ea66973f36843e832"
+    },
+    {
+      "file": "bench/docs/dat.mccurdy2020.txt",
+      "line": 89,
+      "kind": "email",
+      "match_sha256": "a3ab142336ecfe99ec8cd0a3129c0c0fe25261755dfd1d01a46d1682cd34b2f0",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "9539f7f50e5d34ace5ce0214d07425f3f1d6e2fe5d56578ea66973f36843e832"
+    },
+    {
+      "file": "bench/docs/dat.mcdaniel1994.txt",
+      "line": 62,
+      "kind": "email",
+      "match_sha256": "a3ab142336ecfe99ec8cd0a3129c0c0fe25261755dfd1d01a46d1682cd34b2f0",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "9539f7f50e5d34ace5ce0214d07425f3f1d6e2fe5d56578ea66973f36843e832"
+    },
+    {
+      "file": "bench/docs/dat.meeker2017.txt",
+      "line": 37,
+      "kind": "email",
+      "match_sha256": "807a97323b6c0baebd88faf4ae1ff80d203bc79a9b2ba218d404b2ff3fcafba0",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "61fd01b8cd5b501a2376a77e0223130bc02014a9382da08cf104e92c9267e347"
+    },
+    {
+      "file": "bench/docs/dat.michael2013.txt",
+      "line": 69,
+      "kind": "email",
+      "match_sha256": "08bfd6c7502fc5bad9b9dd65acde25622dd287187492b489c6db8ebe7545bae1",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "a3449f09508ce3a7e70f4934de983e91896dd88bc91fa21d836ecb1fa673fb66"
+    },
+    {
+      "file": "bench/docs/dat.molloy2014.txt",
+      "line": 32,
+      "kind": "token",
+      "match_sha256": "449b11820b0f65268bca74c8c9153fa9bebd2a9ee8b3e6ec479d768b46242c2a",
+      "disposition": "Ordinary prose substring or compressed-byte coincidence; not a credential.",
+      "line_sha256": "0fadaa1042be325bf09b4fed03fdca7584b3c5de9b002fe7995fe013f0d9a014"
+    },
+    {
+      "file": "bench/docs/dat.molloy2014.txt",
+      "line": 61,
+      "kind": "email",
+      "match_sha256": "a3ab142336ecfe99ec8cd0a3129c0c0fe25261755dfd1d01a46d1682cd34b2f0",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "9539f7f50e5d34ace5ce0214d07425f3f1d6e2fe5d56578ea66973f36843e832"
+    },
+    {
+      "file": "bench/docs/dat.moore1998.txt",
+      "line": 45,
+      "kind": "email",
+      "match_sha256": "016dfb713ffa1704302d62975118f8461cf88acb4cc7f0f8e3c52ffa579c2c9c",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "dde46bc79bd67fae0ba7a0852868590db074eebe9df165507fa9f57a84695b1d"
+    },
+    {
+      "file": "bench/docs/dat.moura2021.txt",
+      "line": 46,
+      "kind": "email",
+      "match_sha256": "a3ab142336ecfe99ec8cd0a3129c0c0fe25261755dfd1d01a46d1682cd34b2f0",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "9539f7f50e5d34ace5ce0214d07425f3f1d6e2fe5d56578ea66973f36843e832"
+    },
+    {
+      "file": "bench/docs/dat.nakagawa2007.txt",
+      "line": 35,
+      "kind": "email",
+      "match_sha256": "6a36e0f2b85a2bec3ae5463a74ee3d212b1eeafeaf041b3d4b12c993aeadf7cf",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "c637c8b71ca59c9472d2eb40ef8dad27a0c0b186032245e687d0a54d656acfc0"
+    },
+    {
+      "file": "bench/docs/dat.nielweise2007.txt",
+      "line": 48,
+      "kind": "email",
+      "match_sha256": "a3ab142336ecfe99ec8cd0a3129c0c0fe25261755dfd1d01a46d1682cd34b2f0",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "9539f7f50e5d34ace5ce0214d07425f3f1d6e2fe5d56578ea66973f36843e832"
+    },
+    {
+      "file": "bench/docs/dat.nielweise2008.txt",
+      "line": 49,
+      "kind": "email",
+      "match_sha256": "a3ab142336ecfe99ec8cd0a3129c0c0fe25261755dfd1d01a46d1682cd34b2f0",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "9539f7f50e5d34ace5ce0214d07425f3f1d6e2fe5d56578ea66973f36843e832"
+    },
+    {
+      "file": "bench/docs/dat.nissen2007.txt",
+      "line": 67,
+      "kind": "email",
+      "match_sha256": "48ec1b1e98e861b9545ab5cbc43734a5699f688a601372c29cbb43dcc78aee57",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "ee27cf2db24340a725a1cd6562bcda6a0f87e4d85d6e7bffec833704218d13d4"
+    },
+    {
+      "file": "bench/docs/dat.normand1999.txt",
+      "line": 41,
+      "kind": "email",
+      "match_sha256": "a3ab142336ecfe99ec8cd0a3129c0c0fe25261755dfd1d01a46d1682cd34b2f0",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "9539f7f50e5d34ace5ce0214d07425f3f1d6e2fe5d56578ea66973f36843e832"
+    },
+    {
+      "file": "bench/docs/dat.obrien2003.txt",
+      "line": 47,
+      "kind": "email",
+      "match_sha256": "a3ab142336ecfe99ec8cd0a3129c0c0fe25261755dfd1d01a46d1682cd34b2f0",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "9539f7f50e5d34ace5ce0214d07425f3f1d6e2fe5d56578ea66973f36843e832"
+    },
+    {
+      "file": "bench/docs/dat.pagliaro1992.txt",
+      "line": 42,
+      "kind": "email",
+      "match_sha256": "a3ab142336ecfe99ec8cd0a3129c0c0fe25261755dfd1d01a46d1682cd34b2f0",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "9539f7f50e5d34ace5ce0214d07425f3f1d6e2fe5d56578ea66973f36843e832"
+    },
+    {
+      "file": "bench/docs/dat.pignon2000.txt",
+      "line": 49,
+      "kind": "email",
+      "match_sha256": "a3ab142336ecfe99ec8cd0a3129c0c0fe25261755dfd1d01a46d1682cd34b2f0",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "9539f7f50e5d34ace5ce0214d07425f3f1d6e2fe5d56578ea66973f36843e832"
+    },
+    {
+      "file": "bench/docs/dat.poole2003.txt",
+      "line": 48,
+      "kind": "email",
+      "match_sha256": "016dfb713ffa1704302d62975118f8461cf88acb4cc7f0f8e3c52ffa579c2c9c",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "dde46bc79bd67fae0ba7a0852868590db074eebe9df165507fa9f57a84695b1d"
+    },
+    {
+      "file": "bench/docs/dat.pritz1997.txt",
+      "line": 40,
+      "kind": "email",
+      "match_sha256": "a3ab142336ecfe99ec8cd0a3129c0c0fe25261755dfd1d01a46d1682cd34b2f0",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "9539f7f50e5d34ace5ce0214d07425f3f1d6e2fe5d56578ea66973f36843e832"
+    },
+    {
+      "file": "bench/docs/dat.quan2000.txt",
+      "line": 40,
+      "kind": "email",
+      "match_sha256": "016dfb713ffa1704302d62975118f8461cf88acb4cc7f0f8e3c52ffa579c2c9c",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "dde46bc79bd67fae0ba7a0852868590db074eebe9df165507fa9f57a84695b1d"
+    },
+    {
+      "file": "bench/docs/dat.raudenbush1985.txt",
+      "line": 78,
+      "kind": "email",
+      "match_sha256": "a3ab142336ecfe99ec8cd0a3129c0c0fe25261755dfd1d01a46d1682cd34b2f0",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "9539f7f50e5d34ace5ce0214d07425f3f1d6e2fe5d56578ea66973f36843e832"
+    },
+    {
+      "file": "bench/docs/dat.riley2003.txt",
+      "line": 49,
+      "kind": "email",
+      "match_sha256": "a3ab142336ecfe99ec8cd0a3129c0c0fe25261755dfd1d01a46d1682cd34b2f0",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "9539f7f50e5d34ace5ce0214d07425f3f1d6e2fe5d56578ea66973f36843e832"
+    },
+    {
+      "file": "bench/docs/dat.rivera2025.txt",
+      "line": 52,
+      "kind": "email",
+      "match_sha256": "5c4aca0f961bfbb4fd9ebb769bd9dfe2dbb056a0cb6af24f6dfec1c87a70e9a3",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "9d283ea1c3cbc70cf6f3966e2d7e17cf4016308e7f77280a1a6cba4950f6fab7"
+    },
+    {
+      "file": "bench/docs/dat.roever2022.txt",
+      "line": 41,
+      "kind": "email",
+      "match_sha256": "48ec1b1e98e861b9545ab5cbc43734a5699f688a601372c29cbb43dcc78aee57",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "ee27cf2db24340a725a1cd6562bcda6a0f87e4d85d6e7bffec833704218d13d4"
+    },
+    {
+      "file": "bench/docs/dat.senn2013.txt",
+      "line": 47,
+      "kind": "email",
+      "match_sha256": "a3ab142336ecfe99ec8cd0a3129c0c0fe25261755dfd1d01a46d1682cd34b2f0",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "9539f7f50e5d34ace5ce0214d07425f3f1d6e2fe5d56578ea66973f36843e832"
+    },
+    {
+      "file": "bench/docs/dat.spooner2002.txt",
+      "line": 53,
+      "kind": "email",
+      "match_sha256": "016dfb713ffa1704302d62975118f8461cf88acb4cc7f0f8e3c52ffa579c2c9c",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "dde46bc79bd67fae0ba7a0852868590db074eebe9df165507fa9f57a84695b1d"
+    },
+    {
+      "file": "bench/docs/dat.steurer2006.txt",
+      "line": 45,
+      "kind": "email",
+      "match_sha256": "016dfb713ffa1704302d62975118f8461cf88acb4cc7f0f8e3c52ffa579c2c9c",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "dde46bc79bd67fae0ba7a0852868590db074eebe9df165507fa9f57a84695b1d"
+    },
+    {
+      "file": "bench/docs/dat.stowe2010.txt",
+      "line": 57,
+      "kind": "email",
+      "match_sha256": "016dfb713ffa1704302d62975118f8461cf88acb4cc7f0f8e3c52ffa579c2c9c",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "dde46bc79bd67fae0ba7a0852868590db074eebe9df165507fa9f57a84695b1d"
+    },
+    {
+      "file": "bench/docs/dat.tannersmith2016.txt",
+      "line": 57,
+      "kind": "email",
+      "match_sha256": "a3ab142336ecfe99ec8cd0a3129c0c0fe25261755dfd1d01a46d1682cd34b2f0",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "9539f7f50e5d34ace5ce0214d07425f3f1d6e2fe5d56578ea66973f36843e832"
+    },
+    {
+      "file": "bench/docs/dat.thompson1999.txt",
+      "line": 40,
+      "kind": "email",
+      "match_sha256": "016dfb713ffa1704302d62975118f8461cf88acb4cc7f0f8e3c52ffa579c2c9c",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "dde46bc79bd67fae0ba7a0852868590db074eebe9df165507fa9f57a84695b1d"
+    },
+    {
+      "file": "bench/docs/dat.tian2009.txt",
+      "line": 52,
+      "kind": "email",
+      "match_sha256": "016dfb713ffa1704302d62975118f8461cf88acb4cc7f0f8e3c52ffa579c2c9c",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "dde46bc79bd67fae0ba7a0852868590db074eebe9df165507fa9f57a84695b1d"
+    },
+    {
+      "file": "bench/docs/dat.ursino2021.txt",
+      "line": 40,
+      "kind": "email",
+      "match_sha256": "48ec1b1e98e861b9545ab5cbc43734a5699f688a601372c29cbb43dcc78aee57",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "ee27cf2db24340a725a1cd6562bcda6a0f87e4d85d6e7bffec833704218d13d4"
+    },
+    {
+      "file": "bench/docs/dat.vanhowe1999.txt",
+      "line": 50,
+      "kind": "email",
+      "match_sha256": "a3ab142336ecfe99ec8cd0a3129c0c0fe25261755dfd1d01a46d1682cd34b2f0",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "9539f7f50e5d34ace5ce0214d07425f3f1d6e2fe5d56578ea66973f36843e832"
+    },
+    {
+      "file": "bench/docs/dat.viechtbauer2021.txt",
+      "line": 36,
+      "kind": "email",
+      "match_sha256": "a3ab142336ecfe99ec8cd0a3129c0c0fe25261755dfd1d01a46d1682cd34b2f0",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "9539f7f50e5d34ace5ce0214d07425f3f1d6e2fe5d56578ea66973f36843e832"
+    },
+    {
+      "file": "bench/docs/dat.white2020.txt",
+      "line": 51,
+      "kind": "email",
+      "match_sha256": "7636870cb0b80a65cbb5200c5758211d0a22b034bcc227164c0c7fb255792173",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "e13bbbb00b2737daeed267b92efd2059724aac7b07e034819cbc090339e6598f"
+    },
+    {
+      "file": "bench/docs/dat.woods2010.txt",
+      "line": 34,
+      "kind": "email",
+      "match_sha256": "016dfb713ffa1704302d62975118f8461cf88acb4cc7f0f8e3c52ffa579c2c9c",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "dde46bc79bd67fae0ba7a0852868590db074eebe9df165507fa9f57a84695b1d"
+    },
+    {
+      "file": "bench/docs/dat.yusuf1985.txt",
+      "line": 48,
+      "kind": "email",
+      "match_sha256": "a3ab142336ecfe99ec8cd0a3129c0c0fe25261755dfd1d01a46d1682cd34b2f0",
+      "disposition": "Public upstream author, license or package contact retained for source identity.",
+      "line_sha256": "9539f7f50e5d34ace5ce0214d07425f3f1d6e2fe5d56578ea66973f36843e832"
+    },
+    {
+      "file": "validation-plus/validate/README.md",
+      "line": 3,
+      "kind": "username",
+      "match_sha256": "b512d97e7cbf97c273e4db073bbb547aa65a84589227f8f3d9e4a72b9372a24d",
+      "disposition": "Generic software term, symbol or original log heading; not a local account.",
+      "line_sha256": "b08b1a23343d074748eb7a767e754c19e6f51ab70425c2e0e7176c42f50e9045"
+    }
+  ]
+}

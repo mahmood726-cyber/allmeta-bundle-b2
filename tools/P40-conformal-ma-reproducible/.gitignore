@@ -1,0 +1,5 @@
+work/
+corpus/data*/
+corpus/_clone/
+__pycache__/
+*.pyc

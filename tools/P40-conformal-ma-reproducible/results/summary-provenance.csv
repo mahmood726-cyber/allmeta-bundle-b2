@@ -1,0 +1,6 @@
+"category","checks","passed"
+"H0",7816,7816
+"H0sum_app_vs_claim",10,10
+"H0sum_oracle_vs_claim",10,10
+"H1sum_app_vs_committed",30,30
+"H1sum_oracle_vs_committed",30,30

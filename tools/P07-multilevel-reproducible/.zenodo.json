@@ -1,0 +1,31 @@
+{
+  "title": "Three-level meta-analysis in the browser: a tool validated against the R package metafor",
+  "creators": [
+    {
+      "name": "Ahmad, Mahmood"
+    }
+  ],
+  "version": "1.1.0",
+  "license": "MIT",
+  "upload_type": "software",
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/mahmood726-cyber/allmeta",
+      "relation": "isDerivedFrom",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.5281/zenodo.23288388",
+      "relation": "isDerivedFrom",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.23515177",
+      "relation": "isDerivedFrom",
+      "scheme": "doi"
+    }
+  ],
+  "description": "Archive v1.1.0 records the 2026-10-21 validation run on allmeta v1.8.0 (1cb3f8409c7af75ed41f7e1811f9c502f900fc79): 528/528 original checks, 3835/3835 CR2/profile-likelihood numerical extras and 10749/10749 extras browser replay checks, using metafor 5.2-1 and clubSandwich 0.7.0. Original inputs, R references, expected values and tolerances are unchanged. Historical v1.0.0 results remain identified separately. See the redacted release log and RECUT_NOTES.md. FINAL_BLOBS.cmd performs the separate Git-blob identity gate.",
+  "publication_date": "2026-10-21"
+}

@@ -1,0 +1,41 @@
+{
+  "original": {
+    "passed": 64918,
+    "total": 65820
+  },
+  "fixed": {
+    "passed": 65820,
+    "total": 65820
+  },
+  "provenance": {
+    "passed": 7896,
+    "total": 7896
+  },
+  "oracle_selfchecks": {
+    "passed": 42115,
+    "total": 42115
+  },
+  "oracle_tau2zero_check_as_preregistered": {
+    "passed": 0,
+    "total": 200
+  },
+  "planted": {
+    "P1": true,
+    "P2": true,
+    "P3": true
+  },
+  "simulation_vs_source": {
+    "sim_tau2_005.json": {
+      "common_values": 130,
+      "equal": 130,
+      "only_in_rerun": 180,
+      "only_in_committed": 100
+    },
+    "sim_tau2_030.json": {
+      "common_values": 130,
+      "equal": 130,
+      "only_in_rerun": 180,
+      "only_in_committed": 100
+    }
+  }
+}

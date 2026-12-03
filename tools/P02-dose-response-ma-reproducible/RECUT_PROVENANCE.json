@@ -1,0 +1,524 @@
+{
+  "archive_version": "1.1.0",
+  "release_date": "2026-10-22",
+  "upstream": {
+    "repository": "https://github.com/mahmood726-cyber/allmeta",
+    "tag": "v1.8.0",
+    "commit": "1cb3f8409c7af75ed41f7e1811f9c502f900fc79",
+    "doi": "10.5281/zenodo.23515177",
+    "concept_doi": "10.5281/zenodo.20516880"
+  },
+  "previous_archive": {
+    "version": "1.0.0",
+    "doi": "10.5281/zenodo.23135712",
+    "allmeta_commit": "0f8b86d984e4cba36f4f517f674a233d205e5e22"
+  },
+  "original_sha256": {
+    ".dockerignore": "add60fb7a1600313e001a5fac4f080b8628a943d8038662fd4e9d6d4b87cfb84",
+    ".gitattributes": "33b2bdf016ba94f41ad01eb2b30fe7f5e94f62a9140f98701b82dcb420f0c1b9",
+    ".gitignore": "2ce3864aca1366860bf62a5b75168e357b8ca8976b989a38ed664cabc0b54a8d",
+    ".nvmrc": "b911698dc3cf3227d34d0ad6727f1c4408791203c9665de99ab959331a1fb07d",
+    ".zenodo.json": "ccbd4810a9ebe06527ae78be3f5ca39ae65ddc37ccae5bb90bd36b23ac1f57c6",
+    "CHANGELOG.md": "92cf811df91df5ba89ffff66473ccef3d4d7b4195b739cbde3c572ee295d3f1e",
+    "CITATION.cff": "56800bdec43fed97b0bb4f6174fc29e7f690d63b7e1414b22373d00b032e469f",
+    "Dockerfile": "34a9cfb134683ce205d60abf146d39a9dc002ca67ce69ecc5e41cc62d43e28b9",
+    "index.html": "0a6b4cc9a4743edfecc19654892ac51fb4c77df9095297047bcbb0814b010f5f",
+    "LICENSE": "05ac89555dffdedd1360a1fd01a584c6f3d6a0df404a72dd2d66b1d388a65952",
+    "Makefile": "062749ed5debc5f181dd73b7f351b33643670e9ad47ab29a630b9342384ee6cc",
+    "README.md": "5c45bc266bd14517dd0ac8e424f9893cd62849b5a4d81dd9d136e4df196a1b71",
+    "reproduce.py": "d0dbea06cb8286ec72060428b71a6856b0938d4d758ed40a1b903f3a4b9f18a1",
+    "requirements.txt": "4f1f703fdc695e1eeab7ebdf05c36507adc1df7ee5a2dfa649381e9640cff4d9",
+    ".devcontainer/devcontainer.json": "6c90a8d7b5188c8251498628f0a74bd924c2fbee742567ea71c5c43fa1df63d9",
+    ".devcontainer/post-create.sh": "9fbc59538b7f849fc93196a056f31bd52c428b326b5d684a0482ae3e975170d1",
+    "analysis/compare_runs.py": "c8418945f57fb2c19c513ced2849c1345910fd171394c70f99f70661a5f2e334",
+    "analysis/make_outputs.py": "422ca852debc869a754f4e21c8635080fec5c9f738dfc39a4950707ea988819b",
+    "analysis/set_expected.py": "b42cc188775e780895541641cb1f8b28085c4ef262ffbc3656891da6f3ef59c5",
+    "bench/build_corpus.R": "c27e0f1d64874dbc45b41f245281d80ff6bcf85762615ae87193639ad38ff8d1",
+    "bench/install_r_packages.R": "97858d63c0cacf533b4024b16cee4fb5db2af415f3c6c271e89215acb1520d5b",
+    "bench/reference_dosresmeta.R": "6d5c6946f8b5ce7b2c555a0c0537895a9133b1f14bb6c8b1ef2020f9ab6b5d9d",
+    "bench/run_engine.mjs": "a2bac2f04608ed4092aa8c38c8625ec90f014df453a56fbcc7519438ee27badc",
+    "ci/build_site.py": "49461cfc9cb5aef79c37dc7f91ed64c5e16a243ba03932737ee7c9cd5ebb36ac",
+    "docs/make_numbers.py": "014739555a7d2ba3471c1d1c963ffaa5fd39a9294f6e634f145c8267925a61ea",
+    "docs/numbers.json": "8e201484687145e1f5c1024a31a0a6e9ca5395b08b6f120eed390c78ece8e67c",
+    "docs/paper.md": "bd010165f6029f5bafaca35f97f0a77b4a2696609b19d956d12b1f9caaf8c7af",
+    "expected/paper_values.json": "9d20eb33adf898e231a8dd2fc634262a47f31a7d4fd92d235671a883615ba8fc",
+    "expected/quick_values.json": "55776d9c68c98c4f82e7f3178b3800ccd38fbc0bbe12e130165498fe535a0db2",
+    "docs/screenshots/captions.md": "f8989253fb1c5aee5fee48010dfb4b994bd42c5ffffa668ba4a46fd36f1910d0",
+    "docs/screenshots/capture.mjs": "a560edc4af7698325dbda2e4cf82c3b9a3d4074f1b5168527a9fb549fd2ff292",
+    "docs/screenshots/coffee_raw.txt": "3086697e5e47317ebaeb00289d066df37877488fc2eef7351607534dbe55e1ad",
+    "docs/screenshots/compose.py": "7cb78b0b94fba9c8245efe03a77a24a7591f0ce17622537f87da4b8a442078bc",
+    "docs/screenshots/legibility.json": "7e1c406ae954c542b6f3e7571d9b92cc0ea363730f3fb607567a7226b8ce4a45",
+    "docs/screenshots/shots_log.json": "2b9b7883d6cc2c561cf33b4602bd1cc838d33059c0565ce2aba781f790475070",
+    "docs/screenshots/step1.png": "63d1371b99371db30b2f9f3c67e74a0f17fe4cbbdb4e838c35767b0d9943914b",
+    "docs/screenshots/step2.png": "112df61b5c123257961226a178404702f19ebd7cf0fd93b6ab7e49413408b616",
+    "docs/screenshots/step3.png": "760a5d9afd7241802f53cd301a13b4e671150f37ff08e3ddeb37c55e8e634737",
+    "docs/screenshots/step4.png": "bece46bc7ed943a780e57c069d54426435aa9730393f9507ee7f24da4a6e6769",
+    "docs/screenshots/step5.png": "ce492560b6a790b297f420d7f9dbd095cd0390095c451cf2b10743144d6d98c1",
+    "docs/screenshots/step6.png": "4ffa793413a7bc168f05ebc775d764aed2d7ca2eade8dfe351a758b2bde4bf54",
+    "app/dose-response-ma/index.html": "737dd08270341c80c36b003fd8e15fabf1b555ffe71a13e31a6a19c12158e3e1",
+    "app/shared/build-info.js": "9f414e0855979d07ecb4d73c65852b4032020327c821e8f5cb822ded17b36b99",
+    "app/shared/dose-response.js": "d0d588fdae9663348517ce7e07e80309f2d1620e6d70d05e16e5a724a7549838",
+    "app/shared/forced-colors.css": "a26b396b0b5b683ea06fca129855e3aba34805348e2d8d4e811ef74b44f5e96e",
+    "app/shared/ma-core.js": "72e11fb33e72c4cc2b0d350f64be9f3e291089c41e289ac60fbf41fa69cd7089",
+    "app/hub/shared/a11y-landmarks.js": "f7a89f3c72dd80f666d16d52592a7e60f45fba62efc9dfeb4c2faf7fb0e8b5a2",
+    "app/hub/shared/chart-export-auto.js": "a9c86241bb5b291b42d0a14ba388e952d2126ba5bd9ca747407ac2466543c00d",
+    "app/hub/shared/results-export.js": "1f8f2094425bae641077543017fa0bcdc85128b9aef4d7edfbb8a0023cade85f",
+    ".github/workflows/devcontainer.yml": "2176266b37c7d66302a1dead49ce916f20ae1aa220145a5c89a64da5c9afed74",
+    ".github/workflows/reproduce.yml": "1a74b518f0af103055d7c8a67b6b39fdd47cf9d072108b24aadd45dd5a8e8a72"
+  },
+  "app_dependencies": {
+    "dose-response-ma/index.html": [
+      "existing archived app file"
+    ],
+    "dose-response-ma/validate/.gitattributes": [
+      "validation provenance accompanying adapter"
+    ],
+    "dose-response-ma/validate/MANIFEST.json": [
+      "validation provenance accompanying adapter"
+    ],
+    "dose-response-ma/validate/README.md": [
+      "validation provenance accompanying adapter"
+    ],
+    "dose-response-ma/validate/adapter.js": [
+      "script src in dose-response-ma/index.html"
+    ],
+    "dose-response-ma/validate/corpus/paper_values.json": [
+      "adapter corpus in dose-response-ma/index.html"
+    ],
+    "dose-response-ma/validate/corpus/reference.json": [
+      "adapter corpus in dose-response-ma/index.html"
+    ],
+    "hub/shared/a11y-landmarks.js": [
+      "existing archived app file",
+      "script src in dose-response-ma/index.html"
+    ],
+    "hub/shared/analysis-lifecycle.js": [
+      "script src in dose-response-ma/index.html"
+    ],
+    "hub/shared/chart-export-auto.js": [
+      "existing archived app file"
+    ],
+    "hub/shared/plot-export.js": [
+      "script src in dose-response-ma/index.html"
+    ],
+    "hub/shared/results-export.js": [
+      "existing archived app file",
+      "script src in dose-response-ma/index.html"
+    ],
+    "hub/shared/vendor/jspdf.min.js": [
+      "script-relative URL in hub/shared/plot-export.js"
+    ],
+    "r-shiny/shinylive/webr/R.js": [
+      "webR runtime dependency"
+    ],
+    "r-shiny/shinylive/webr/R.wasm": [
+      "webR runtime dependency"
+    ],
+    "r-shiny/shinylive/webr/libRblas.so": [
+      "webR runtime dependency"
+    ],
+    "r-shiny/shinylive/webr/libRlapack.so": [
+      "webR runtime dependency"
+    ],
+    "r-shiny/shinylive/webr/library.data.gz": [
+      "webR runtime dependency"
+    ],
+    "r-shiny/shinylive/webr/library.js.metadata": [
+      "webR runtime dependency"
+    ],
+    "r-shiny/shinylive/webr/repo/bin/emscripten/contrib/4.5/dosresmeta_2.2.0.tgz": [
+      "live R package dependency: dosresmeta"
+    ],
+    "r-shiny/shinylive/webr/repo/bin/emscripten/contrib/4.5/mixmeta_1.2.2.tgz": [
+      "live R package dependency: mixmeta"
+    ],
+    "r-shiny/shinylive/webr/repo/manifest.json": [
+      "webR package manifest"
+    ],
+    "r-shiny/shinylive/webr/vfs/etc/fonts/fonts.conf": [
+      "webR lazy virtual filesystem"
+    ],
+    "r-shiny/shinylive/webr/vfs/etc/ssl/cert.pem": [
+      "webR lazy virtual filesystem"
+    ],
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/doc.data.gz": [
+      "webR lazy virtual filesystem"
+    ],
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/doc.js.metadata": [
+      "webR lazy virtual filesystem"
+    ],
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/base/demo.data.gz": [
+      "webR lazy virtual filesystem"
+    ],
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/base/demo.js.metadata": [
+      "webR lazy virtual filesystem"
+    ],
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/base/help.data.gz": [
+      "webR lazy virtual filesystem"
+    ],
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/base/help.js.metadata": [
+      "webR lazy virtual filesystem"
+    ],
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/base/html.data.gz": [
+      "webR lazy virtual filesystem"
+    ],
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/base/html.js.metadata": [
+      "webR lazy virtual filesystem"
+    ],
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/compiler/help.data.gz": [
+      "webR lazy virtual filesystem"
+    ],
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/compiler/help.js.metadata": [
+      "webR lazy virtual filesystem"
+    ],
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/compiler/html.data.gz": [
+      "webR lazy virtual filesystem"
+    ],
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/compiler/html.js.metadata": [
+      "webR lazy virtual filesystem"
+    ],
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/datasets/help.data.gz": [
+      "webR lazy virtual filesystem"
+    ],
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/datasets/help.js.metadata": [
+      "webR lazy virtual filesystem"
+    ],
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/datasets/html.data.gz": [
+      "webR lazy virtual filesystem"
+    ],
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/datasets/html.js.metadata": [
+      "webR lazy virtual filesystem"
+    ],
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/grDevices/afm.data.gz": [
+      "webR lazy virtual filesystem"
+    ],
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/grDevices/afm.js.metadata": [
+      "webR lazy virtual filesystem"
+    ],
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/grDevices/demo.data.gz": [
+      "webR lazy virtual filesystem"
+    ],
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/grDevices/demo.js.metadata": [
+      "webR lazy virtual filesystem"
+    ],
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/grDevices/enc.data.gz": [
+      "webR lazy virtual filesystem"
+    ],
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/grDevices/enc.js.metadata": [
+      "webR lazy virtual filesystem"
+    ],
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/grDevices/fonts.data.gz": [
+      "webR lazy virtual filesystem"
+    ],
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/grDevices/fonts.js.metadata": [
+      "webR lazy virtual filesystem"
+    ],
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/grDevices/help.data.gz": [
+      "webR lazy virtual filesystem"
+    ],
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/grDevices/help.js.metadata": [
+      "webR lazy virtual filesystem"
+    ],
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/grDevices/html.data.gz": [
+      "webR lazy virtual filesystem"
+    ],
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/grDevices/html.js.metadata": [
+      "webR lazy virtual filesystem"
+    ],
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/grDevices/libs.data.gz": [
+      "webR lazy virtual filesystem"
+    ],
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/grDevices/libs.js.metadata": [
+      "webR lazy virtual filesystem"
+    ],
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/graphics/demo.data.gz": [
+      "webR lazy virtual filesystem"
+    ],
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/graphics/demo.js.metadata": [
+      "webR lazy virtual filesystem"
+    ],
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/graphics/help.data.gz": [
+      "webR lazy virtual filesystem"
+    ],
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/graphics/help.js.metadata": [
+      "webR lazy virtual filesystem"
+    ],
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/graphics/html.data.gz": [
+      "webR lazy virtual filesystem"
+    ],
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/graphics/html.js.metadata": [
+      "webR lazy virtual filesystem"
+    ],
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/grid/doc.data.gz": [
+      "webR lazy virtual filesystem"
+    ],
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/grid/doc.js.metadata": [
+      "webR lazy virtual filesystem"
+    ],
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/grid/help.data.gz": [
+      "webR lazy virtual filesystem"
+    ],
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/grid/help.js.metadata": [
+      "webR lazy virtual filesystem"
+    ],
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/grid/html.data.gz": [
+      "webR lazy virtual filesystem"
+    ],
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/grid/html.js.metadata": [
+      "webR lazy virtual filesystem"
+    ],
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/methods/help.data.gz": [
+      "webR lazy virtual filesystem"
+    ],
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/methods/help.js.metadata": [
+      "webR lazy virtual filesystem"
+    ],
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/methods/html.data.gz": [
+      "webR lazy virtual filesystem"
+    ],
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/methods/html.js.metadata": [
+      "webR lazy virtual filesystem"
+    ],
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/parallel.data.gz": [
+      "webR lazy virtual filesystem"
+    ],
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/parallel.js.metadata": [
+      "webR lazy virtual filesystem"
+    ],
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/splines/help.data.gz": [
+      "webR lazy virtual filesystem"
+    ],
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/splines/help.js.metadata": [
+      "webR lazy virtual filesystem"
+    ],
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/splines/html.data.gz": [
+      "webR lazy virtual filesystem"
+    ],
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/splines/html.js.metadata": [
+      "webR lazy virtual filesystem"
+    ],
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/stats/demo.data.gz": [
+      "webR lazy virtual filesystem"
+    ],
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/stats/demo.js.metadata": [
+      "webR lazy virtual filesystem"
+    ],
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/stats/doc.data.gz": [
+      "webR lazy virtual filesystem"
+    ],
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/stats/doc.js.metadata": [
+      "webR lazy virtual filesystem"
+    ],
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/stats/help.data.gz": [
+      "webR lazy virtual filesystem"
+    ],
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/stats/help.js.metadata": [
+      "webR lazy virtual filesystem"
+    ],
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/stats/html.data.gz": [
+      "webR lazy virtual filesystem"
+    ],
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/stats/html.js.metadata": [
+      "webR lazy virtual filesystem"
+    ],
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/stats4/help.data.gz": [
+      "webR lazy virtual filesystem"
+    ],
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/stats4/help.js.metadata": [
+      "webR lazy virtual filesystem"
+    ],
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/stats4/html.data.gz": [
+      "webR lazy virtual filesystem"
+    ],
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/stats4/html.js.metadata": [
+      "webR lazy virtual filesystem"
+    ],
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/tcltk.data.gz": [
+      "webR lazy virtual filesystem"
+    ],
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/tcltk.js.metadata": [
+      "webR lazy virtual filesystem"
+    ],
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/tools/help.data.gz": [
+      "webR lazy virtual filesystem"
+    ],
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/tools/help.js.metadata": [
+      "webR lazy virtual filesystem"
+    ],
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/tools/html.data.gz": [
+      "webR lazy virtual filesystem"
+    ],
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/tools/html.js.metadata": [
+      "webR lazy virtual filesystem"
+    ],
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/translations.data.gz": [
+      "webR lazy virtual filesystem"
+    ],
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/translations.js.metadata": [
+      "webR lazy virtual filesystem"
+    ],
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/translations/DESCRIPTION": [
+      "webR lazy virtual filesystem"
+    ],
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/utils/doc.data.gz": [
+      "webR lazy virtual filesystem"
+    ],
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/utils/doc.js.metadata": [
+      "webR lazy virtual filesystem"
+    ],
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/utils/help.data.gz": [
+      "webR lazy virtual filesystem"
+    ],
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/utils/help.js.metadata": [
+      "webR lazy virtual filesystem"
+    ],
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/utils/html.data.gz": [
+      "webR lazy virtual filesystem"
+    ],
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/utils/html.js.metadata": [
+      "webR lazy virtual filesystem"
+    ],
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/utils/misc.data.gz": [
+      "webR lazy virtual filesystem"
+    ],
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/utils/misc.js.metadata": [
+      "webR lazy virtual filesystem"
+    ],
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/webr/help.data.gz": [
+      "webR lazy virtual filesystem"
+    ],
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/webr/help.js.metadata": [
+      "webR lazy virtual filesystem"
+    ],
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/webr/html.data.gz": [
+      "webR lazy virtual filesystem"
+    ],
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/library/webr/html.js.metadata": [
+      "webR lazy virtual filesystem"
+    ],
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/share.data.gz": [
+      "webR lazy virtual filesystem"
+    ],
+    "r-shiny/shinylive/webr/vfs/usr/lib/R/share.js.metadata": [
+      "webR lazy virtual filesystem"
+    ],
+    "r-shiny/shinylive/webr/vfs/usr/share/fonts/NotoSans-Bold.ttf": [
+      "webR lazy virtual filesystem"
+    ],
+    "r-shiny/shinylive/webr/vfs/usr/share/fonts/NotoSans-BoldItalic.ttf": [
+      "webR lazy virtual filesystem"
+    ],
+    "r-shiny/shinylive/webr/vfs/usr/share/fonts/NotoSans-Italic.ttf": [
+      "webR lazy virtual filesystem"
+    ],
+    "r-shiny/shinylive/webr/vfs/usr/share/fonts/NotoSans-Regular.ttf": [
+      "webR lazy virtual filesystem"
+    ],
+    "r-shiny/shinylive/webr/vfs/usr/share/fonts/NotoSansMono-Bold.ttf": [
+      "webR lazy virtual filesystem"
+    ],
+    "r-shiny/shinylive/webr/vfs/usr/share/fonts/NotoSansMono-Regular.ttf": [
+      "webR lazy virtual filesystem"
+    ],
+    "r-shiny/shinylive/webr/vfs/usr/share/fonts/NotoSerif-Bold.ttf": [
+      "webR lazy virtual filesystem"
+    ],
+    "r-shiny/shinylive/webr/vfs/usr/share/fonts/NotoSerif-BoldItalic.ttf": [
+      "webR lazy virtual filesystem"
+    ],
+    "r-shiny/shinylive/webr/vfs/usr/share/fonts/NotoSerif-Italic.ttf": [
+      "webR lazy virtual filesystem"
+    ],
+    "r-shiny/shinylive/webr/vfs/usr/share/fonts/NotoSerif-Regular.ttf": [
+      "webR lazy virtual filesystem"
+    ],
+    "r-shiny/shinylive/webr/vfs/usr/share/gdal.data.gz": [
+      "webR lazy virtual filesystem"
+    ],
+    "r-shiny/shinylive/webr/vfs/usr/share/gdal.js.metadata": [
+      "webR lazy virtual filesystem"
+    ],
+    "r-shiny/shinylive/webr/vfs/usr/share/proj.data.gz": [
+      "webR lazy virtual filesystem"
+    ],
+    "r-shiny/shinylive/webr/vfs/usr/share/proj.js.metadata": [
+      "webR lazy virtual filesystem"
+    ],
+    "r-shiny/shinylive/webr/vfs/usr/share/udunits.data.gz": [
+      "webR lazy virtual filesystem"
+    ],
+    "r-shiny/shinylive/webr/vfs/usr/share/udunits.js.metadata": [
+      "webR lazy virtual filesystem"
+    ],
+    "r-shiny/shinylive/webr/vfs/var/cache/fontconfig/3830d5c3ddfd5cd38a049b759396e72e-le32d8.cache-9": [
+      "webR lazy virtual filesystem"
+    ],
+    "r-shiny/shinylive/webr/vfs/var/cache/fontconfig/CACHEDIR.TAG": [
+      "webR lazy virtual filesystem"
+    ],
+    "r-shiny/shinylive/webr/webr-worker.js": [
+      "webR runtime dependency"
+    ],
+    "r-shiny/shinylive/webr/webr-worker.js.map": [
+      "webR runtime dependency"
+    ],
+    "r-shiny/shinylive/webr/webr.cjs": [
+      "webR runtime dependency"
+    ],
+    "r-shiny/shinylive/webr/webr.cjs.map": [
+      "webR runtime dependency"
+    ],
+    "r-shiny/shinylive/webr/webr.mjs": [
+      "webR runtime dependency"
+    ],
+    "r-shiny/shinylive/webr/webr.mjs.map": [
+      "webR runtime dependency"
+    ],
+    "shared/alm-validate.js": [
+      "script src in dose-response-ma/index.html"
+    ],
+    "shared/build-info.js": [
+      "existing archived app file",
+      "script src in dose-response-ma/index.html"
+    ],
+    "shared/dose-response.js": [
+      "existing archived app file",
+      "script src in dose-response-ma/index.html"
+    ],
+    "shared/forced-colors.css": [
+      "existing archived app file",
+      "link href in dose-response-ma/index.html"
+    ],
+    "shared/ma-core.js": [
+      "existing archived app file",
+      "script src in dose-response-ma/index.html"
+    ],
+    "shared/webr-runner.js": [
+      "script src in dose-response-ma/index.html",
+      "script-relative URL in shared/alm-validate.js"
+    ]
+  },
+  "webr_packages": [
+    "dosresmeta",
+    "mixmeta"
+  ],
+  "extras": {
+    "numerical_suite": false,
+    "reason": "APP.txt: PR #161 usability (input refusals, no number changes). No plus files in upstream dose-response-ma/validate."
+  },
+  "notes": [
+    "shared/build-info.js retains upstream build-time SHA 42a94da2110a02200d0b5bff4c56f636b9cbffa9; release commit is the upstream.commit field above.",
+    "The unmodified webR manifest lists packages for other apps; only the dose-response adapter package closure is copied and verified.",
+    "No protected-original line-ending exceptions found. Upstream validate/MANIFEST.json sources are historical provenance, not hashes of a new platform run."
+  ],
+  "finalization": {
+    "date": "2026-10-22",
+    "release_log": "provenance/run_plan-2026-10-22-release.log",
+    "input_log_sha256": "603e47c91d9385b0e0b8528cadf9fd8d5b04a1c838bc2932ab6ba7bbb558545a",
+    "published_log_sha256": "d996e3740731d8310960525b2a036f72c78df0557887f1523f04a90c23eb9dab",
+    "redacted_account_roots": 4,
+    "run_exit": 0,
+    "exit_evidence": "Coordinator sibling run_plan.exit and TASK_finalize2.md; final log reaches release completion",
+    "publication_scan": "provenance/publication-scan-2026-10-22.tsv"
+  }
+}

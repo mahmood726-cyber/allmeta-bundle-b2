@@ -1,0 +1,23 @@
+results/
+outputs/
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.sqlite
+docs/screenshots/_full_*.png
+
+# Never publish preserved release-run outputs.
+*.prev-*/
+
+# Local finalization checkpoints and temporary working directories.
+PROGRESS.md
+tmp/
+temp/
+.tmp/
+.temp/
+.finalize2/
+recut_checks_*/
+*.tmp
+# Also exclude preserved run-log files, wherever created.
+*.prev-*
