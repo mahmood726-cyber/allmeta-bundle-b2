@@ -1,5 +1,5 @@
 const fs=require('fs'),path=require('path');
-const WT='C:/mh-lanes/p10-11-15/wt-rve',LANE='C:/mh-lanes/f1000-15-19/p15-codex17';
+const WT='<LOCAL>/p10-11-15/wt-rve',LANE='<LOCAL>/f1000-15-19/p15-codex17';
 require(path.join(WT,'shared/stats-qt.js'));require(path.join(WT,'shared/rve.js'));
 const E=require(path.join(WT,'shared/rve-extras.js'));
 const S=JSON.parse(fs.readFileSync(path.join(__dirname,'rscript_sample.json'),'utf8'));

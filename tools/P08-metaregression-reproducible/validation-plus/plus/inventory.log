@@ -1,6 +1,6 @@
 Rscript.exe : During startup - Warning messages:
 At line:11 char:196
-+ ... USER='NUL'; & C:/Users/User/R/R-4.6.0/bin/Rscript.exe meta-regression ...
++ ... USER='NUL'; & <LOCAL>/R/R-4.6.0/bin/Rscript.exe meta-regression ...
 +                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
     + CategoryInfo          : NotSpecified: (During startup - Warning messages::String) [], RemoteException
     + FullyQualifiedErrorId : NativeCommandError
@@ -9,9 +9,9 @@ At line:11 char:196
 2: Setting LC_CTYPE=C.UTF-8 failed 
 3: Setting LC_MONETARY=C.UTF-8 failed 
 4: Setting LC_TIME=C.UTF-8 failed 
-[1] "C:/Users/User/allmeta-offload/Rlib_extra"
-[2] "C:/Users/User/allmeta-offload/Rlib_dta"  
-[3] "C:/Users/User/R/R-4.6.0/library"         
+[1] "<LOCAL>/allmeta-offload/Rlib_extra"
+[2] "<LOCAL>/allmeta-offload/Rlib_dta"  
+[3] "<LOCAL>/R/R-4.6.0/library"         
 [1] "metafor" "5.2.1"  
 [1] "metadat" "1.6.0"  
 [1] "jsonlite" "2.0.0"   
@@ -24,12 +24,12 @@ introduction to the package please type: help(metafor)
 
 [1] 114   4
      Package   LibPath                                  Item             
-[1,] "metadat" "C:/Users/User/allmeta-offload/Rlib_dta" "dat.aloe2013"   
-[2,] "metadat" "C:/Users/User/allmeta-offload/Rlib_dta" "dat.anand1999"  
-[3,] "metadat" "C:/Users/User/allmeta-offload/Rlib_dta" "dat.anker2025"  
-[4,] "metadat" "C:/Users/User/allmeta-offload/Rlib_dta" "dat.assink2016" 
-[5,] "metadat" "C:/Users/User/allmeta-offload/Rlib_dta" "dat.axfors2021" 
-[6,] "metadat" "C:/Users/User/allmeta-offload/Rlib_dta" "dat.bakdash2021"
+[1,] "metadat" "<LOCAL>/allmeta-offload/Rlib_dta" "dat.aloe2013"   
+[2,] "metadat" "<LOCAL>/allmeta-offload/Rlib_dta" "dat.anand1999"  
+[3,] "metadat" "<LOCAL>/allmeta-offload/Rlib_dta" "dat.anker2025"  
+[4,] "metadat" "<LOCAL>/allmeta-offload/Rlib_dta" "dat.assink2016" 
+[5,] "metadat" "<LOCAL>/allmeta-offload/Rlib_dta" "dat.axfors2021" 
+[6,] "metadat" "<LOCAL>/allmeta-offload/Rlib_dta" "dat.bakdash2021"
      Title                                                                                                                                          
 [1,] "Studies on the Association Between Supervision Quality and Various Outcomes in Social, Mental Health, and Child Welfare Workers"              
 [2,] "Studies on the Effectiveness of Oral Anticoagulants in Patients with Coronary Artery Disease"                                                 

@@ -3203,8 +3203,8 @@
    "source": "<HOST>/m1115/lanes/p15/rveup/make_centred.cjs",
    "source_sha256": "229a855b63cf527c3b73ab598418ee6704a603c9014ab7f7d67cea012b0c613f",
    "source_bytes": 2813,
-   "stored_sha256": "229a855b63cf527c3b73ab598418ee6704a603c9014ab7f7d67cea012b0c613f",
-   "treatment": "verbatim"
+   "stored_sha256": "20a3bd14625b345c22b1799c25c64d0b7ef73e2147daaf53b51c5a68f360d239",
+   "treatment": "host paths replaced by <LOCAL>/ on 28 December 2026"
   },
   {
    "archived": "bench/features/scripts/centred_ref.redacted.R",
@@ -3219,8 +3219,8 @@
    "source": "<HOST>/m1115/lanes/p15/rveup/gen_rscripts.cjs",
    "source_sha256": "f47b7a53fa5827494e80910a6931d823360522d81b1e19e4e1ba0a4f3de4ba85",
    "source_bytes": 2607,
-   "stored_sha256": "f47b7a53fa5827494e80910a6931d823360522d81b1e19e4e1ba0a4f3de4ba85",
-   "treatment": "verbatim"
+   "stored_sha256": "ccfe0dedcb0921baf3e577db4cc0560b6a9c0056b7d1a16dd0b15bc952f1f2d4",
+   "treatment": "host paths replaced by <LOCAL>/ on 28 December 2026"
   },
   {
    "archived": "bench/features/scripts/run_rscripts.redacted.py",
@@ -3275,8 +3275,8 @@
    "source": "<HOST>/m1115/lanes/p15/rveup/draw_sample.py",
    "source_sha256": "88dcb8c1aac76e8ee892c4fedf433753a25e5d8b6e2b02392140b3130517e3ce",
    "source_bytes": 1320,
-   "stored_sha256": "88dcb8c1aac76e8ee892c4fedf433753a25e5d8b6e2b02392140b3130517e3ce",
-   "treatment": "verbatim"
+   "stored_sha256": "abb3b7fc9f5a1458be583927cc216700c74300d53f07b3901cf49f1f7d58441f",
+   "treatment": "host paths replaced by <LOCAL>/ on 28 December 2026"
   },
   {
    "archived": "bench/features/scripts/host_check.redacted.R",

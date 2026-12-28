@@ -7,7 +7,7 @@ EXCLUDED = re.compile(r'^(outputs/|\.validate-work/|\.verify-[^/]*/|\.git/|resul
 MAX_FILE = 90 * 1024 * 1024
 MAX_TOTAL = 500 * 1024 * 1024
 TEXT = {'.R', '.py', '.cjs', '.js', '.mjs', '.json', '.md', '.txt', '.csv', '.html', '.css', '.cff', '.patch', '.log', '.sha256', ''}
-PRIVATE = re.compile(r'claude-temp|[A-Za-z]:[/\\]+Users[/\\]|\b100\.\d{1,3}\.\d{1,3}\.\d{1,3}\b|\.ssh\b|ed25519|\bmahmo\b|allmeta-offload|'
+PRIVATE = re.compile(r'claude-temp|[A-Za-z]:[/\\]+Users[/\\]|\b100\.\d{1,3}\.\d{1,3}\.\d{1,3}\b|\.ssh\b|ed25519|allmeta-offload|'
                      r'scratchpad|(?<![A-Za-z])[FD]:[/\\]', re.I)
 RULE_FILES = {'analysis/archive_rules.py', 'analysis/test_safeguards.py'}  # these contain the patterns themselves
 

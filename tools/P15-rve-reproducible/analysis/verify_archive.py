@@ -219,7 +219,7 @@ def verify_features():
     check('features: verbatim files equal their source bytes; xz files decompress to them (compression_proof.json)',
           all((m['stored_sha256'] == m['source_sha256']) if m['treatment'] == 'verbatim' else
               (m['archived'] in prf and prf[m['archived']]['original_sha256'] == m['source_sha256']) if m['treatment'].endswith('xz') else
-              ('redacted' in m['archived'] and 'host paths' in m['treatment']) for m in man['files']))
+              (('redacted' in m['archived'] or '28 December 2026' in m['treatment']) and 'host paths' in m['treatment']) for m in man['files']))
     ok = True
     for m in man['files']:
         if 'member_sha256' in m:

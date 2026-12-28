@@ -1,6 +1,6 @@
 # Heterogeneity, meta-regression and multivariate models in the browser: validation archive
 
-This repository collects, in one place, the validation archives of the papers in bundle B2 of the allmeta series (heterogeneity, meta-regression and multivariate models). Each folder under `tools/` is an exact copy of one paper's own validation archive at a pinned commit: its protocol or design notes, corpus, R reference values, page or engine snapshot, outputs, checks and logs, unchanged. The files at the top level only describe, hash and check the copies.
+This repository collects, in one place, the validation archives of the papers in bundle B2 of the allmeta series (heterogeneity, meta-regression and multivariate models). Each folder under `tools/` is a copy of one paper's own validation archive at a pinned commit: its protocol or design notes, corpus, R reference values, page or engine snapshot, outputs, checks and logs. On 28 December 2026 personal folder paths were removed from some of these files, and the hash lists were updated. No input, reference value, result or count changed. The field `edited_after_import` in `SOURCES.json` lists the files. The files at the top level only describe, hash and check the copies.
 
 | Paper | Tool (paper title) | Folder | Pinned commit | Per-tool archive DOI | Status |
 |---|---|---|---|---|---|

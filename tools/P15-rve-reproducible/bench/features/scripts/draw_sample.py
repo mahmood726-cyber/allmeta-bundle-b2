@@ -1,8 +1,8 @@
 import csv, json, random
 from pathlib import Path
 H = Path(__file__).resolve().parent
-rows = list(csv.DictReader(open('C:/mh-lanes/p10-11-15/p15prep/conditioning.csv', encoding='utf-8')))
-keys = [r['id'] for r in csv.DictReader(open('C:/mh-lanes/f1000-15-19/p15-codex17/configuration-ledger.csv', encoding='utf-8'))]
+rows = list(csv.DictReader(open('<LOCAL>/p10-11-15/p15prep/conditioning.csv', encoding='utf-8')))
+keys = [r['id'] for r in csv.DictReader(open('<LOCAL>/f1000-15-19/p15-codex17/configuration-ledger.csv', encoding='utf-8'))]
 index = {k: i + 1 for i, k in enumerate(keys)}
 elig = [r for r in rows if r['ref_status'] == 'ok']
 rng = random.Random(20261019)

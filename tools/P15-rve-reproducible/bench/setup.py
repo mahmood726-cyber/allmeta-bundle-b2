@@ -1,6 +1,6 @@
 from pathlib import Path
 import subprocess, shutil, json, hashlib, re
-root=Path('C:/Projects/allmeta-work')
+root=Path('<LOCAL>/allmeta-work')
 commit=subprocess.check_output(['git','-C',str(root),'rev-parse','origin/main'],text=True).strip()
 files=subprocess.check_output(['git','-C',str(root),'ls-tree','-r','--name-only',commit],text=True).splitlines()
 selected=[p for p in files if p.startswith(('rve-meta/','shared/','hub/shared/')) and '/node_modules/' not in p]

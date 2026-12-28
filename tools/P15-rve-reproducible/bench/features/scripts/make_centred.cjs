@@ -1,6 +1,6 @@
 // Build the pre-registered centred configuration set and run the unchanged engine on it.
 const fs=require('fs'),path=require('path'),crypto=require('crypto');
-const WT='C:/mh-lanes/p10-11-15/wt-rve', LANE='C:/mh-lanes/f1000-15-19/p15-codex17';
+const WT='<LOCAL>/p10-11-15/wt-rve', LANE='<LOCAL>/f1000-15-19/p15-codex17';
 require(path.join(WT,'shared/stats-qt.js'));
 const RVE=require(path.join(WT,'shared/rve.js'));
 const E=require(path.join(__dirname,'rve-extras.prereg.js'));
